@@ -5,7 +5,7 @@ type: roadmap-variant
 status: in_progress
 valid_from: 2026-04-24
 version: 0.7
-derived_from: DP.ARCH.004@v2.4
+derived_from: DP.ARCH.004@v2.6
 parent: DP.ROADMAP.001-neon-migration
 summary: "Параллельный к основному Roadmap план: MVP-greenfield на 12 целевых БД (DP.ARCH.004 v2.4), infra-first. Cut-over W18 executed 26-27 апр. Ф9.1-Ф9.4 internal gates PASS, Ф9.5 core-team prep активен, Ф9.6-Ф9.8 запланированы. Нумерация Ф9.X выровнена с context-файлом WP-253."
 related:

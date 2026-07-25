@@ -92,7 +92,7 @@ Downstream-документы (Roadmap, SC, WP-контексты, другие 
 
 ```yaml
 derived_from: DP.ARCH.NNN@vY.Z   # одиночная ссылка
-derived_from: [DP.ARCH.004@v2.3, DP.ARCH.006@v1.0]   # список, если зависит от нескольких
+derived_from: [DP.ARCH.004@v2.6, DP.ARCH.006@v1.0]   # список, если зависит от нескольких
 ```
 
 Якорь позволяет автоматически обнаруживать рассогласование (актуальная версия ARCH vs. `derived_from` в downstream) детектором `iwe-drift.sh` (см. WP-217 child WP-263).
