@@ -14,6 +14,7 @@ related:
 tags: [tooling, deployment, launchd, cron, distribution, self-recovery]
 source: "WP-364 fork4 close (peer-session 2026-05-30-27, iwe-tg installation)"
 schema_version: 1
+last_updated: 2026-08-01
 ---
 
 # DP.M.240 — Self-recoverable tooling: SoT в репо + symlink/copy в writable PATH
@@ -25,6 +26,16 @@ Pattern для distribution мелких CLI-инструментов агент
 - **(а)** доступны в PATH из любых вызывающих контекстов (cron, launchd, hook'и);
 - **(б)** self-recoverable без sudo и без ручной правки `~/.zshrc` после переустановки / wipe;
 - **(в)** source-of-truth жил в git-репо, не локально.
+
+## Forces
+
+_Какие конкурирующие давления удерживает метод._
+
+| Force | Tension |
+|-------|---------|
+| Единый SoT в git-репо ↔ исполняемый файл в PATH | SoT гарантирует версионирование и восстановление, но cron/launchd не видит репо-путь; копия/ссылка в PATH делает инструмент доступным, но вводит drift между repo и target |
+| Writable без sudo ↔ conventional system paths | `/opt/homebrew/bin` или `~/.local/bin` не требуют sudo и работают для launchd, но отличаются от `/usr/local/bin` и требуют проверки PATH каждого окружения |
+| Symlink (один шаг обновления) ↔ копия (robust к wipe) | Симлинк автоматически отражает изменения в репо, но ломается при переезде репо; копия переживает wipe, но требует повторного deploy после правки |
 
 ## Три требования к target-директории
 
@@ -55,6 +66,15 @@ Pattern для distribution мелких CLI-инструментов агент
 - **Да** → writable PATH-dir с известным launchd-PATH значением (этот метод).
 - **Нет** (используется только из interactive shell) → достаточно `~/bin/` + `~/.zshrc`.
 
+## Bias-Annotation
+
+_Куда систематически съезжает внимание практикующего._
+
+| Bias | Direction of distortion |
+|------|--------------------------|
+| «Работает сейчас» вместо «работает из launchd» | Проверка выполняется в интерактивном шелле; сверка `launchctl getenv PATH` пропускается, и симптом «в терминале работает, в фоне нет» всплывает через недели, когда контекст установки уже забыт |
+| Копия ставится и забывается | После правки инструмента в репо внимание не возвращается к установленной копии — drift SoT↔PATH накапливается молча; симлинк решает это автоматически, но выбирается копия «на всякий случай», без triggering-условия для повторного deploy |
+
 ## Связи
 
 - **Prevents DP.FM.097** (deployment path drift home vs repo) — сводит drift к одной copy-команде, повторяемой при переустановке, вместо ручной правки конфигов вне репо.
@@ -67,3 +87,7 @@ Pattern для distribution мелких CLI-инструментов агент
 ## Прецедент
 
 WP-364 fork4 close (2026-05-30): создан `DS-my-strategy/scripts/iwe-tg` (SoT в репо) + установлен в `/opt/homebrew/bin/iwe-tg` (writable без sudo, уже в launchd PATH). Восстановление после переустановки = одна команда из `_outcome.md`.
+
+---
+
+> 2026-08-03 — дозакрытие миграции на обогащённый формат (Bias-Annotation), WP-448 Ф12 Батч 3 (суб-батч 6б). Эталон формата: `SPF/pack-template/03-methods/_method-card-template.md`.

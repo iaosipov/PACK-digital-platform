@@ -10,20 +10,47 @@ Manifest updated: /Users/tserentserenov/IWE/PACK-digital-platform/pack/digital-p
 | DP.AISYS.013 | Знание-Экстрактор | AISYS | Prompt-based ИИ-система экстракции знаний из сессий в Pack-совместимые сущности и DS docs/ через двойной routing | draft |
 | DP.AISYS.014 | AIST Bot | AISYS | Telegram-бот экосистемы: тонкий клиент с сервисным реестром, ИИ-консультантом, биллингом и связью с цифровым двойником | draft |
 | DP.AISYS.015 | Анализатор проговаривания и письма | AISYS | ИИ-система анализа текста/речи на предмет использования понятий, выявления мемов и обновления модели мастерства ученика | active |
-| DP.ARCH.001 | Архитектура платформы | ARCH | 3-слойная архитектура ИТ-платформы с 7 характеристиками (ЭМОГССБ) и 25 принципами: эволюционируемость, масштабируемость, обучаемость, генеративность, скорость, современность, безопасность | active |
+| DP.ARCH.001 | Архитектура платформы | ARCH | 3-слойная архитектура ИТ-платформы с 7 характеристиками (ЭМОГССБ) и 34 принципами: эволюционируемость, масштабируемость, обучаемость, генеративность, скорость, современность, безопасность | active |
 | DP.ARCH.002 | Тиры платформы | ARCH | 4 оси полномочий: T0–T4 (учащийся) + TM1–TM3 (наставник) + TA1–TA4 (администратор) + TD1 (разработчик). Каждый тир — конфигурация среды по 5 измерениям. Оси полномочий ортогональны: один человек = T + TM? + TA? + TD?. Отдельно — 2 оси онбординга (оснащение × развитие), см. §2б. | draft |
 | DP.ARCH.003 | Архитектура Digital Twin — единая точка расчёта и чтения | ARCH | 8 принципов разделения Calculator / Reader. Единственный калькулятор — R28 Profiler. Интерфейсы — stateless витрины. Каждая цифра трассируется к IND-коду метамодели. | active |
 | DP.ARCH.004 | Архитектура данных Neon (Database-per-BoundedContext) | ARCH | 12 баз данных Neon по принципу database-per-BoundedContext. Сводная таблица, карта, ERD по каждой БД, связи, потоки, реестр физ.объектов с маркерами О/С/Р/К, revenue-sharing механика (контракты/сплиты/выплаты), points-ledger (event-sourcing) + эмиссионный отчёт, верификация по чеклистам SPF.SPEC.005, замечаниям Андрея Д1-Д12 и категориям WP-257. | active |
-| DP.ARCH.005 | Персона (декларативная модель созидателя) | ARCH | Персона — distributed-entity, представляющая одного носителя (человека) в IWE. Composition: identity-anchor (Ory subject_id или Pre-Grant claim_token) + declarations (Git PACK-personal/DS-my-strategy/captures) + refs (Neon persona_grants). Писатель деклараций = пользователь (или агент по его поручению с acceptance); identity-anchor издаётся системой регистрации. Заменяет часть монолита ЦД (DP.ARCH.003). v1.1 (2026-05-31): добавлен §0 — Носитель ≠ Персона ≠ Декларация + lifecycle anchor. | approved |
-| DP.ARCH.006 | Память (Observed события + Derived агрегаты) | ARCH | Память — операционный слой модели пользователя. Писатель = платформа runtime, владелец = Neon. Два под-слоя: Observed (append-only события) + Derived (вычисляемые агрегаты, бывший узкий ЦД). Event Sourcing + CQRS. BKT, HLR, engagement, misconceptions, qualifications. Замещает основную часть монолита DP.ARCH.003. | approved |
-| DP.ARCH.007 | Проекция (runtime-компиляция под потребителя) | ARCH | Проекция — эфемерный runtime-слой: агент на лету собирает из Памяти и Персоны ответ под одного потребителя (LLM-промпт, пользовательский view, nudge). Writer = агент в runtime. Owner = нет (не хранится дольше одного вызова). Заменяет часть монолита ЦД (DP.ARCH.003) — §7 Views + §17 Nudge Engine. | approved |
-| DP.ARCH.008 | Enforcement требует наблюдателя вне субъекта | ARCH | Архитектурный принцип реализации правил агента: правило, которое проверяется самим агентом по памяти, имеет нулевую силу. Наблюдатель должен находиться ВНЕ субъекта, действия которого он контролирует. Шкала сил: memory (0) → hook (средняя) → deterministic generation (максимальная). | approved |
+| DP.ARCH.005 | Персона (декларативная модель созидателя) | ARCH | Персона — distributed-entity, представляющая одного носителя (человека) в IWE. Composition: identity-anchor (Ory subject_id или Pre-Grant claim_token) + declarations (Git PACK-personal/DS-my-strategy/captures) + refs (Neon persona_grants). Писатель деклараций = пользователь (или агент по его поручению с acceptance); identity-anchor издаётся системой регистрации. Заменяет часть монолита ЦД (DP.ARCH.003). v1.1 (2026-05-31): добавлен §0 — Носитель ≠ Персона ≠ Декларация + lifecycle anchor. | active |
+| DP.ARCH.006 | Память (Observed события + Derived агрегаты) | ARCH | Память — операционный слой модели пользователя. Писатель = платформа runtime, владелец = Neon. Два под-слоя: Observed (append-only события) + Derived (вычисляемые агрегаты, бывший узкий ЦД). Event Sourcing + CQRS. BKT, HLR, engagement, misconceptions, qualifications. Замещает основную часть монолита DP.ARCH.003. | active |
+| DP.ARCH.007 | Проекция (runtime-компиляция под потребителя) | ARCH | Проекция — эфемерный runtime-слой: агент на лету собирает из Памяти и Персоны ответ под одного потребителя (LLM-промпт, пользовательский view, nudge). Writer = агент в runtime. Owner = нет (не хранится дольше одного вызова). Заменяет часть монолита ЦД (DP.ARCH.003) — §7 Views + §17 Nudge Engine. | active |
+| DP.ARCH.008 | Enforcement требует наблюдателя вне субъекта | ARCH | Архитектурный принцип реализации правил агента: правило, которое проверяется самим агентом по памяти, имеет нулевую силу. Наблюдатель должен находиться ВНЕ субъекта, действия которого он контролирует. Шкала сил: memory (0) → hook (средняя) → deterministic generation (максимальная). | active |
 | DP.ARCH.009-decisions | Decisions | ARCH | — | active |
 | DP.ASSIST.001 | ИИ-ассистенты (superseded) | ASSIST | Объединены с DP.ROLE.001 — различие агент/ассистент сохранено как характеристика | superseded |
+| DP.CHR.001 | Characteristics | CHR | Каталог характеристик-состояний платформы IWE (не пользователя): внимание пользователя к платформе, стоимость операций, безопасность, время восстановления. Ф0 — только определения и методы измерения, без интеграции с кодом/дашбордом | draft |
 | DP.CONCEPT.001 | Концепция платформы | CONCEPT | Концепция ИТ-платформы экосистемы: цифровой двойник, ИИ-системы, интеграции, отчуждаемость | active |
 | DP.CONCEPT.003 | Адаптивная персонализация | CONCEPT | Принцип и механизм платформы: адаптируется под человека через три слоя — персонализацию, индивидуализацию и адаптивность | active |
 | DP.CONCEPT.004 | Three Layers Ai Work | CONCEPT | 3 слоя работы с ИИ: разовый запрос (нет контекста) → роль и инструкция (постоянный системный контекст) → накопленная среда (история решений, документы, проекты). Переход между слоями определяется объёмом переданного контекста, а не моделью или промпт-техникой | draft |
+| DP.CONCEPT.005 | User Data Pipeline Types | CONCEPT | 4 типа конвейеров личных данных: 2.1 биометрика/устройства, 2.2 поведенческие следы платформы, 2.3 агентские следы и знания, 2.4 персональный контекст для агентских решений. Каждый конвейер требует отдельной политики хранения, согласия и residency. | draft |
+| DP.D.001 | Объект ≠ Модель | D | — | active |
+| DP.D.002 | Модель ≠ Данные | D | — | active |
+| DP.D.003 | Данные ≠ Представление (view) | D | — | active |
+| DP.D.004 | Индикатор ≠ Факт | D | — | active |
+| DP.D.005 | Входной индикатор ≠ Производный индикатор | D | — | active |
+| DP.D.006 | Генеративный текст ≠ Source-of-truth | D | — | active |
+| DP.D.007 | Качество модели ≠ Качество данных | D | — | active |
+| DP.D.008 | Синхронизация ≠ Копирование | D | — | active |
+| DP.D.009 | ИИ-агент ≠ ИИ-ассистент (режимы одной системы, не разные типы) | D | — | active |
+| DP.D.010 | Архитектурная характеристика ≠ Архитектурный принцип | D | — | active |
+| DP.D.011 | Platform-space ≠ User-space | D | — | active |
+| DP.D.012 | Знание ≠ Информация | D | — | active |
+| DP.D.013 | Навигация ≠ Поиск | D | — | active |
+| DP.D.014 | Оперативная память ≠ Справочник | D | — | active |
+| DP.D.015 | ИИ-система ≠ ИТ-система | D | — | active |
+| DP.D.016 | Capture-to-Pack ≠ Knowledge Extraction | D | — | active |
+| DP.D.017 | Стратегический DDD ≠ Тактический DDD | D | — | active |
+| DP.D.018 | Model ≠ View (3 паттерна) | D | — | active |
+| DP.D.019 | DSL ≠ DSLM | D | — | active |
+| DP.D.020 | Capture During-Work ≠ After-Work | D | — | active |
+| DP.D.021 | Вайб-моделирование ≠ Профессиональное моделирование | D | — | active |
+| DP.D.022 | Три уровня проверяемости (формальная ≠ семантическая ≠ операционная) | D | — | active |
+| DP.D.023 | Роль ≠ Агент; Агент ≠ Инструмент | D | — | active |
+| DP.D.024 | Semantic Search ≠ Keyword Search | D | — | active |
 | DP.D.025 | Harness ≠ Agent | D | Harness (упряжь/обвязка) определяет результат больше, чем мощность агента/модели | active |
+| DP.D.026 | Хранимый счётчик ≠ Вычисляемая проекция | D | — | active |
 | DP.D.027 | Content Budget Model (3 оси) | D | Длина, глубина и персонализация контента — три независимые оси, управляемые раздельно | active |
 | DP.D.028 | User Data Tiers — тирование данных пользователя | D | Данные пользователя растут с тиром платформы: T0 без Ory (telegram_id) → T1 с Ory (UUID) → T2 (активная подписка) профиль + история + универсальные руководства (одинаковые для всех) → T3 (подключён любой AI-клиент: claude.ai / Claude Code / VS Code / Telegram) персональные артефакты — персональное руководство (WP-149) + Гермес знает историю (Память.Derived) → T4 (+ GitHub) личный Pack + ИИ-агенты (со-мыслитель). T3-условие = AI-клиент подключён, НЕ «ЦД заполнен» (устаревшее, см. DP.D.052; семантика T3 — консенсус WP-406 Ф13). Ортогональные оси: TM (наставник), TA (администратор), TD (разработчик) | active |
 | DP.D.029 | Language Model ≠ World Model | D | LLM = пассивные знания о мире из текстов (кабинетный учёный). World Model = активная модель, обновляемая из взаимодействия с реальностью (инженер). Критерий: замыкает ли система цикл действие-измерение-обновление | active |
@@ -35,7 +62,18 @@ Manifest updated: /Users/tserentserenov/IWE/PACK-digital-platform/pack/digital-p
 | DP.D.035 | Data Policy — политика данных IWE | D | Единая политика данных платформы: что собирается, где хранится, кому доступно, как удалить. Принятие — при установке шаблона (setup.sh). Агрегирует DP.D.028, DP.D.031, DP.ARCH.005, DP.ARCH.006, DP.ARCH.007 | active |
 | DP.D.036 | BYOB Knowledge Architecture | D | Различение BYOB (Bring Your Own Backend) vs Managed: данные пользователя хранятся на его ресурсах, платформа даёт код и L2-знания. Связано с MCP Hub (ADR-018 v2) и контурами L2/L4. | draft |
 | DP.D.037 | Рабочий продукт как инструмент связи | D | РП — не красиво оформленные данные, а инструмент, показывающий связь между элементами и работающий на достижение миссии | active |
+| DP.D.038 | Обучение (Pre-Training) ≠ Онбординг (Context Engineering, НЕ HR-процесс) | D | — | active |
+| DP.D.039 | Обещание (= сценарий использования) ≠ Описание метода ≠ Сервис | D | — | active |
 | DP.D.040 | Мировоззрение → Pack: аналогия художника | D | Художник кодирует мировоззрение в произведение. Профессионал кодирует доменное знание в Pack. Оба трансформируют внутреннее в описание | active |
+| DP.D.041 | Статистическое знание (AI) ≠ Верифицированное знание (Pack) | D | — | active |
+| DP.D.042 | Генерация паттернов (AI) ≠ Генерация смысла (человек) | D | — | active |
+| DP.D.043 | Рынок знания (commodity) ≠ Рынок компиляции (растёт) | D | — | active |
+| DP.D.044 | Смена роли в диалоге ≠ Расширение промпта | D | — | active |
+| DP.D.045 | ЦД-CEO (Executive) ≠ ЦД-Model (Passive Replica) | D | — | active |
+| DP.D.046 | Экзоскелет (Exoskeleton) ≠ Автопилот (Autopilot) | D | — | active |
+| DP.D.047 | Квалификация (стадия развития) ≠ Тир (уровень оснащения) | D | — | active |
+| DP.D.048 | Скрипт ≠ Агент | D | — | active |
+| DP.D.049 | Лог ≠ Инцидент ≠ State file | D | — | active |
 | DP.D.050 | Роли Созидателя | D | 5 ролей Созидателя (Ученик, Интеллектуал, Профессионал, Исследователь, Просветитель). Каждый человек выполняет все 5 одновременно. Внутри каждой роли — ступени мастерства. Основа траектории персонального развития. | active |
 | DP.D.052 | Различение: Персона / Память / Контекст | D | Три слоя пользовательской модели — замена legacy-термина «ЦД». Критерий разделения = writer + owner (source-of-truth), не когнитивный и не по TTL. Персона = distributed-entity (identity-anchor + Git declarations + Neon refs), Память = platform-owned Neon, Контекст (= Проекция) = runtime-ephemeral. v2: разделены оси Writer / Identity-anchor / State-storage / Snapshot-unit (вместо склейки Owner+Артефакт); добавлено различение Носитель ≠ Персона ≠ Декларация Персоны (§10). | active |
 | DP.D.053 | Problem Task Workflow | D | — | active |
@@ -66,6 +104,11 @@ Manifest updated: /Users/tserentserenov/IWE/PACK-digital-platform/pack/digital-p
 | DP.D.078 | Ценностный язык ≠ Технический язык (в user-facing копии) | D | — | active |
 | DP.D.079 | Smoke Technical Vs Processing Signal | D | — | active |
 | DP.D.080 | Контрольная роль ≠ Операционная роль | D | — | active |
+| DP.D.083 | Persistent TaskTracker (filesystem) ≠ Ephemeral TodoWrite (session memory) | D | — | active |
+| DP.D.084 | Workspace-координация peer'ов ≠ Conversational-сессия peer'ов | D | — | active |
+| DP.D.086 | Дистрибутив-bundle ≠ Дистрибутив-coupling | D | — | active |
+| DP.D.087 | OAuth pending state in-memory ≠ OAuth pending state externalized (БД) | D | — | active |
+| DP.D.088 | `environment.d` (декларативный, persistent) ≠ `systemctl --user set-environment` (императивный, ephemeral) | D | — | active |
 | DP.D.089 | Cascading failure ≠ Independent failures | D | — | active |
 | DP.D.090 | Structural smoke ≠ E2E smoke (по типу данных) | D | — | active |
 | DP.D.091 | Выровненные на boundary шкалы ≠ Параллельные с tandem-стыком | D | — | — |
@@ -77,10 +120,14 @@ Manifest updated: /Users/tserentserenov/IWE/PACK-digital-platform/pack/digital-p
 | DP.D.097 | Loop control у вызывающей роли, не у вызываемой | D | — | active |
 | DP.D.098 | Ground truth ≠ Self-assessment для валидации proxy-моделей | D | — | active |
 | DP.D.099 | Метрика чтения ≠ метрика downstream-эффекта | D | — | — |
+| DP.D.100 | IWE как платформа доказательств ценности ≠ система продуктивности | D | — | active |
 | DP.D.101 | Shared Module Sharing: Symlink (α) ≠ Submodule (β) ≠ Vendor Copy (γ / γ-prime) | D | — | active |
 | DP.D.102 | Четыре канала событий IWE по семантике | D | — | active |
 | DP.D.103 | Специализация агента через контекст ≠ специализация через дообучение | D | Два уровня специализированного агента: уровень 1 — универсальное LLM-ядро + роль в контексте (Pack + промпт); уровень 2 — дообученное LLM-ядро, роль запечена в веса. Разные оси: где живёт доменное знание. | active |
 | DP.D.104 | Прогресс к награде ≠ Показ баланса | D | — | — |
+| DP.D.105 | Pack-internal frontmatter check ≠ DS-level prose check (scope линтера) | D | — | active |
+| DP.D.106 | Trigger по состоянию ≠ Trigger по счётчику (для архитектурных переключений) | D | — | active |
+| DP.D.107 | Ui Ack Vs Side Effect | D | — | proposed |
 | DP.D.108 | Поведенческий ≠ Технический bottleneck | D | — | active |
 | DP.D.109 | TOC Bottleneck (вклад в потерю Throughput) ≠ Readiness Gap (разрыв готовности) | D | — | active |
 | DP.D.110 | Pillar-текст ≠ Conversion Post | D | — | active |
@@ -105,12 +152,156 @@ Manifest updated: /Users/tserentserenov/IWE/PACK-digital-platform/pack/digital-p
 | DP.D.129 | Historical Membership Vs Current Channel | D | — | — |
 | DP.D.130 | Технологическая ось онбординга ≠ Содержательная ось | D | — | — |
 | DP.D.131 | Костюм ≠ Оснащение (тир) | D | — | active |
-| DP.D.132 | Первокурсник ≠ Участник сообщества (промежуточное состояние входа ≠ полная готовность) | D | — | active |
+| DP.D.132 | Стажёр ≠ Участник сообщества (промежуточное состояние входа ≠ полная готовность) | D | — | active |
 | DP.D.133 | Три уровня изоляции данных в IWE | D | Данные в IWE изолируются на трёх независимых уровнях: БД-уровень (vault-паттерн), schema-уровень (aisystant schema), table/column-уровень (RLS + column grants). Каждый уровень защищает от разного класса нарушений. Уровни не заменяют друг друга — нарушение одного не компенсируется другим. | active |
+| DP.D.134 | Logout (Kratos login-сессия) ≠ Отзыв OAuth-grant (Hydra) | D | — | active |
+| DP.D.135 | Метод входа (authentication method) ≠ LLM-аккаунт (ресурсная подписка) | D | — | active |
 | DP.D.136 | Предиктор выживания схемы ≠ качество дизайна | D | — | active |
 | DP.D.137 | exocortex/CLAUDE.md slot (workspace-root backup) ≠ governance CLAUDE.md | D | — | active |
+| DP.D.138 | Локализация-как-derived-only ≠ Два параллельных продукта | D | — | active |
+| DP.D.139 | JIT provisioning через client-mediated flow ≠ direct-link flow | D | — | active |
+| DP.D.140 | Наблюдатель-сторож (observability) ≠ Сервис доставки | D | — | active |
+| DP.D.141 | Источник доставки ≠ Политика-на-место ≠ Физический транспорт | D | — | active |
+| DP.D.142 | Тело контента (рендер-в-место) ≠ Уведомление о контенте (сообщение) | D | — | active |
+| DP.D.143 | Интеграция как архитектурная конвенция ≠ Интеграция в открытом зонтике | D | — | active |
+| DP.D.144 | Пустой output контрольной роли ≠ «нет находок» | D | — | active |
+| DP.D.145 | Probe-канал (прямая проверка) ≠ Cascade detection (обнаружение через следствия) | D | — | active |
+| DP.D.146 | Бизнес-алерт ≠ Технический алерт | D | — | active |
+| DP.D.147 | Минимальный содержательный барьер (GREEN скрипта) ≠ Полное качество артефакта | D | — | active |
+| DP.D.148 | Разбор «на бумаге» (walkthrough) ≠ Наблюдаемый артефакт (smoke) | D | — | active |
+| DP.D.149 | Git (декларативный слой) ≠ Neon (операционный слой) ≠ Session (эфемерный слой) | D | — | active |
+| DP.D.150 | Детерминированное пост-условие (в движок) ≠ Семантическое пост-условие (в Haiku) | D | — | active |
+| DP.D.151 | Распределённая шина захвата следов ≠ Локальная шина (Local Gateway) | D | — | active |
+| DP.D.152 | Corpus-split строчный тег (decision-уровень) ≠ Сессионный тег (session-уровень) | D | — | active |
+| DP.D.153 | ICT-токен (ict_...) ≠ Ory OAuth (claude.ai / VS Code коннектор) | D | — | active |
 | DP.D.154 | Топология орг-структуры IWE: iwesys ≠ aisystant ≠ mimecosys | D | — | draft |
 | DP.D.155 | Active Day Definition | D | — | active |
+| DP.D.156 | Операция агента, воспроизводимая ядром без него ≠ Авторитетная новая суть, закреплённая агентом | D | — | active |
+| DP.D.157 | Прокси-на-пути (роутинг/расходы) ≠ Наблюдаемость-сбоку (трассировка/оценка качества) | D | — | active |
+| DP.D.158 | Основное бизнес-событие ≠ Сторонний best-effort захват (деградация без блокировки) | D | — | active |
+| DP.D.159 | Последовательная выкатка по направлению зависимости ≠ Параллельная выкатка (аддитивная фича через слои в разных репо) | D | — | active |
+| DP.D.160 | Типизация (is-a, отнесение к роду) ≠ Синонимия (is-named) — семантика specializes в графе понятий | D | — | active |
+| DP.D.161 | Выход фазы для машины-потребителя = структура в БД (VIEW) ≠ человекочитаемый отчёт | D | — | active |
+| DP.D.164 | Метрика покрытия N/A (неприменима) ≠ Coverage PASS (критерий выполнен) | D | — | active |
+| DP.D.165 | SPF (фреймворк вторых/доменных принципов) ≠ Pack (результат применения SPF) | D | — | active |
+| DP.D.166 | Ось происхождения (Base/Pack/DS) ≠ Ось охвата (FPF/DPF/LPF) | D | — | active |
+| DP.D.174 | Локальный pre-push хук ≠ серверный branch-protection | D | — | active |
+| DP.D.175 | Зона суверенитета данных = машина владельца, не managed cloud | D | — | active |
+| DP.D.176 | Учебный контент (guide/) ≠ Операционный контент (panel/) | D | — | active |
+| DP.D.177 | Прокси-метрика ≠ прямая метрика | D | — | draft |
+| DP.D.178 | LPF — сквозная классификация фрагментов ≠ физический контейнер (папка, репо) | D | — | active |
+| DP.D.179 | Политика при сбое ≠ видимость сбоя в мониторинге | D | — | draft |
+| DP.D.180 | Сгенерированный файл ≠ Живой файл — машиночитаемый критерий | D | — | active |
+| DP.D.181 | Платформенный LLM-кошелёк ≠ личный BYOK-кошелёк | D | — | — |
+| DP.D.182 | IWE как рабочая среда ≠ образовательная платформа | D | — | active |
+| DP.D.183 | Машинный ноль в измеренном поле ≠ результат измерения «ноль» | D | — | active |
+| DP.D.184 | Пустая витрина ≠ отсутствие данных в источнике | D | — | active |
+| DP.D.185 | Разделение прав = сдерживание (containment), ≠ устранение причины | D | — | active |
+| DP.D.186 | Документация снижает вероятность ошибки ≠ инвариант в коде устраняет её физически | D | — | active |
+| DP.D.187 | SYNC-CORE (общее ядро инструкций) ≠ Claude-specific inject-hook | D | — | active |
+| DP.D.188 | Возраст процесса ≠ Зависание процесса | D | — | active |
+| DP.D.189 | no ≠ conditional-no ≠ defer (три статуса готовности системы к охвату) | D | — | active |
+| DP.D.190 | `updated_at` строки-контейнера ≠ актуальность данных внутри строки | D | — | active |
+| DP.D.191 | Mitigation ≠ Fix: статус дефекта остаётся открытым при снижении риска без устранения причины | D | — | active |
+| DP.D.192 | Per-event rule engine ≠ stateful accumulation: разные вычислительные модели, разные компоненты | D | — | active |
+| DP.D.193 | Имя поля/константы ≠ семантика текущей операции | D | — | active |
+| DP.D.194 | Sanity check ≠ валидация на реальном масштабе | D | — | active |
+| DP.D.195 | U.Method холоничен — U.Role нехолонична | D | — | — |
+| DP.D.196 | Org Role Assignment Vs Infra Readiness | D | — | draft |
+| DP.D.198 | Вычисляемый статус ≠ характеристика (строка таблицы критериев) | D | — | active |
+| DP.D.199 | RLS-политика ≠ Защита для роли с BYPASSRLS | D | — | active |
+| DP.D.200 | FORCE ROW LEVEL SECURITY ≠ Защита от роли с атрибутом BYPASSRLS | D | — | active |
+| DP.D.201 | Защита-в-коде (флаг + тест) ≠ Требование-в-документе | D | — | active |
+| DP.D.202 | Логическое «готово» ≠ Операционное «готово» | D | — | active |
+| DP.D.203 | iCloud app container ≠ iCloud Drive — данные iOS-приложений доступны только через API | D | — | active |
+| DP.D.204 | Method Map Vs State Axis | D | Каталог методов изменения состояния объекта — слой рычагов внутри существующей оси, не новое измерение модели состояний. Тест: это состояние объекта или инструмент воздействия на состояние? | draft |
+| DP.D.205 | WP-ID vs PII — публичный идентификатор задачи ≠ персональные данные | D | Номер задачи (WP-\d+) — публичный реестровый идентификатор, не PII. Блокирование WP-номеров PII-guard = false positive. Тест: может ли пользователь сам упомянуть эту строку в публичном чате без раскрытия приватных данных? | active |
+| DP.D.206 | git notes ≠ видимый аудиторский след | D | — | active |
+| DP.D.207 | Config, документирующий себя «для будущей миграции», = заброшенность, не черновик | D | — | active |
+| DP.D.208 | Проверка, читающая всегда-пустое поле = тавтологический pass (data-blocker) | D | — | active |
+| DP.D.209 | Дрейф производного реестра = разность множеств (orphan-ID), не regex «найден ID» | D | — | active |
+| DP.D.210 | Тонкий клиент сигналит через нейтральную шину ≠ тонкий клиент с write к доверенному хранилищу | D | — | active |
+| DP.D.211 | Параметр генерации как машиночитаемое поле-контракт (тестируемо) ≠ инструкция только в промпте | D | — | active |
+| DP.D.212 | Gateway (требует Bearer для L2) ≠ Прямой бэкенд (отдаёт L2 анонимно) | D | — | active |
+| DP.D.213 | Категориальный policy-факт (сигнал вышестоящей роли) ≠ Семантика пути чужого домена (контекстное правило) | D | — | active |
+| DP.D.214 | Durable user-opt-out (у Доставщика) ≠ Time-boxed policy-fact навигатора (в движке) | D | — | active |
+| DP.D.215 | Асинхронный policy-fact на следующий батч ≠ Синхронный governor (для capped-класса доставки) | D | — | active |
+| DP.D.216 | Outcome-DoD (результат работает у получателя) ≠ Output-DoD (артефакт поставлен) | D | — | active |
+| DP.D.217 | dev-checkout resource ≠ prod-runtime resource → read-side snapshot | D | — | active |
+| DP.D.218 | regex 'has-data-in-format' ≠ 'success-without-data' in shell output detection | D | — | active |
+| DP.D.219 | Compression ≠ Lazy — различения без advance-signal требуют split hot/warm, а не lazy-load | D | — | active |
+| DP.D.220 | Режим отказа lazy-компонента = деградация (capability недоступна в сессии) ≠ блокировка работы | D | — | active |
+| DP.D.221 | Качественный порог мастерства ≠ Счётчик очков/частоты | D | — | active |
+| DP.D.222 | Non-blocking аудит (рекомендательный канал) ≠ Слой защиты (blocking-by-default) | D | — | active |
+| DP.D.223 | Видимое узкое место (наглядный дефицит) ≠ Связывающее ограничение (TOC bottleneck) | D | — | active |
+| DP.D.224 | Сужение объёма (scope) как дешёвый рычаг ≠ Сужение объёма, когда объём = носитель сигнала | D | — | active |
+| DP.D.225 | Просроченный шлюз — блокирующее предусловие (сбой) ≠ Восполнимая разведка (задержка) | D | — | active |
+| DP.D.226 | Уровень принципов (степень общности: ZPF/FPF/SPF/TPF) ≠ Слой репозиториев (место хранения: Base/Pack/DS) | D | — | active |
+| DP.D.227 | Singular-ресурс (0..1 на владельца) ≠ Plural-ресурс (0..N на владельца): безопасность confirm-скопом зависит от кардинальности | D | — | active |
+| DP.D.228 | Способ исполнения как поле-данные авторитетного каталога ≠ магическая строка/конвенция имени файла в коде | D | — | active |
+| DP.D.229 | Жёсткий отказ при отсутствии обещанного исполнителя ≠ тихий fallback в дорогую модель | D | — | active |
+| DP.D.230 | Тест на гард/валидацию обязан падать без фикса ≠ тест декорирует гард (зелёный ≠ гард работает) | D | — | active |
+| DP.D.231 | Owned узкий контракт enqueue (producer → API/RPC) ≠ raw cross-service SQL write | D | — | active |
+| DP.D.232 | Единый писатель append-only журнала (один writer-модуль) ≠ N независимых писателей | D | — | active |
+| DP.D.233 | Тихое исключение при деплое (silent-exclude) ≠ Уведомление об устаревании (notify-deprecate) | D | — | active |
+| DP.D.234 | Метод сборки (логика компиляции) ≠ Место исполнения (резидентность данных) ≠ Поверхность отображения (витрина/репо) | D | — | active |
+| DP.D.235 | Создание артефакта-руководства (единоразовая работа) ≠ Конвейер его обновления (recurring process) | D | — | active |
+| DP.D.236 | Доставка обучения к рабочему контексту ≠ Производственное действие как шаг развития | D | — | active |
+| DP.D.237 | Уникальный элемент связки ≠ Уникальная связка как целое (Bundle Moat) | D | — | active |
+| DP.D.238 | Смещённый прокси ≠ честное «не знаем» | D | — | active |
+| DP.D.239 | Pack-тип ≠ DB-таблица ≠ DB-строка | D | — | active |
+| DP.D.240 | domain event ≠ interpretation of fact in immutable log | D | — | active |
+| DP.D.241 | Реестр (registry) ≠ Продовое состояние (production state) | D | — | active |
+| DP.D.242 | Событие перехода (per-transition) ≠ Событие состояния (per-state) | D | — | active |
+| DP.D.243 | Контур IWE ≠ Физическое место ≠ Доверие/Контроль (Substrate Criterion) | D | — | active |
+| DP.D.244 | Формализуемое знание (Pack/FPF/SPF) ≠ LPF-знание (встроено в личный опыт носителя роли) | D | — | active |
+| DP.D.245 | Владение (универсальное ≠ персональное) ≠ Держатель (мы курируем ≠ пользователь принёс) — источники Портного | D | — | active |
+| DP.D.246 | indexable knowledge ≠ pointer record | D | — | active |
+| DP.D.247 | local user compute ≠ AI/human work in our zone | D | — | active |
+| DP.D.248 | `last_verified` timestamp ≠ доказательство реальной верификации | D | — | active |
+| DP.D.249 | SC (Service Clause) ≠ Метод верификации (Verification Method) | D | — | active |
+| DP.D.250 | Владелец домена с архитектурными полномочиями ≠ Владелец домена без архитектурных полномочий | D | — | active |
+| DP.D.251 | Service-Layer Permission ≠ Execution-Layer Obligation | D | — | — |
+| DP.D.252 | Ступень (stage) ≠ Степень квалификации (qualification degree) | D | — | active |
+| DP.D.253 | Модель тиров объектов IWE (платформенное / командное / личное) | D | — | active |
+| DP.D.254 | PublicShelf (только published) ≠ Workshop (черновики + мастерская) — split контент-репо по lifecycle-статусу | D | — | active |
+| DP.D.255 | Один механизм в двух местах ≠ два слоя defense-in-depth (барьеры независимы только при семантической разнице) | D | — | active |
+| DP.D.256 | Поле-принуждение в редактируемом конфиге = договорённость, не принуждение (схема проверяет формат, не provenance) | D | — | active |
+| DP.D.257 | Синхронизированный файл ≠ локальный файл | D | — | — |
+| DP.D.258 | PaaS под управлением пользователя ≠ SaaS-агрегатор | D | — | — |
+| DP.D.259 | scaffold-инициация ≠ point-capture ≠ онтологическая интеграция (три роли производства Pack-знания) | D | — | active |
+| DP.D.260 | «Обнаружение → действие» контур ≠ «литерал → вычисленное» (диагностика gap-ов в скаффолдах) | D | — | active |
+| DP.D.261 | Parliament Model (Платформа) ≠ Local Coordination Hub (IWE) | D | — | active |
+| DP.D.262 | Platform (L2) ≠ IWE Template (L3) ≠ Personal IWE (L4) — контуры системы | D | — | active |
+| DP.D.263 | Контуры (L1-L4) ≠ Тиры (T0-T4 + TM/TA/TD) | D | — | active |
+| DP.D.264 | Method (уровень роли) ≠ Instrument (уровень назначения) | D | — | active |
+| DP.D.265 | Кастомизация агента (Harness Engineering) ≠ Дообучение (Fine-Tuning) | D | — | active |
+| DP.D.266 | Баллы (геймификация) ≠ Бонусы (лояльность) ≠ Ступень (квалификация) | D | — | active |
+| DP.D.267 | Context Engineering ≠ Prompt Engineering | D | — | active |
+| DP.D.268 | In-memory session state (auto-cleanup on redeploy) ≠ Persistent session state без TTL (zombie accumulation) | D | — | active |
+| DP.D.269 | content_role ≠ process_position (двухосная модель роли в multi-agent peer-сессии) | D | — | active |
+| DP.D.270 | Косметический баг ≠ Operational alert | D | — | active |
+| DP.D.271 | pool.acquire(timeout) ≠ command_timeout в asyncpg | D | — | active |
+| DP.D.272 | IWE-в-браузере ≠ перенос в Claude.ai ≠ урезанная копия VS Code | D | — | active |
+| DP.D.273 | Стратегическая доменная роль ≠ infrastructure-agent | D | — | active |
+| DP.D.274 | Negative definition ≠ Positive definition (для кодификации craft) | D | — | active |
+| DP.D.275 | Голос (Voice) ≠ Тон (Tone) агента | D | — | active |
+| DP.D.276 | «Двери» ≠ «Полосы» в сегментации аудиторий | D | — | active |
+| DP.D.277 | P2W: «Principles-to-Work» (deprecated) ≠ «Problem-to-Work» (canonical) | D | — | active |
+| DP.D.278 | Прерывистый отказ ≠ Непрерывная деградация | D | — | draft |
+| DP.D.279 | Шкала серьёзности ≠ Идентификатор находки | D | — | draft |
+| DP.D.280 | Две оценки одного конструкта в разное время несравнимы без совпадающей методологии | D | — | draft |
+| DP.D.284 | `--allowedTools` в headless Claude Code принимает только полные namespaced имена MCP-инструментов | D | — | draft |
+| DP.D.285 | Разделитель оси О: конкретный экземпляр, не глагол-отношение | D | — | draft |
+| DP.D.286 | «Нет данных» vs ложный «недоступен»/«0» в дашборде | D | — | draft |
+| DP.D.287 | Прикладное мастерство = личное, не платформенное | D | — | draft |
+| DP.D.288 | Быстрое закрытие vs Полное закрытие (сессия/день/неделя/месяц) | D | — | draft |
+| DP.D.289 | Лестница ИИ-агентов: чат-бот ≠ stateless-агент ≠ stateful-агент с памятью пользователя ≠ агент с непрерывной личностью | D | Четыре ступени ИИ-агентов различаются техническим носителем, непрерывностью личности и владельцем памяти; ступень не измеряет культуру, мастерство, качество или полномочия. | active |
+| DP.D.290 | Измерительный вопрос ≠ Интервенционный вопрос | D | Вопрос, питающий gate/метрику, формулируется без пресуппозиций (искажают самоотчёт); интервенционный вопрос (рефлексия собеседника) может использовать пресуппозицию, если её можно отвергнуть без цены. | active |
+| DP.D.291 | Вещь (физический объект) ≠ «вещь» (разговорное «нечто») | D | В обучающих и методических текстах «вещь» зарезервирована за физическими объектами; для ментального - «пункт/мысль/идея/различение»; в живом чате разговорное употребление допустимо. | active |
+| DP.D.292 | Подписка (Pack-каталог) ≠ Поделиться (обычный репозиторий) | D | Формальная подписка через каталог применима только к Pack/DPF; обычные репозитории передаются вручную, без каталожного механизма. | active |
+| DP.D.293 | Self-referential verification ≠ third-party verification | D | Сравнение двух подконтрольных себе значений ≠ сверка с независимым источником; третий член «семьи false-green различений». | active |
+| DP.D.294 | Карантин недоверенного человеческого события ≠ обнаружение подделки агентского события | D | Защита от недоверенного, но подлинного источника (карантин) — не то же самое, что защита от подделки авторства (нужна подпись, не сверка по строке). | active |
 | DP.ECON.001 | Points Engine — движок начисления баллов | ECON | Доменная модель системы баллов: сущности, инварианты, формула, потоки. Source-of-truth для Points Engine (WP-121, WP-311). Текущая реализация: база rewards (Neon). | draft |
 | DP.EXOCORTEX.001 | Модульный экзокортекс | EXOCORTEX | 3-слойная архитектура инструкций ИИ-агентов: CLAUDE.md + Memory + repo-CLAUDE.md | draft |
 | DP.FM.001 | Информация как знание | FM | Необработанная информация ошибочно принимается за формализованное знание без экстракции | draft |
@@ -230,10 +421,12 @@ Manifest updated: /Users/tserentserenov/IWE/PACK-digital-platform/pack/digital-p
 | DP.FM.128 | Pytest: тест не запускается из-за ImportError при collection (Python ≤3.9) | FM | — | — |
 | DP.FM.129 | Broken Symlink Silent Config Empty | FM | — | — |
 | DP.FM.130 | Os Expanduser No Shell Vars | FM | — | active |
+| DP.FM.131 | Incomplete Lifecycle Tooling Registry Rot | FM | — | active |
 | DP.FM.132 | Microservice Tier Sot Mismatch | FM | — | — |
 | DP.FM.133 | Backup Restore No 3Way Merge | FM | — | active |
 | DP.FM.134 | Vocabulary Split Aux Subsections | FM | — | — |
 | DP.FM.135 | Projection Rule No Backfill Fallback Mask | FM | — | — |
+| DP.FM.136 | Unanchored Grep Frontmatter False Positive | FM | — | — |
 | DP.FM.137 | Asymmetric Alert Suppression Paths | FM | — | — |
 | DP.FM.138 | Shared Db Without Env Discriminator | FM | — | — |
 | DP.FM.139 | Llm Proxy Default Timeout Too Short | FM | — | — |
@@ -266,6 +459,182 @@ Manifest updated: /Users/tserentserenov/IWE/PACK-digital-platform/pack/digital-p
 | DP.FM.166 | Schema Consumer Contract Breach | FM | — | draft |
 | DP.FM.167 | Тихий False от upstream отключает except-fallback | FM | — | draft |
 | DP.FM.168 | Метрика=0 для активного пользователя: code-review фильтра до проверки raw-данных | FM | — | draft |
+| DP.FM.169 | Тихий fallback в content pipeline: acceptance PASS при деградации содержания | FM | — | draft |
+| DP.FM.170 | Literal Guard Pattern Mismatch On Day One | FM | Guard проверяет наличие коммита через жёсткое совпадение текста, но реальные коммиты используют другой синтаксис. Guard сломан в момент деплоя. | — |
+| DP.FM.171 | Ui Visibility Vs Code Access | FM | — | — |
+| DP.FM.186 | Append Only Phantom Early Writer | FM | — | — |
+| DP.FM.187 | Raw Template Execution Silent Artifacts | FM | — | — |
+| DP.FM.188 | Shared Db Owner Nonattribution | FM | — | — |
+| DP.FM.189 | Hash Without Prev Chain False Immutability | FM | — | — |
+| DP.FM.190 | Validator No Enforcement Point | FM | — | — |
+| DP.FM.191 | Source-of-truth в смертной папке РП: закрытие РП ломает внешние ссылки | FM | SoT-файл создан внутри рабочей папки РП; при закрытии РП уходит в архив — внешние ссылки из платформенных файлов становятся битыми без сигнала. | active |
+| DP.FM.192 | Subshell Redirect Silences Exit Code | FM | — | — |
+| DP.FM.193 | Git Dead Hook Core Hookspath | FM | — | — |
+| DP.FM.194 | Launchd Stale Pid Port Occupation | FM | — | — |
+| DP.FM.195 | Retroactive history cleanup to hit deadline (ретроактивная чистка истории ради дедлайна) | FM | — | active |
+| DP.FM.196 | Deferred Sql In Auto Executed Migration File | FM | — | — |
+| DP.FM.197 | Replay Tool Misidentified As Incoming Buffer | FM | — | — |
+| DP.FM.198 | Crypto Shredding Not Gdpr Erasure | FM | — | — |
+| DP.FM.199 | Role Revoke Schema Owner Bypass | FM | — | — |
+| DP.FM.200 | Audit Log Missing Source Service | FM | — | — |
+| DP.FM.201 | Bsd Gnu Sed Ampersand Escaping | FM | — | — |
+| DP.FM.202 | Multiple Registries One Entity Drift | FM | — | — |
+| DP.FM.203 | Deployed Consensus Not Final Verification | FM | — | — |
+| DP.FM.204 | Multi Row Insert Forks Trigger Chain | FM | — | — |
+| DP.FM.205 | Fsm Intermediate State Without Exit Path | FM | — | — |
+| DP.FM.206 | Ddl In Ensure Schema Locks Every Run | FM | — | — |
+| DP.FM.207 | Grep Keyword Not Anchored To Header False Green | FM | — | — |
+| DP.FM.208 | Bash32 Ifs Tab Nosplit | FM | — | draft |
+| DP.FM.209 | Sql Injection Fstring Parameter | FM | — | draft |
+| DP.FM.210 | Zsh Bsd Grep Multiline False Green | FM | — | draft |
+| DP.FM.211 | Gitignore Env Pattern Incomplete | FM | — | draft |
+| DP.FM.212 | git filter-branch --all уничтожает refs/stash (multi-parent) | FM | — | — |
+| DP.FM.213 | git filter-branch на текущей ветке синхронизирует worktree — файлы физически удаляются | FM | — | — |
+| DP.FM.214 | Zsh Word Split Bsd Grep Multiline False Green | FM | — | draft |
+| DP.FM.215 | Semaphore Agent Id Race Parallel Sessions | FM | — | draft |
+| DP.FM.216 | Multi Owner Aggregate Policy Granularity | FM | — | draft |
+| DP.FM.217 | Shell Pid Not Agent Session Pid | FM | — | draft |
+| DP.FM.218 | Wrong Diagnosis Hides Real Bug | FM | — | draft |
+| DP.FM.219 | Type Cast In Where Breaks Index | FM | — | — |
+| DP.FM.220 | Health Check Ddl Side Effect False Fail | FM | — | — |
+| DP.FM.221 | Timezone Msk Utc Date Comparison False Nudge | FM | — | — |
+| DP.FM.222 | Verbal Permission Not Process Env | FM | — | — |
+| DP.FM.223 | Verifier Hallucinated Verdict with Zero Tool Calls | FM | — | active |
+| DP.FM.224 | Smart Sync Stub Exists Not Local | FM | — | — |
+| DP.FM.225 | rsync --delete с пустой delta-staging директорией уничтожает все артефакты | FM | — | — |
+| DP.FM.226 | git worktree add из remote-ветки создаёт detached HEAD — push без явного refspec падает | FM | — | — |
+| DP.FM.227 | Bash set -e: [ cond ] && cmd внутри функции теряет exemption — функция возвращает exit 1 | FM | — | — |
+| DP.FM.228 | Railway liveness probe падает на 401 при /health за auth | FM | — | — |
+| DP.FM.229 | LLM aggregator single-key SPOF: model-fallback список не защищает от ключа с limit | FM | — | draft |
+| DP.FM.230 | return вместо raise в async-воркере маскирует сбой через exit(0) | FM | — | draft |
+| DP.FM.231 | Ambiguous parameter name carrying two semantic axes → silent wrong result | FM | — | active |
+| DP.FM.232 | Phantom field: моделировать поле, которого нет в реальном выходе источника | FM | — | draft |
+| DP.FM.233 | Форма записи append-only журнала изменена без подъёма schema_version | FM | — | draft |
+| DP.FM.234 | Provider migration tail — offline scripts stay on old provider | FM | После миграции online-путей на новый LLM/API-провайдер offline-скрипты (ingestion, cron, переиндексация, инструменты разработчика) молча продолжают использовать старый провайдер, пока не будут запущены вручную. | — |
+| DP.FM.235 | Eager framework context bloat: служебный каркас агента съедает контекст-бюджет до полезной работы | FM | — | draft |
+| DP.FM.236 | Преждевременная инвалидация кеша: сброс ДО успешного promote | FM | — | draft |
+| DP.FM.237 | Provenance-стейт стража вне репо: решение работает на одной машине, невидимо CI | FM | — | draft |
+| DP.FM.238 | Self-referential exemption: whitelist исключений в одном репо с аудитором | FM | — | draft |
+| DP.FM.239 | Архитектурное решение не зафиксировано в VCS: тихий сбой без видимого следа | FM | — | draft |
+| DP.FM.240 | Откат одного параметра без связанного: риск перетекает в новую ветку | FM | — | draft |
+| DP.FM.241 | Полисемия термина-источника: новое различение наследует двойственность и порождает баг-спутник | FM | — | draft |
+| DP.FM.242 | Ложная аналогия по поверхностному сходству API: вынужденный констрейнт ≠ выбранная настройка | FM | — | draft |
+| DP.FM.243 | Детерминированный расчёт делегирован LLM: правдоподобная заглушка вместо результата | FM | — | draft |
+| DP.FM.244 | Staged-delete другого агента поглощается коммитом при multi-agent git-работе | FM | — | draft |
+| DP.FM.245 | Inline-комментарий не обходит валидатор присутствия литерала | FM | — | draft |
+| DP.FM.246 | Stale Active Wp In Memory Table | FM | Quick Close не включает шага обновления MEMORY.md — закрытый РП остаётся в таблице «Текущая работа» как активный до следующего явного протокола. | — |
+| DP.FM.247 | Payment Api Ambiguous Terminal Status | FM | — | — |
+| DP.FM.248 | Metric Threshold Unit Rename | FM | — | — |
+| DP.FM.249 | Env-var с устаревшим дефолтом переименованного репо | FM | — | draft |
+| DP.FM.250 | FETCH_HEAD race: параллельные git pull на одном рабочем дереве задваивают файл | FM | — | — |
+| DP.FM.251 | OnBootSec gap collapse: начальный зазор между таймерами схлопывается при долгой uptime | FM | — | — |
+| DP.FM.252 | git pull.rebase=true глобально переопределяет --ff-only, направляя команду в rebase-логику | FM | — | — |
+| DP.FM.253 | Инструмент читает legacy-источник после переезда source of truth — прод не видит новых данных | FM | — | draft |
+| DP.FM.254 | LLM silent truncation: finish_reason=length без проверки записывает частичный вывод | FM | — | draft |
+| DP.FM.255 | Transitive shim dependency: пакет используется только как HTTP-клиент для стороннего провайдера, блокирует CI | FM | — | draft |
+| DP.FM.256 | Conditional LLM cleanup: постобработка зависит от входных данных → частичная утечка разметки | FM | — | draft |
+| DP.FM.257 | Railway project-scoped токен: неверный заголовок `Bearer` вместо `Project-Access-Token` → 401 | FM | — | draft |
+| DP.FM.258 | Parallel agent branch switch in shared checkout | FM | — | — |
+| DP.FM.259 | Measurement gaming — form checklist completion without substance | FM | — | — |
+| DP.FM.260 | Check infrastructure path resolution error masked as logic error | FM | — | — |
+| DP.FM.262 | Shared Error Db Env Leak | FM | — | — |
+| DP.FM.263 | Git Copy Instead Of Move Cross Repo | FM | — | — |
+| DP.FM.264 | Housekeeping Semaphore Missing Slug | FM | — | — |
+| DP.FM.265 | Catch-all exception in fallback function masks systematic errors as normal behaviour | FM | — | active |
+| DP.FM.266 | Exit Code Not Structural Correctness | FM | — | — |
+| DP.FM.267 | Publish Job In Mirror Not Source | FM | — | — |
+| DP.FM.268 | Checkout Persist Credentials Overrides App Token | FM | — | — |
+| DP.FM.269 | Time Window Scope Gate Parallel Agents | FM | — | — |
+| DP.FM.270 | Bootstrap Migration Drift Multi Version | FM | — | — |
+| DP.FM.271 | Автоматический ремонт перезаписывает файлы с owner:user | FM | — | — |
+| DP.FM.272 | mtime как критерий scope-gate недостаточен при headless-операциях | FM | — | — |
+| DP.FM.273 | GitHub List API обрезает результат при превышении page size без явной ошибки | FM | — | — |
+| DP.FM.274 | psql без ON_ERROR_STOP=1 в heredoc: SQL-ошибка не останавливает скрипт | FM | — | active |
+| DP.FM.275 | Serverless DB cold-start: первый запрос после паузы транзиентно падает | FM | — | active |
+| DP.FM.276 | Regex верификатора LLM-вывода не учитывает вариативность пунктуации → ложный негатив | FM | — | active |
+| DP.FM.277 | Dispatch по структурному тегу вместо содержимого секции: ветка никогда не срабатывает | FM | — | active |
+| DP.FM.278 | Cloudflare AI Workers getEmbedding: HTTP 500 при таймауте — не логическая ошибка | FM | — | active |
+| DP.FM.279 | Day Open hook не транзитивно вызывает дочерние скрипты | FM | — | active |
+| DP.FM.280 | Cross Db Staging Tables Must Exist On Both Ends | FM | — | candidate |
+| DP.FM.281 | Iterative Edit Regression in Untouched Parts (Регрессия конкретности при итеративной правке) | FM | При итеративной правке текста проверяется только дельта изменений, а не весь текст целиком. В результате нетронутые фрагменты регрессируют: ранее конкретные формулировки становятся абстрактными, потому что правка одного блока восстанавливает абстракцию в соседнем. | active |
+| DP.FM.282 | github.event.commits Null on workflow_dispatch (Отсутствие commits при ручном триггере) | FM | При запуске GitHub Actions через workflow_dispatch поле github.event.commits отсутствует (null), а не пустой массив. toJSON(null) возвращает строку «null», и jq .[] завершается ошибкой вместо пустого результата. | active |
+| DP.FM.283 | Dead Pipeline Step with No Output Consumer (Мёртвый шаг конвейера: выход без потребителя) | FM | Шаг конвейера объявляет Выход, но потребителя этого Выхода внутри контура нет. Шаг становится мёртвым: он выполняется, но его результат никем не используется. Типичный сценарий — нарушение порядка refresh → read: мёртвый шаг стоит между обновлением данных и их чтением. | active |
+| DP.FM.284 | Dead Env Var with Live Secret (Мёртвая env-переменная с живым значением секрета) | FM | При ротации или переключении LLM-бэкенда старый API-ключ остаётся как env-переменная в деплой-платформе. Код уже переключился на новый бэкенд и ключ не читает, но ключ живёт в сервисе: ненужный доступ, ложное ощущение безопасности. | active |
+| DP.FM.285 | hasExtraUsageEnabled Invisible Overage (Невидимое автосписание за превышение квоты Claude Max) | FM | Флаг hasExtraUsageEnabled: true в ~/.claude.json разрешает Anthropic автоматически списывать за превышение квоты подписки Claude Max. Флаг не виден в Claude Code UI — нужно проверять Anthropic Console. При расследовании регулярных API-расходов без явного кода-потребителя проверять этот флаг в первую очередь. | active |
+| DP.FM.286 | Silent Semantic Loss on Hot-File Compression (Тихая потеря смысла при сжатии hot-файла) | FM | При LLM-сжатии hot-файлов (CLAUDE.md, distinctions.md) агент теряет семантику правил или различений — без явной ошибки. Детектор противоречий фиксирует только downstream-симптом (путаницу терминов в действиях агента), а не upstream-событие (момент сжатия). Разрыв между потерей и обнаружением = 1-2 хода. | active |
+| DP.FM.287 | Параллельное авторство одного Pack-файла двумя агентами → тихий дрейф версий | FM | — | active |
+| DP.FM.288 | Shell-гейт: NUL-разделитель не сгенерирован → цикл выполняет 0 итераций → exit 0 | FM | — | active |
+| DP.FM.289 | SQLite date() возвращает NULL: offset без двоеточия (+HHMM) не распознаётся | FM | — | active |
+| DP.FM.290 | Apple Health resting_heart_rate: несколько строк на дату — выбирать по received_at DESC | FM | — | active |
+| DP.FM.291 | Промпт/скрипт не мигрирован в service-репо при переезде протокола — тихая развилка версий | FM | — | active |
+| DP.FM.292 | JWT-single-flag: достаточен для 1 продукта, ломается при N типах | FM | — | active |
+| DP.FM.296 | Некорректный путь в routing-vocab молча блокирует KE — defer вместо accept | FM | — | active |
+| DP.FM.297 | Денормализованный счётчик/enum в шапке артефакта молча дрейфует от таблицы-факта в теле | FM | — | active |
+| DP.FM.298 | Lifecycle-скрипт ищет по устаревшему glob-паттерну — молчаливый no-op при смене конвенции | FM | — | active |
+| DP.FM.299 | Критерий верификатора без описанного addressed-пути делает механический PASS недостижимым | FM | — | active |
+| DP.FM.300 | Исключение кода retry-механизма поглощается внешним try/except | FM | — | active |
+| DP.FM.334 | Network hang in iterator loop | FM | — | active |
+| DP.FM.335 | Install/update скрипт безусловно перезаписывает конфиг пользователя | FM | — | active |
+| DP.FM.336 | Resource-picker отбирает по recency без фильтра active-status | FM | — | active |
+| DP.FM.337 | ArchGate проверяет новую функцию, не регрессию соседних сервисов | FM | — | active |
+| DP.FM.338 | Month-Range Set Filter Drops Middle Months | FM | set{from.month, to.month} фильтрация пропускает средние месяцы при 30-дневном окне, охватывающем 3+ календарных месяца. Исправление: walk с инкрементом месяца и year rollover. | draft |
+| DP.FM.339 | Diff-aware guard слеп к indirect-обходу (запрещённый вызов рождается в рантайме через переменную/генерацию) | FM | — | draft |
+| DP.FM.340 | Cross-repo импорт на уровне модуля без checkout-guard | FM | — | active |
+| DP.FM.341 | Шлюз согласия с отброшенным возвращаемым значением | FM | — | active |
+| DP.FM.342 | Exact-token replace без ограничения строкой H1 даёт ложные срабатывания при выравнивании ID | FM | — | active |
+| DP.FM.346 | wp-sync-bundle.sh слепой к markdown-зачёркиванию: done-строка выглядит как pending | FM | — | draft |
+| DP.FM.347 | Partial fix одного экземпляра bug-класса: создаёт иллюзию безопасности при живых соседних экземплярах | FM | — | draft |
+| DP.FM.348 | re.sub: пользовательский текст с backslash в replacement → crash (invalid backreference) | FM | — | draft |
+| DP.FM.349 | Lookup по значению поля YAML: count > 1 → молчаливый выбор случайного файла | FM | — | draft |
+| DP.FM.350 | Нетранзакционный DELETE+INSERT в индексаторе чанков теряет данные при прерывании | FM | — | draft |
+| DP.FM.351 | ON CONFLICT DO NOTHING молча обрывает цепочку parent-chunk | FM | — | draft |
+| DP.FM.352 | Живая интерактивная сессия агента вступает в гонку с headless-вызовами за OAuth-токен | FM | — | draft |
+| DP.FM.353 | Ошибочный путь env-var маскируется локальной копией скрипта | FM | — | draft |
+| DP.FM.354 | Сравнение хэшей для 3-way-merge файлов структурно не работает без базового хэша | FM | — | draft |
+| DP.FM.355 | Moonshot прямой API-ключ умер 401 — рабочий fallback: OAuth-подписка kimi login | FM | — | draft |
+| DP.FM.356 | Cron-конвейер с неявным пропуском strategy_day — нужен явный лог пропуска | FM | — | draft |
+| DP.FM.357 | Массовая архивация РП удаляет активные runtime-кэши, если они лежат в inbox/WP-N/cache/ | FM | — | draft |
+| DP.FM.358 | git worktree не открывает одну ветку дважды — для параллельных агентов нужна per-session branch | FM | — | draft |
+| DP.FM.359 | PENDING-инструкции в headless-скаффолде не выполняются — нужен детерминированный скрипт-забор | FM | — | draft |
+| DP.FM.360 | Прод-сервис вызывает LLM-провайдера напрямую в обход прокси — невидимые расходы | FM | — | draft |
+| DP.FM.361 | Коллизия кода сервисного обещания в реестре при назначении по «max+1» | FM | — | draft |
+| DP.FM.362 | Проверка наличия структуры ловит контент-паттерн внутри ячеек — false positive | FM | — | draft |
+| DP.FM.363 | Внутренняя нестыковка секций одного living-документа | FM | — | draft |
+| DP.FM.364 | Эмодзи в имени сущности дублируется при рендере | FM | — | draft |
+| DP.FM.365 | session-guard: warn-блок молчит при переименовании семафора | FM | — | draft |
+| DP.FM.366 | check-trace-satisfaction возвращает vacuous ok при нулевых гейтах | FM | — | draft |
+| DP.FM.367 | Same-code sweep по многим файлам оставляет протухшие cross-ref'ы | FM | — | draft |
+| DP.FM.368 | Хук вызывает скрипт с несуществующим флагом — глобальный fail-closed на все коммиты | FM | — | draft |
+| DP.FM.369 | Односторонний template-sync откатывает фиксы, сделанные в приёмнике | FM | — | draft |
+| DP.FM.370 | Производный вид молча теряет строки при несовпадении формата | FM | — | draft |
+| DP.FM.371 | Сторож в том же домене отказа не заметит собственную смерть | FM | — | draft |
+| DP.FM.372 | Автокоммит update-конвейера может утащить пользовательский конфиг с секретами в публичный форк | FM | — | draft |
+| DP.FM.373 | Карта маршрутизации отвечает «какой тип куда», не «какой домен ближе» | FM | — | draft |
+| DP.FM.374 | Артефакт задеплоен, но не подключён к вызывающему чек-листу — wiring gap | FM | — | draft |
+| DP.FM.375 | Два каталога с общим ID-пространством: потребители старого молча получают устаревшие версии | FM | — | draft |
+| DP.FM.376 | Демотирование полных текстов в lazy меняет пути файлов — linkcheck обязателен как отдельный шаг | FM | — | draft |
+| DP.FM.378 | Дублирующий канал доставки зависимости — латентный обрыв сборки при инвалидации кеша | FM | — | draft |
+| DP.FM.379 | Самообходимый секрет-маркер: маркер исключения из проверки сам является секретом | FM | — | draft |
+| DP.FM.380 | Race condition UTC-логгер vs локальный time-check при пересечении дня | FM | — | draft |
+| DP.FM.381 | Remote-aware guard: git fetch + log HEAD..origin вместо bare git log | FM | — | draft |
+| DP.FM.382 | CI-проверка на своём коммите, не на размере диффа | FM | — | draft |
+| DP.FM.383 | Скрипт-напоминалка + WakeSystem = гонка инициализации | FM | — | draft |
+| DP.FM.384 | Canonical repo path breaks under worktree isolation | FM | — | active |
+| DP.FM.385 | Lock ownership check compares mismatched identity formats | FM | — | active |
+| DP.FM.386 | Переход на фоновый детач тихо теряет таймаут-подстраховку синхронного ожидания | FM | — | active |
+| DP.FM.387 | Опциональный шаг без явного else определяет итоговый exit-код обязательной операции | FM | — | active |
+| DP.FM.388 | Специфичный exit-код проверяется после общей ветки «любой ненулевой = fail» | FM | — | active |
+| DP.FM.389 | Один коммит-развязка может откатывать одновременно markdown-карточки и исполняемый код | FM | — | active |
+| DP.FM.390 | Блайнд git stash pop орфанного автостэша без построчной проверки deleted: | FM | — | active |
+| DP.FM.391 | SKIP-ветка с exit 0 в обход общего finalize-пути проглатывает ранее записанный провал | FM | — | active |
+| DP.FM.392 | Naive text read of serializer-quoted value accumulates escaping on every round-trip | FM | — | draft |
+| DP.FM.393 | Runtime-зеркало неотличимо от исходного репозитория: удаляется чистками, гонка тиков без лока оставляет его битым | FM | — | draft |
+| DP.FM.394 | Сквозной побочный эффект реализован только в одном из нескольких входных путей операции | FM | — | draft |
+| DP.FM.395 | Смена подключения источника — чтение сразу после переключения возвращает данные старого источника | FM | — | active |
+| DP.FM.396 | Аварийный путь уведомления обходит общий слой дедупликации | FM | — | active |
+| DP.FM.397 | Отменённая миграция не долетела до код-читателя — симптом увёл от причины | FM | — | active |
+| DP.FM.398 | Построчный decrypt внутри SQL WHERE и молчаливый возврат шифротекста при недоступном ключе | FM | — | active |
+| DP.FM.399 | Nullable булево поле стороннего API проверено строгим сравнением с False без ветки на None | FM | — | draft |
 | DP.IWE.001 | Intellectual Work Environment (IWE) | IWE | IWE — персональная интегрированная среда для интеллектуальной работы. Описывается через 5 архитектурных видов (ISO 42010): системы (U.System), описания (U.Description), роли (U.RoleAssignment), методы (U.MethodDescription), рабочие продукты (U.Work). Триада A.7: Роль → Метод → Рабочий продукт. Позиционирование: почему именно IWE, а не агенты/экзокортекс/FPF по отдельности. | draft |
 | DP.IWE.002 | IWE Template & Setup | IWE | Практическое знание о шаблоне IWE: установка, ежедневная работа (ОРЗ), кастомизация (strategy_day, AUTHOR-ONLY зоны, конфиги), роли, обновление, FAQ. Source-of-truth для бота и MCP. | draft |
 | DP.IWE.003 | Gateway-архитектура IWE | IWE | — | active |
@@ -279,7 +648,9 @@ Manifest updated: /Users/tserentserenov/IWE/PACK-digital-platform/pack/digital-p
 | DP.IWE.011 | IWE Runtime Host Contract | IWE | — | draft |
 | DP.IWE.011-adapter-claude-code | Claude Code Adapter for IWE Host Contract | IWE | — | active |
 | DP.IWE.011-adapter-headless | Headless Adapter for IWE Host Contract | IWE | — | active |
-| DP.KR.001 | Маршрутизация знаний IWE | KR | Полная карта маршрутизации: какой тип контента куда записывать — от ZP до memory/, от Pack до 0.9.Inbox. Единый source-of-truth для агента и пользователя | draft |
+| DP.IWE.012 | Talk Mode — голосовой surface поверх IWE-сессии | IWE | — | active |
+| DP.KR.001 | Маршрутизация знаний IWE | KR | Полная карта маршрутизации: какой тип контента куда записывать — от ZP до memory/, от Pack до 0.9.Inbox. Единый source-of-truth для агента и пользователя | active |
+| DP.KR.002 | Пользовательская карта маршрутизации знаний | KR | Карта маршрутизации разнотипного материала пользователя (4 онтологических класса + Praxis) → дом + режим (index/pointer/external). Отличие от DP.KR.001: та — агентская, ~22 платформенных типа; эта — пользовательская: материал жизни и работы. | active |
 | DP.KR.030 | Принцип триады учёт-доступ-аудит | KR | Три функции институционального контроля — Учёт, Доступ, Аудит — должны быть структурно разделены. Совмещение любых двух из трёх в одной роли нарушает принцип независимости контроля. KR.030 = foundation серии (delivered WP-214). KR.031–033 = refinement-принципы каждой ветки; отложены, создаются при отдельном РП по необходимости. Серия KR.030–039 зарезервирована. | active |
 | DP.M.001 | Извлечение знаний | M | Трансформация сырой информации в Pack-совместимые сущности и DS docs/ через обнаружение, классификацию, двойной routing и формализацию | draft |
 | DP.M.002 | Применение стратегического DDD | M | Метод применения стратегического DDD к Pack и экзокортексу: BC mapping, UL extraction, Context Map для inter-agent integration | draft |
@@ -372,7 +743,7 @@ Manifest updated: /Users/tserentserenov/IWE/PACK-digital-platform/pack/digital-p
 | DP.M.089 | Ф0-исследование cost baseline перед LLM-оптимизацией | M | — | draft |
 | DP.M.090 | Mutation Testing для CI Enforcement Guards в Pack-репо | M | — | draft |
 | DP.M.091 | Scope Guard — enforcement Parliament-модели через enum + schema isolation | M | — | active |
-| DP.M.092 | Infra Artifact As Create Flow Step | M | — | active |
+| DP.M.092 | Infra Artifact As Create Flow Step | M | — | superseded |
 | DP.M.093 | CI артефакт встраивается в create-flow, не отдельная задача | M | — | active |
 | DP.M.094 | Dual-signal enforcement gate для ритуального перехода | M | — | active |
 | DP.M.095 | Atomic cross-repo terminology sync | M | — | active |
@@ -410,6 +781,7 @@ Manifest updated: /Users/tserentserenov/IWE/PACK-digital-platform/pack/digital-p
 | DP.M.140 | Двухфазный жизненный цикл онтологических терминов: forming → formalized | M | — | draft |
 | DP.M.141 | Выбор source в pack_refs: ID Pack vs docs + ontology_anchor | M | — | — |
 | DP.M.142 | CI Setup Flag Mode Separation | M | — | draft |
+| DP.M.144 | Digital Twin staleness diagnostic — calc_at before code | M | — | draft |
 | DP.M.145 | Terminology replace — multi-pass verify through peer agent | M | — | draft |
 | DP.M.146 | Working-hypothesis marker with verification source | M | — | — |
 | DP.M.147 | Semantic-first / Performance-later layered integration | M | — | draft |
@@ -469,7 +841,7 @@ Manifest updated: /Users/tserentserenov/IWE/PACK-digital-platform/pack/digital-p
 | DP.M.205 | Gamification Rate Limit by Event Controllability | M | — | — |
 | DP.M.206 | Fast-fail-and-restart предпочтительнее in-process reconnect когда состояние коннекта = source-of-truth подписки | M | — | active |
 | DP.M.207 | Explicit choice до stateful default при первом входе | M | — | active |
-| DP.M.208 | Diagnostics до behavioral nudge при stuck-сегменте | M | — | active |
+| DP.M.208 | Diagnostics до behavioral nudge при stuck-сегменте | M | — | superseded |
 | DP.M.209 | Dry-run = 50% production migration: полный checklist с явным блокером | M | — | active |
 | DP.M.210 | Трёхуровневая сегментация застрявших пользователей (α/β/γ) для диагностики bottleneck | M | — | active |
 | DP.M.211 | Диагностика L1 FAIL в concept-coverage по регистрационному зазору | M | — | active |
@@ -477,11 +849,15 @@ Manifest updated: /Users/tserentserenov/IWE/PACK-digital-platform/pack/digital-p
 | DP.M.213 | UPSERT + xmax=0 — атомарное определение INSERT vs UPDATE | M | — | active |
 | DP.M.214 | Silent OAuth Token Provisioning — провиженинг через session cookie | M | — | active |
 | DP.M.215 | SQL NOT EXISTS guard для predicate-based row exclusion | M | — | active |
+| DP.M.216 | DNS A-record cutover — zero-downtime переезд домена | M | — | active |
 | DP.M.217 | Glue Requires Executor Pipeline Decomposition | M | — | active |
 | DP.M.218 | Defense-in-depth протокола: Close-check + Open-autofix | M | — | active |
 | DP.M.219 | BY-SCRIPT маркер — идемпотентная авто-инжекция в шаблонный файл | M | — | active |
 | DP.M.220 | Threshold-or-time авто-коммит с daily squash | M | — | active |
+| DP.M.221 | Infrastructure Snapshot Living Artifact | M | — | draft |
+| DP.M.222 | Event Type Three Component Atomic Deploy | M | — | — |
 | DP.M.223 | Marp тёмная тема — layout-классы для структурированных презентаций | M | — | — |
+| DP.M.224 | Двухшаговый онбординг бота: путь → конфигурация | M | — | draft |
 | DP.M.225 | Identity-anchor персонаж в семинаре | M | — | draft |
 | DP.M.226 | Прогрессивное заполнение карточки в семинаре (3 точки) | M | — | draft |
 | DP.M.230 | Двухуровневая защита async replay-loop от infinite retry (outer + per-event wait_for) | M | — | active |
@@ -571,6 +947,97 @@ Manifest updated: /Users/tserentserenov/IWE/PACK-digital-platform/pack/digital-p
 | DP.M.325 | Radar Analog Search Before Build | M | — | draft |
 | DP.M.326 | Crystallization Threshold | M | — | draft |
 | DP.M.327 | Multi Level Lookup Diagnostic Precision | M | — | draft |
+| DP.M.328 | Yaml Preload Pure Bash Lookup | M | — | draft |
+| DP.M.329 | Идемпотентность вебхука на уровне ограничения БД (ON CONFLICT DO NOTHING) | M | — | active |
+| DP.M.331 | Agent Audit Trail as Append-only Sidecar | M | Машиночитаемый журнал действий агента хранится как отдельный append-only файл (audit-<id>.jsonl) рядом с человекочитаемым тредом сессии. Записывает события, которых нет в треде: вызовы инструментов, чтение/запись файлов, коммиты. Включается в коммит хода → переживает git reset --hard. | — |
+| DP.M.332 | Sanity-guard quarantine pattern | M | Guard срабатывает двухслойно: (1) аномальная запись получает статус карантина, не финальный статус; (2) каждое срабатывание оставляет durable-след в инцидент-таблице. Уведомление эфемерно, инцидент-запись — нет. Решение о финализации отделено от детекции. | — |
+| DP.M.333 | Failure mode matrix per event type | M | Явная таблица 'тип события → режим отказа' как артефакт дизайна до реализации. Юридически значимые события (согласие) при сбое инфраструктуры принимаются в очередь и дозаписываются; привилегии честно ждут. Один дефолт для всей системы = архитектурная ошибка. | — |
+| DP.M.334 | Commented-out code with explanation as primary evidence of intentional disablement | M | При расследовании silent data gap первый поиск — git log --pickaxe + grep закомментированных строк с объяснением в планировщиках и main entry points. Закомментированный код с явным объяснением = primary evidence того, что компонент намеренно остановлен при миграции. | — |
+| DP.M.335 | Adversarial Layered Review for Security-Critical Components | M | Для security-critical компонентов первое «полное» решение — baseline для adversarial review, не финал. Peer последовательно ищет attack surface в принятом fix; каждый новый fix открывает следующую поверхность. 2-3 раунда существенно меняют архитектуру решения. | — |
+| DP.M.339 | Break-glass Key Distribution via Agent | M | При создании аварийного (break-glass) ключа агент играет роль генератора и передатчика: приватная часть показывается пилоту один раз, локальная копия удаляется. Хранение break-glass ключа — исключительно за человеком. Агент генерирует автоматический ключ и закрытый аварийный ключ в одной операции, но логика хранения у них разная. | — |
+| DP.M.340 | Skill Resource Guard: Open-first, Close-last | M | Любой скилл, изменяющий файлы, открывает ресурс-гуард как первый шаг (до первого Write/Edit в сессии) и закрывает как последний шаг (после push, best-effort). Паттерн предотвращает конкурентный доступ нескольких агентов к одним и тем же файлам в мульти-агентной среде. | — |
+| DP.M.341 | Verify Existing Security Pattern Before Implement | M | — | — |
+| DP.M.342 | Grant Execute Not Direct Table Access Via Security Definer | M | — | — |
+| DP.M.343 | App User Id Set Local Rls Bridge Shared Role | M | — | — |
+| DP.M.344 | Pre-apply discovery: фактический delta прода до применения схемы | M | — | active |
+| DP.M.345 | Render-Checklist Separation from Generator Script | M | — | active |
+| DP.M.346 | Dual Lens Publication Verification | M | Два параллельных субагента разной природы (конформность фреймворку / адверсарный SOTA-поиск) перед публикацией — диверсификация линз ловит разные классы ошибок, которые одна проверка не обнаруживает. | — |
+| DP.M.347 | Portrait First Reference Fallback | M | Рендер персонализированного артефакта: сначала читается пользовательский контекст (portrait), при отсутствии — graceful fallback на общий справочник. Интерфейс результата одинаков независимо от источника. | — |
+| DP.M.348 | Content First Audit Phase Order | M | — | — |
+| DP.M.349 | Commit Msg Guard Bypass Tags | M | — | — |
+| DP.M.350 | Idempotent SQL migration: DDL-guards для safe re-run | M | Каждый DDL-оператор в миграции должен быть idempotent: CREATE TABLE IF NOT EXISTS, DROP IF EXISTS, DO $$ BEGIN ... EXCEPTION WHEN duplicate_object ... END $$ для CREATE ROLE / GRANT. Принцип: миграция безопасна для N-кратного выполнения с одинаковым конечным состоянием. | — |
+| DP.M.351 | Neon pgbouncer advisory lock: 20×30s retry + infinite reconnect outer loop | M | — | active |
+| DP.M.352 | Pull-based offline-consent handover | M | При split cloud/local storage с ограниченным consent-режимом: облако пишет stub+TTL, возвращает 'принято в ожидании'; локальный инстанс при reconnect вытягивает и подтверждает. Адаптер stateless. Альтернатива push = потеря данных при offline. | — |
+| DP.M.353 | Event dedup window in routing catalog | M | Окно дедупликации события (dedup_window) зависит от семантики типа события, а не от архитектуры компонента. Параметр должен жить в routing_catalog.yaml рядом с маршрутами, не хардкодиться в Учётчике/воркере. Тест: можно ли изменить окно без деплоя компонента? | — |
+| DP.M.354 | consent_unverified infra-fault write-path | M | При недоступности consent-DB на write-path: записывать с меткой consent_unverified, не блокировать запись. Infra-сбой ≠ policy-deny. Fail-closed при infra-сбое = SPOF. Downstream аудитор видит метку и принимает решение. | — |
+| DP.M.355 | Reflex classify-before-llm-invoke dispatcher gate | M | В двухконтурном диспетчере (рефлекс + LLM) classify() по сигнатуре признаков должна вызываться ДО invoke_claude(). Нарушение: рефлекс-маршрут не экономит токены и не снижает latency. Дополнительный инвариант: confidence=0.0 для LLM-пути (неопределённая уверенность). | — |
+| DP.M.356 | Routing Gate: extend existing convention over parallel structure | M | При появлении нового типа контента/артефакта — сначала проверить существующую конвенцию (grep по SoT). Если существующий тип можно расширить новым полем frontmatter — расширять, не создавать параллельную структуру. Тест: «добавить поле к существующему типу = тот же результат?» Да → параллельная структура не нужна. | — |
+| DP.M.357 | Multistage pipeline carry-over: starvation guard via accumulators | M | Накопители между стадиями конвейера держат carry-over между итерациями: неизрасходованные единицы переходят в следующий прогон. Защищает от голодания последующих стадий при сбое предыдущей. Проектировочный инвариант: узкое место = самая медленная производящая стадия → автоматизировать первой. | — |
+| DP.M.358 | Grep existing planning slots before creating new ones | M | Перед добавлением нового слота/секции в систему планирования (DayPlan, WeekPlan, Strategy) — grep по шаблонам. Если слот с похожим назначением уже есть — наполнять его, не создавать параллельный. Нарушение = дрейф (OwnerIntegrity): два слота с одним смыслом. | — |
+| DP.M.359 | Static delta-aware lint for bare-commit guard | M | Grep по изменённым .claude/skills/** и scripts/** на bare `git commit -m` без pathspec; срабатывает только при коммите, вносящем новый bare-commit паттерн. Нет lifecycle, нет стейта, ловит регрессию. | — |
+| DP.M.360 | Server Side Auth Context Enrichment | M | — | — |
+| DP.M.361 | Histogram before reclassify | M | Перед переклассификацией команды/эндпоинта или изменением порога алерта собрать распределение латентности (P50/P90/P99) за N дней. Единичный алерт = выборка из 1, недостаточно для решения. | — |
+| DP.M.362 | Prefetch snapshot empty guard | M | Когда prefetch-запрос возвращает all-empty результаты (сбой сети/сервиса), не перезаписывать рабочий снапшот. Рабочий снапшот сохраняется и используется downstream-конвейером как fallback. | — |
+| DP.M.363 | FSM reset via write-ahead new key | M | Для сброса FSM-сессии записывать новый ключ с временным суффиксом (write-ahead), а не удалять существующий. Следующее сообщение получает новый session_id → FSM не находит записи → чистый контекст. Исключает race-condition при конкурентных сообщениях. | — |
+| DP.M.364 | Offline-fallback с явным TTL снапшота | M | При загрузке кеш-снапшота проверить три условия последовательно: отсутствие файла / повреждение JSON / устаревание >TTL. При любом — вернуть None и переключиться на локальные seeds. Инвариант: pipeline никогда не блокируется из-за недоступности снапшота. | — |
+| DP.M.365 | Граница безопасной компрессии инструктивного файла (peer-review как страж инварианта) | M | — | active |
+| DP.M.366 | Detector Baseline Forward Only | M | Ретроспективное сканирование без ground truth даёт ложную уверенность. Baseline нового детектора ставится с даты первого события с явными метками, не с даты создания скрипта. | — |
+| DP.M.367 | Per-Entity Advisory Lock for Concurrent Background Tasks | M | Два и более фоновых процесса, способных одновременно мутировать один и тот же объект, требуют advisory lock по идентификатору объекта. SELECT ... FOR UPDATE SKIP LOCKED обеспечивает serial execution для одного объекта без deadlock при параллельной обработке очереди. | — |
+| DP.M.368 | Per-file byte/token ratio calibration | M | MEDIAN_RATIO = медиана (bytes(f)/tokens(f)) по всем файлам выборки — не одиночный вызов токенайзера на конкатенации. Граничные эффекты BPE при склейке дают смещённое effective ratio, а не константу пофайловой нормализации. | — |
+| DP.M.369 | DRR Adequacy Pass | M | 6-вопросный чеклист ArchGate шаг 4.6: проверяет, что архитектурное/протокольное/продуктовое решение операционализировано, а не только записано. ≥1 ❌ → вернуться к детализации. | — |
+| DP.M.370 | Dual-source behavioral scanner | M | Детектор поведенческого паттерна в логах с двумя независимыми каналами: tagged (явная метка, confidence=high) + pattern-matched (regex, confidence=low). Каналы репортируются отдельно, не суммируются. Baseline — с даты первого tagged-события, не с даты создания скрипта. | — |
+| DP.M.371 | Байт/5 как прокси токенов при отсутствии API-доступа | M | — | draft |
+| DP.M.372 | flock: один общий лок на весь проход vs per-item при последовательной внутренней обработке | M | — | — |
+| DP.M.373 | Живое воспроизведение + снимок артефакта: детерминированное закрытие альтернативной гипотезы | M | — | — |
+| DP.M.374 | Webhook Jwt Identity Provider Auth | M | — | — |
+| DP.M.375 | Bidirectional Git Sync Split Timers | M | — | — |
+| DP.M.376 | Source Scoped Candidate Pool Retrieval | M | — | — |
+| DP.M.377 | Corpus Fanout Positioning Palette | M | — | forming |
+| DP.M.378 | Triple Check Public Platform Text | M | — | forming |
+| DP.M.379 | Условный запуск дорогостоящих шагов агента | M | — | draft |
+| DP.M.380 | Retry-директива с форматным якорем | M | — | — |
+| DP.M.381 | ВДВ-аудит конвейера на мёртвые Выходы | M | — | draft |
+| DP.M.382 | Squash-коммит с атрибуцией автора при публикации в публичный репо | M | — | draft |
+| DP.M.383 | Onboarding Work-Not-Learn Frame (Онбординг-фрейм «ты работаешь, не учишься») | M | — | active |
+| DP.M.384 | Close Known Gap Immediately During Review (Немедленное закрытие known-gap при ревью) | M | — | active |
+| DP.M.385 | Independent Agent Convergence as Confidence Signal (Совпадение независимых агентов = confidence signal) | M | — | active |
+| DP.M.386 | Mentor Context-Sufficiency Gate | M | — | draft |
+| DP.M.387 | Row Digest без mutable-полей для GDPR-совместимого ретро-якорения | M | — | active |
+| DP.M.388 | Backward compat при rename ключа Digital Twin | M | — | active |
+| DP.M.389 | Диагностика OAuth через последовательное исключение гипотез | M | — | active |
+| DP.M.390 | Keyword-триаж как масштабируемый batch-метод Knowledge Extraction | M | — | active |
+| DP.M.391 | M-мем антитезис как структурный крючок контента | M | — | active |
+| DP.M.392 | Встраивать паттерн из каталога в текст без называния кода | M | — | active |
+| DP.M.393 | T0-guard: условная активация сервисной клаузы | M | — | active |
+| DP.M.394 | 2-ступенчатый гейт совпадения в routing-vocab | M | — | active |
+| DP.M.395 | --build-host обязателен при деплое Docker-образа с Apple Silicon в Railway | M | — | active |
+| DP.M.396 | Карта целевой аудитории как инструмент контент-решений (Audience-Map-Driven Communication) | M | — | draft |
+| DP.M.397 | Терминологическая миграция «работа, не образование» (Terminology Migration: Work Not Learn) | M | — | draft |
+| DP.M.398 | Разные пути подключения к БД в одном репо — диагностика риска конфликта | M | — | draft |
+| DP.M.399 | Checkpoint и resume-on-crash для batch-прогонов с внешним API | M | — | draft |
+| DP.M.400 | BIGSERIAL-монотонность как tip-детектор без графового обхода | M | — | draft |
+| DP.M.401 | «Какой ход открылся» — явный вопрос при закрытии РП | M | — | draft |
+| DP.M.402 | World-research фаза перед дизайном нового типа конвейера — обязательна как Ф1 | M | — | draft |
+| DP.M.403 | Наблюдаемый сигнал подтверждения State-Transition Gate | M | — | draft |
+| DP.M.404 | Явный предмет рассуждения в Ритуале согласования | M | — | draft |
+| DP.M.407 | Тест L4-Personal vs L2-Platform: работает ли компонент без нашей инфраструктуры? | M | — | draft |
+| DP.M.409 | При закрытии gating-условия: проверить реализацию в смежных РП | M | — | draft |
+| DP.M.410 | Pull-only паттерн при разделении GitHub-организации: новая org тянет, не получает push | M | — | draft |
+| DP.M.411 | Override env-var для переиспользования guard в соседнем контексте без смены дефолта | M | — | draft |
+| DP.M.412 | Состояние перед уведомлением: идемпотентный порядок завершения | M | — | active |
+| DP.M.413 | Файловая блокировка: освобождение через trap на любом выходе | M | — | active |
+| DP.M.414 | Общий шлюз координации публикации: fetch + cherry-pick + retry вместо точного совпадения SHA | M | — | active |
+| DP.M.415 | Захват реального кода возврата вместо подавления ошибки на потенциально штатной коллизии | M | — | active |
+| DP.M.416 | Семафор карантинится сразу по подтверждённому успеху, не дожидаясь возрастной эвристики sweep'а | M | — | active |
+| DP.M.417 | Общий resolver для независимо вычисляемой производной идентичности | M | — | draft |
+| DP.M.418 | Sentinel-значение вместо сравнения по времени в регрессионной проверке | M | — | draft |
+| DP.M.419 | Разрешение целевой ветки цепочкой fallback вместо хардкода имени | M | — | draft |
+| DP.M.420 | Файл состояния инцидента: один алерт, окно повторов, явное сообщение о восстановлении | M | — | draft |
+| DP.M.421 | Тест на поведенческое отличие именованных режимов: сотри имя ветки — упадёт ли тест? | M | — | draft |
+| DP.M.422 | Read-model расширение с одного значения на ось на множественные права — таблица-сестра | M | — | active |
+| DP.M.423 | Внутренний trust boundary для получателя аудита через компенсирующий контроль | M | — | active |
+| DP.M.424 | Переиспользовать уже задеплоенный IdP вместо временной локальной заглушки | M | — | active |
+| DP.M.425 | Non-fatal синхронизация репозитория-зависимости перед чтением опциональных данных | M | — | active |
 | DP.MAP.001 | Pack Navigation Map | MAP | — | — |
 | DP.MAP.002 | IWE Service Catalog | MAP | Кросс-системный каталог всех сервисов IWE: сервис → роль → вход → выход → потребитель → исполнитель → триггер | draft |
 | DP.METHOD.010 | Kinds + Owner Roles | METHOD | Формальная процедура старта онтологической работы: сначала определить Kinds (типы сущностей) и Owner Roles (кто source-of-truth), только потом выравнивать лексику. Предотвращает DP.FM.012. | active |
@@ -593,6 +1060,163 @@ Manifest updated: /Users/tserentserenov/IWE/PACK-digital-platform/pack/digital-p
 | DP.METHOD.061 | Incremental Architecture Seed Order | METHOD | — | draft |
 | DP.METHOD.062 | Skill Description Scope Guard | METHOD | — | draft |
 | DP.METHOD.063 | Wp To Pack Migration Flow | METHOD | WP→Pack migration flow: WP-document = thinking workspace (mutable), Pack = canonical source of truth (stable). After crystallization — content migrates to Pack, WP moves to archive. | draft |
+| DP.METHOD.064 | Outcome Gate Pending Status | METHOD | gate:outcome-pending — formal interim phase status between 'mechanism verified' and 'prod behaviour confirmed'. Prevents premature phase closure when tests pass but production observation period not yet complete. | draft |
+| DP.METHOD.065 | Verifier Before Assembly | METHOD | Verifier-before-assembly: explicit source availability check before content generation. Returns missing_source:<name> flags instead of silently falling back to defaults. | draft |
+| DP.METHOD.066 | Probe First | METHOD | Probe-first: read-only разведка live-системы ДО реализации фазы, чья карточка делает проверяемые фактические утверждения о системе. | draft |
+| DP.METHOD.067 | Honest Provenance Backfill | METHOD | При backfill provenance-колонки для данных неустановленного происхождения: 'unknown'+'flagged' (очередь аудита), не правдоподобный-но-непроверенный источник. | draft |
+| DP.METHOD.068 | Denormalize Provenance Column | METHOD | При хранении провенанс-ссылки в сущности: денормализовать reference-колонку прямо в сущность, а не создавать отдельную canonical-таблицу-справочник — это избегает второго источника истины. | draft |
+| DP.METHOD.096 | Phase Absorption By Child Wp | METHOD | При росте дочернего РП в самостоятельный зонтичный — зонтичный-родитель явно передаёт конкретные фазы дочернему и переопределяет свой scope. Смешение scope между РП запрещено (OwnerIntegrity). | draft |
+| DP.METHOD.097 | Explicit Date Arg Reproducibility | METHOD | Скрипт-генератор с date-dependent output принимает дату явно как --date YYYY-MM-DD. datetime.now() как единственный источник даты запрещён: делает вывод нетестируемым и ретроактивный рендеринг невозможным. | draft |
+| DP.METHOD.098 | Dedicated Style Gate Pipeline | METHOD | Выделенный пост-генерационный gate с детерминированным словарём проверяет стиль/compliance LLM-вывода. Style-инструкция в промпте = 'попросить'; gate = 'проверить'. Оба нужны. | draft |
+| DP.METHOD.099 | Local Gateway Render Extension | METHOD | Local Gateway = тонкий MCP-сервер, расширяемый операциями над локальными файлами пилота. Каждое расширение = отдельный Service Clause. Ограничение: онлайн только при работающей машине пилота. | draft |
+| DP.METHOD.100 | Testing As Specification | METHOD | Тест задаёт форму ожидаемого выхода — это и есть спецификация. Хороший тест читается как требование: при этом входе — этот выход. Тест без observable assertion (assert True, вечно-зелёный тест) — не тест, а шум. Документация устаревает; тест — вместе с кодом. | draft |
+| DP.METHOD.101 | Append Only Audit Journal Integrity | METHOD | Hash-chain trigger + SELECT FOR UPDATE на stream_tip + JCS + OTS anchors = дизайн append-only аудит-журнала с tamper-evidence и serialized writes без гонки хешей. Применимо к любому журналу с требованием non-repudiation. | draft |
+| DP.METHOD.102 | Principle Hierarchy Zpf Tpf | METHOD | Иерархия ZPF→FPF→SPF→TPF→LPF классифицирует принципы по специфичности применения. Поиск: сверху вниз (от универсального к инстансу/носителю). Загрузка в агента: снизу вверх (LPF→ZPF), чтобы специфические перевешивали общие при конфликте. | draft |
+| DP.METHOD.103 | Language Parametric Onboarding Route | METHOD | — | — |
+| DP.METHOD.104 | Lpf Role Substitution Test | METHOD | — | — |
+| DP.METHOD.105 | Rule By Function Not Location | METHOD | — | — |
+| DP.METHOD.106 | Mutation Test Honesty Check | METHOD | — | — |
+| DP.METHOD.107 | Rule By Template Structure | METHOD | — | — |
+| DP.METHOD.108 | Error Counter Scale Diagnostic | METHOD | — | — |
+| DP.METHOD.109 | Measurement Layer Check Before Data Wait | METHOD | — | — |
+| DP.METHOD.110 | Alert Repeat Ack Gate | METHOD | — | — |
+| DP.METHOD.111 | Date Failure From First Launch Log Boundary | METHOD | — | — |
+| DP.METHOD.112 | Silent Component Triage Necessity First | METHOD | — | — |
+| DP.METHOD.113 | Acl Companion Artifact Schema Pipeline | METHOD | — | — |
+| DP.METHOD.114 | Diagnostics On Transient Failure | METHOD | — | — |
+| DP.METHOD.115 | Storage Writer Diagnosis Via Grants | METHOD | — | — |
+| DP.METHOD.116 | Позиционирование user_id в хэш-цепочке при праве на забвение | METHOD | Позиция user_id внутри vs снаружи хэшируемого содержимого — обязательная развилка дизайна для append-only журнала с PII и требованием GDPR right-to-erasure. | active |
+| DP.METHOD.117 | Мёртвый форк скрипта: верификация grep + прямое удаление | METHOD | Безопасное устранение расходящейся копии инструмента: grep-верификация отсутствия вызовов + прямое удаление. Wrapper-редирект отклоняется: маскирует ошибку, создаёт ложный легитимный вход. | active |
+| DP.METHOD.118 | Peer Dispute First Source Verification | METHOD | — | — |
+| DP.METHOD.119 | Watchdog check guard order (последовательные guard-условия) | METHOD | — | active |
+| DP.METHOD.120 | Multi-session reconcile gate (явный reconcile-ход при N>2 параллельных сессиях) | METHOD | — | active |
+| DP.METHOD.121 | Admin Delete Immutable Log Session Local Bypass | METHOD | Административное удаление записи из immutable append-only журнала: 4-шаговая атомарная транзакция с SESSION_LOCAL bypass триггера только-для-последней-записи. Применимо к любому append-only хранилищу с GDPR-требованиями. | draft |
+| DP.METHOD.122 | Month Close Rebuild Strategic Context | METHOD | — | — |
+| DP.METHOD.123 | Migration Number Collision As Coordination Signal | METHOD | — | — |
+| DP.METHOD.124 | Stateless Windowed Recompute | METHOD | — | — |
+| DP.METHOD.125 | Guard Normalized Ratio Not Raw Numerator | METHOD | — | — |
+| DP.METHOD.126 | Context Freshness Flag | METHOD | — | — |
+| DP.METHOD.127 | Wp Next Step Guide Block | METHOD | — | — |
+| DP.METHOD.128 | Detector Selftest Synthetic Regression | METHOD | — | — |
+| DP.METHOD.129 | Quarterly Cadence Month Close Mod3 | METHOD | — | — |
+| DP.METHOD.130 | Atomic Upsert On Conflict Race Prevention | METHOD | — | — |
+| DP.METHOD.131 | IO/calc/store ingest pipeline pattern | METHOD | Трёхслойный паттерн для идемпотентного data-ingest из внешних источников: IO-слой (чтение сырых данных), calc-слой (нормализация/агрегация без хранения), store-слой (запись только при не-None; transient-контракт: None = 'нет данных за период' → пропустить, не писать нули). Дополнительно: chunking батчей против таймаутов внешнего API. | established |
+| DP.METHOD.132 | GitHub App over fine-grained PAT for team pipelines | METHOD | При командной разработке (>1 человека имеют доступ к репо) → GitHub App обязателен для постоянных конвейеров. Fine-grained PAT привязан к личному аккаунту — команда не видит, не может ротировать; срок ≤1 год = дополнительный административный долг. GitHub App — org-scoped: видим и ротируется централизованно. | established |
+| DP.METHOD.133 | GitHub Actions workflow permissions declaration | METHOD | GitHub Actions workflow с `permissions: contents: write` не требует отдельной настройки прав на уровне репо. GITHUB_TOKEN получает права из декларации в workflow. Применимо ко всем workflow с push/commit/release операциями. | established |
+| DP.METHOD.134 | Authored File Deferred Conflict Delivery | METHOD | — | — |
+| DP.METHOD.135 | Render Checklist Separate Artifact | METHOD | — | — |
+| DP.METHOD.136 | Archive Integrity Listing Baseline | METHOD | — | — |
+| DP.METHOD.137 | Staged Migration Read Path Deferred Delete | METHOD | — | — |
+| DP.METHOD.138 | Knowledge Atom Normal Form Multi Consumer | METHOD | — | — |
+| DP.METHOD.139 | Methodology Pilot One Document Before Corpus | METHOD | — | — |
+| DP.METHOD.140 | E2E Pipeline Shakedown | METHOD | — | — |
+| DP.METHOD.141 | Sota Sheet Lite Before Pack Name | METHOD | — | — |
+| DP.METHOD.142 | Единый реестр для одного типа сущности (Single Registry for Entity Type) | METHOD | — | — |
+| DP.METHOD.143 | Явная tolerate нефатального exit code в CI-скрипте | METHOD | — | — |
+| DP.METHOD.144 | Feature flag вместо удаления кода при dual-write cutover | METHOD | — | — |
+| DP.METHOD.145 | Parse Once Shell Config | METHOD | Читать конфиг-файл (YAML/JSON) один раз в параллельные bash-массивы; последующие lookup — чистый bash без subprocess. Устраняет N×fork overhead при многократном обращении к одному файлу. | draft |
+| DP.METHOD.146 | Activate On Prefix Lazy Load | METHOD | Activate-on-prefix: каркасный компонент держится как hot-стаб (1-2 строки: триггер + инструкция); полный контент грузится хуком при обнаружении детерминированного лексического advance-signal в сообщении. Экономит контекст-бюджет. | draft |
+| DP.METHOD.147 | Cashback Provider Api Strict Sum Validation | METHOD | При интеграции с API-провайдером, проверяющим сумму по каталогу: передавать полную цену провайдеру, списывать бонусы отдельно после подтверждения (cashback-модель). Не пытаться передавать дисконтированную сумму. | draft |
+| DP.METHOD.148 | Mascot Rest State Silence | METHOD | Rest state companion/маскота = отсутствие действия, не новое эмоциональное состояние. Любой visible-сигнал покоя (пыль, потускнение) создаёт guilt trigger → disengagement. | draft |
+| DP.METHOD.149 | Derived Artifact Reinterprets Canon Untouched | METHOD | Когда производный артефакт конфликтует с базовым каноном: переосмысление живёт только в производном, канон не редактируется. Конфликт фиксируется в content-cleanup backlog. | draft |
+| DP.METHOD.150 | Tiered Hot File Split | METHOD | Разбивка HOT-файла, превышающего лимит (150 строк), на три уровня: Tier-A (полный текст, ≤15 критических позиций), Tier-B (одна строка на позицию, ~20), Tier-C (только имена). Полные тексты Tier-B/C — в warm-файле (lazy). Паттерн применим к любому HOT-файлу: роли, SOTA, чеклисты. | draft |
+| DP.METHOD.151 | Classify Before Count | METHOD | Перед объявлением объёма миграции (N объектов) — классифицировать весь пул по целевому атрибуту и получить реальный N'. SELECT count(*) WHERE target_attr до start. Предотвращает ложный прогресс: '4/65' при реальном объёме N'=12 читается как 6% вместо 33%. | draft |
+| DP.METHOD.152 | Time Window Content Type Rotation | METHOD | Time-window эвристика принудительной ротации трудоёмких типов контента: если за последние N дней нет принятого контента типа T_heavy → предложить T_heavy вместо резервного. Предотвращает систематическое вытеснение трудоёмких типов более лёгкими. | draft |
+| DP.METHOD.153 | Semantic Constant Migration Handshake | METHOD | При поэтапной миграции к новому consumer — вводить семантическую константу в общий контракт (Service Clause) вместо routing по строковым литералам. Константа объявляет намерение на стороне enqueue (legacy) и на стороне matcher (новый consumer). Тест: 'если поменяется строка — нужно менять в двух местах?' Да → нужна константа в контракте. | draft |
+| DP.METHOD.154 | Bypass Class Taxonomy | METHOD | Bypass-class taxonomy: для каждого класса обхода security-гарда — отдельный regression-тест, подтверждающий, что нужный слой его ловит. Пустой класс = непокрытый вектор атаки. | draft |
+| DP.METHOD.155 | Deadline Triage Date Over Gates | METHOD | При конфликте дата vs шлюзы vs сигнал — приоритет резки: сначала дата (если не внешнее обязательство), затем дополнительные требования, последним — носитель сигнала и блокирующие предусловия. | draft |
+| DP.METHOD.156 | External Fact Resolution | METHOD | Когда внутренний спор двух ролей сводится к одному внешнему факту, недоступному ни одной из них — прекратить перетягивание и вынести единственный точечный вопрос носителю факта, оба варианта оформив как готовые исполняемые ветки. | draft |
+| DP.METHOD.157 | Two Axis Distinction Form | METHOD | Различение, чья суть — 'это две разные оси', записывать двумя отдельными именованными строками + пояснительной строкой 'где:', а не одной слитной. Слитная форма воспроизводит ровно тот синоним, против которого заведено различение. | draft |
+| DP.METHOD.158 | Or Gate Multi Track Maturity | METHOD | Для систем с двумя независимыми осями прогресса (учебная ступень, квалификационный уровень) использовать OR-гейт с независимым порогом на каждой оси. AND-гейт исключает опытных пользователей, вошедших через альтернативный путь. | draft |
+| DP.METHOD.159 | Авто-детект состояния через минимальные сигналы с одним вопросом при неоднозначности | METHOD | — | — |
+| DP.METHOD.160 | Аддитивный маршрутизатор новой оси без регрессии | METHOD | — | — |
+| DP.METHOD.161 | Процесс закрытия пишет входные данные для следующего периода | METHOD | — | — |
+| DP.METHOD.162 | Auth Layering Public Base | METHOD | При слиянии двух сервисов с разными уровнями доступа — базой выбирать публичный (fail-closed по умолчанию), авторизацию добавлять поверх. Обратный подход (взять приватный и вырезать авторизацию) создаёт fail-open при ошибке конфига. | draft |
+| DP.METHOD.163 | Ci Allowlist Over Blocklist | METHOD | CI-защита конфигурации через allowlist (явный список разрешённых) надёжнее blocklist (grep по подозрительным именам). Blocklist пропускает нейтрально-именованные нарушения; allowlist блокирует любое имя вне списка. | draft |
+| DP.METHOD.164 | Fail Closed Unknown Service Mode | METHOD | При отсутствующем или неизвестном значении параметра режима сервиса — отказать с явной ошибкой (HTTP 500 / exit 1), не делать fallback в публичный режим. Тихий fallback = fail-open при ошибке деплоя. | draft |
+| DP.METHOD.165 | Public Showcase Final Result Only | METHOD | При интеграции личного репо с публичной витриной — ограничивать публикуемую область директорией финальных артефактов (guide/). Сырые данные (inbox, memory, профиль) не должны попадать в публичную область. | draft |
+| DP.METHOD.166 | Read From Canonical Engine Table | METHOD | Если в системе есть компонент, который пишет канонические данные в БД (engine), — читать оттуда, не из локального файла. Локальный файл для тестирования = кандидат на расхождение с production-путём. | draft |
+| DP.METHOD.167 | Схлопывание однотемных записей MEMORY.md в hub-файл (hub-collapse) | METHOD | — | — |
+| DP.METHOD.168 | ResidencyGate: статическая декларация потребности данных + динамическое состояние согласия | METHOD | — | — |
+| DP.METHOD.169 | Corpus dedup prefilter must enumerate all prior passes | METHOD | — | — |
+| DP.METHOD.170 | Трёхслойная модель сбора персональных данных (privacy-first) | METHOD | — | — |
+| DP.METHOD.172 | Верификация самодостаточности EN-дистрибуции: три оси | METHOD | — | — |
+| DP.METHOD.173 | Независимый верификатор с изоляцией контекста | METHOD | — | active |
+| DP.METHOD.174 | Аварийный рычаг fail-closed: явная фраза-подтверждения, не булев флаг | METHOD | — | active |
+| DP.METHOD.175 | Взаимозависимые изменения БД деплоятся с наблюдаемым промежутком | METHOD | — | active |
+| DP.METHOD.176 | N параллельных субагентов с изоляцией контекста как adversarial quality gate | METHOD | — | active |
+| DP.METHOD.177 | Последовательные раунды верификации с изоляцией контекста | METHOD | — | active |
+| DP.METHOD.178 | User-facing tool closure requires live acceptance test | METHOD | — | active |
+| DP.METHOD.179 | SoTA-check at Pack creation step 1.5 to prevent domain fragmentation | METHOD | — | active |
+| DP.METHOD.180 | Pre Promotion Peer Gate | METHOD | — | candidate |
+| DP.METHOD.181 | Трёхуровневый вердикт проверки согласованности знаний: clear / moved-to-cold / gone | METHOD | — | active |
+| DP.METHOD.182 | Commit-time pre-commit hook как точка shift-left enforcement инварианта знаний | METHOD | — | active |
+| DP.METHOD.183 | Cache miss rate как первичная метрика наблюдаемости LLM-системы с prompt caching | METHOD | — | active |
+| DP.METHOD.184 | Optional-executable hook: L1 вызывает L3-расширение через проверку [ -x ] | METHOD | — | active |
+| DP.METHOD.185 | Subsection вместо самостоятельной команды при расширении инструментария | METHOD | — | active |
+| DP.METHOD.186 | FSM Read-Model как альтернатива permission-системе при N состояниях на пользователя | METHOD | — | active |
+| DP.METHOD.188 | Три поля реестра: tier / target_tier / migration_trigger | METHOD | — | active |
+| DP.METHOD.189 | Operator-first rollout: новая фича/модель — сначала на операторском аккаунте | METHOD | — | active |
+| DP.METHOD.190 | Retry-once-then-alert: алерт после одного retry для немедленной детекции регрессии качества | METHOD | — | active |
+| DP.METHOD.191 | Cherry-pick recovery: восстановление коммита с чужой ветки при параллельном merge | METHOD | — | active |
+| DP.METHOD.194 | R30 Assembly/Hybrid: различение-кандидаты — только из собственных SoTA-источников Pack | METHOD | — | active |
+| DP.METHOD.195 | Apply-captures session как триггер регистрации нового Pack и применения defer-кандидатов | METHOD | — | active |
+| DP.METHOD.196 | ArchGate: прецедент инцидента в том же артефакте весомее общего правила | METHOD | — | active |
+| DP.METHOD.197 | ArchGate: функциональная регрессия оператора перевешивает архитектурную чистоту | METHOD | — | active |
+| DP.METHOD.198 | Dual-writer с дизъюнктными диапазонами ID — управляемый паттерн | METHOD | — | active |
+| DP.METHOD.199 | Smoke-тест миграции под реальной ролью, не суперпользователем | METHOD | — | active |
+| DP.METHOD.200 | Backport в upstream-ветку как критерий закрытия хотфикса | METHOD | Хотфикс считается закрытым только после backport в upstream/staging-ветку + verify-скрипт перед каждой волной доставки. | active |
+| DP.METHOD.201 | Gate-consistency + детерминированный rerunner для автономного протокола | METHOD | Идемпотентный scheduled protocol: перед запуском проверить существование артефактов (gate-consistency), при повторном прогоне с теми же входными — тот же результат без дублирования. | active |
+| DP.METHOD.202 | Manifest-only version check | METHOD | Pre-release gate: сравнить version в манифесте с первой строкой CHANGELOG, чтобы поймать забытый generate-manifest.sh до публикации. | active |
+| DP.METHOD.203 | Status Field As Production Gate | METHOD | Поле status в трекере backlog'а как формальный production gate: только записи со status=accepted попадают в pipeline исполнения. Rejected-записи не удаляются — формируют anti-pattern corpus. Применимо к любому конвейеру с регулярными артефактами. | draft |
+| DP.METHOD.204 | Unified Collector Over Precomputed Cache | METHOD | Если live-данные и historical-данные требуют одинакового парсинга — единый сборщик, читающий сырые данные при каждом запросе, дешевле, чем предкомпьютинг + дублирующий live-путь. Тест: 'нужна ли та же логика для live-данных?' | draft |
+| DP.METHOD.205 | Acceptance Sampling для LLM Batch Output (30 проб, порог 90%) | METHOD | — | draft |
+| DP.METHOD.206 | Nullable draft_path как разделитель Intent-Accepted vs Artifact-Exists | METHOD | — | draft |
+| DP.METHOD.207 | Pg Dump Compression In Wrapper | METHOD | pg_dump вызывается с compress=0 (без встроенного сжатия), сжатие выносится в обёртывающий скрипт отдельным шагом. Разделение ответственности: дамп — данные, обёртка — формат хранения. | draft |
+| DP.METHOD.208 | Lambda Replace For Special Chars | METHOD | В re.sub используется lambda-замена (`lambda m: literal`) вместо строкового replacement-паттерна, когда заменяющий текст может содержать спецсимволы (`\1`, `\g<0>`), которые re-движок иначе интерпретирует как backreference. | draft |
+| DP.METHOD.209 | Migrate To Lazy Before Slim Cut | METHOD | При слимировании hot-контекста: сначала полный текст переносится в lazy-файл, и только ПОСЛЕ этого в hot-файле делается срез/выжимка. Порядок необратим — срез до переноса теряет контент безвозвратно. | draft |
+| DP.METHOD.210 | Cron Reminder Skip Aware | METHOD | Cron-напоминание проверяет, не был ли соответствующий период уже закрыт вручную, прежде чем сработать — иначе автоматика дублирует уже выполненное действие. | draft |
+| DP.METHOD.211 | Explain Verify Index Scan | METHOD | После создания/изменения vector-индекса — верифицировать фактический план запроса через EXPLAIN, подтверждая Index Scan, а не полагаться на факт наличия индекса в схеме. | draft |
+| DP.METHOD.212 | Grep Guard User Facing Separate Pass | METHOD | После смены терминологии в кодовой базе/Pack — grep-guard на остатки старого термина запускается отдельным проходом по user-facing строкам (тексты для пилота), не только по внутренним идентификаторам/коду. | draft |
+| DP.METHOD.213 | Status History On Entity Restore | METHOD | При восстановлении Pack-сущности, ошибочно помеченной как removed/удалённая, история статусов (когда и почему была помечена removed, когда восстановлена) сохраняется в файле, а не стирается заменой на чистый active. | draft |
+| DP.METHOD.214 | Transcript Uncertainty Markers No Diarization | METHOD | При транскрипции аудио без диаризации голосов — неочевидные реплики помечаются явным маркером неопределённости (например [?]), повреждённые шумом фрагменты помечаются в тексте, вместо тихого пропуска или уверенной атрибуции без основания. | draft |
+| DP.METHOD.215 | Deferred Contribution To Owner Backlog | METHOD | Вклад, найденный в рамках одной задачи, но принадлежащий по смыслу другому РП/артефакту, записывается в backlog карточки-владельца этого артефакта, а не остаётся в контексте того, кто его нашёл. | draft |
+| DP.METHOD.216 | Narrow Blocker Nudge Vs Full Unfreeze | METHOD | При обнаружении блокирующего вопроса — сначала предпочтителен узкий, конкретный вопрос пилоту (толчок), а не полная разморозка всей фазы/раздела общим вопросом; узкий вопрос двигает работу быстрее, общий вопрос остаётся отдельно как опциональный follow-up. | draft |
+| DP.METHOD.217 | Three Factor Phase Triage Ranking | METHOD | Триаж фаз/пунктов каталога ранжируется по трём независимым факторам одновременно: связка с активным РП, приоритет недели, трудозатраты — а не по одному фактору (например, только по порядку появления). | draft |
+| DP.METHOD.218 | Seed Thresholds Conditional Over Pass Fail | METHOD | Пороги верификации PASS/CONDITIONAL/FAIL, помеченные как seed (ещё не откалиброванные пилотом), трактуются так: CONDITIONAL считается более надёжным сигналом, чем точная граница между PASS и FAIL, до момента пилотной калибровки. | draft |
+| DP.METHOD.220 | Homes Yaml Declarative Routing Map | METHOD | homes.yaml — декларативная карта маршрутизации артефактов по репозиториям, вместо хардкода путей размещения внутри скриптов; пофайловый классификатор + дефолт-правило для неоднозначных случаев. | draft |
+| DP.METHOD.221 | Verify Tool Docs Against Actual Behavior | METHOD | Документацию инструмента (описание механизма) нужно верифицировать против фактического поведения кода, а не считать текст описания автоматически достоверным. | draft |
+| DP.METHOD.222 | Execution Mode Constraint Satisfaction Not Script | METHOD | Протокол моделируется как набор ограничений (constraint-satisfaction), а не как линейный скрипт с фиксированным порядком шагов — [[gate]] = предусловие, блокирует; [[narrative]] = демонстрационный порядок, skippable, вход «с середины» штатен при соблюдении всех гейтов. | draft |
+| DP.METHOD.223 | Verifier Scope Parameter Own Scale | METHOD | Верификатор гейтов протокола принимает scope-параметр, ограничивающий проверку файлом своего масштаба (например, day-close не должен передавать week-close/SKILL.md как проверяемый scope) — иначе проверка блокируется на чужих гейтах. | draft |
+| DP.METHOD.224 | Order Invariant Gate Instead Of Self Set Marker | METHOD | Гейт согласия/допуска реализуется через структурный инвариант порядка создания артефактов (например, Write контекст-файла возможен только через определённый скрипт-создатель), а не через самовыставляемый маркер, который агент может проставить себе сам. | draft |
+| DP.METHOD.225 | Longlived Wp Actualization History To Archive | METHOD | Актуализация долгоживущего РП: история переносится в архив, ядро замысла остаётся в основном контексте, needs-decision-пункты выносятся явным списком отдельно. | draft |
+| DP.METHOD.226 | Race Integration Test On Prod Infra | METHOD | Интеграционный тест гонки (race condition) на реальной боевой инфраструктуре (не эмулятор) — тест воспроизводит гонку токен-коалесера на боевом Cloudflare Durable Object, поскольку локальный эмулятор недостаточно точно повторяет тайминги реальной инфраструктуры. | draft |
+| DP.METHOD.227 | Migration Smoke Byte Parity Coverage Matrix | METHOD | Смок-тест миграции каталога: байтовый паритет старого подмножества (глубины прежних записей не меняются ни на байт) + матрица покрытия новых сочетаний (например, «область × ступень») + живой аргумент выдержки на пилоте (реальная эксплуатация до и после миграции). | draft |
+| DP.METHOD.228 | Vendored By Tag Provenance Outside Copy | METHOD | Чужой компонент вендорится в репозиторий закреплённым тегом версии; provenance (какой именно тег, откуда) хранится ВНЕ самой копии (отдельный манифест), а drift-gate запрещает правки на месте — обновление возможно только через смену закреплённого тега. | draft |
+| DP.METHOD.229 | Local Exclusion Manifest Survives Platform Update | METHOD | Локальные пользовательские исключения из платформенного обновления хранятся в отдельном файле (update-manifest.local.json), который update.sh никогда не трогает — вместо union-merge с апстримом, который не позволил бы пользователю «раз-исключить» путь. | draft |
+| DP.METHOD.230 | Contract Formalizes After Two Full Cycles | METHOD | Контракт (например, обещание «ни одна находка не теряется») формализуется письменно только после двух полных циклов обкатки практики, а не заранее — преждевременная формализация фиксирует недоказанное поведение. | draft |
+| DP.METHOD.231 | Contract Evolution Optional Reference Block Not File | METHOD | Эволюция формата записи (например, контент-брифа) отдаётся опциональным блоком со ссылками-идентификаторами (не копиями данных) внутри существующей структуры, а не отдельным обязательным файлом или обязательным полем — так изменения справочных каталогов не каскадируют в уже записанные брифы. | draft |
+| DP.METHOD.232 | Intra Batch Pairwise Compare Before Index Check | METHOD | Экстрактор/R15-разбор сравнивает accept-кандидатов одного типа попарно ВНУТРИ текущего батча ДО проверки против существующего Pack-индекса — иначе дубли с одинаковым timestamp записи (появившиеся в одном батче) не ловятся, так как индекс на момент проверки ещё не содержит соседей из текущего отчёта. | draft |
+| DP.METHOD.233 | Full Context Slim Hot Triggers Lazy Texts | METHOD | Полное слимирование контекстного каркаса: hot-слой содержит только триггеры и нормы, полные тексты демотированы в lazy-файлы; целевой бюджет hot-слоя ограничен явной метрикой (например M2 ≤12K токенов). | draft |
+| DP.METHOD.234 | Charset Gate Cyrillic Block On External Publish | METHOD | Барьер качества на публикацию для внешней аудитории через запрет определённого набора символов (например кириллицы) — конвейер публикации отклоняет контент, содержащий недопустимые символы, до того как он достигнет внешнего читателя. | draft |
+| DP.METHOD.236 | Precommit Map Regen Isolated From Uncommitted | METHOD | Pre-commit регенерация производного артефакта (например, MAP) изолируется от uncommitted-работы в рабочей копии — регенерация не должна затрагивать или конфликтовать с незакоммиченными изменениями, не относящимися к самой регенерации. | draft |
+| DP.METHOD.237 | Third Review Round Context Contamination Enemy | METHOD | Третий раунд код-ревью субагентом (свежий, без контекста двух предыдущих раундов) находит дефекты, которые пропустили два предыдущих ручных раунда — контаминация контекста предыдущих диагнозов мешает обнаружению новых дефектов. | draft |
+| DP.METHOD.238 | Normalize Rcs Dict Before Cross System Export | METHOD | Слой нормализации переводит личное контекстное состояние (relative-contextual-state) во внутреннем словарном представлении в переносимую нормализованную форму перед межсистемным экспортом; merge-hook разрешает конфликты при импорте, не перезаписывая ни одну из сторон. | draft |
+| DP.METHOD.239 | Core Conflict Gate Manual Classification Not Automerge | METHOD | CONFLICT-файлы конфигурации/протокола ядра (CLAUDE.md, protocol-*, memory-файлы) требуют ручной классификации при слиянии, а не автоматического мержа — боевой прогон подтвердил: гейт держит конфликты ядра, откатов не было. | draft |
+| DP.METHOD.240 | Data Gap Watchdog Checks Adjacent Timestamps | METHOD | Сторож разрывов данных проверяет временную дистанцию между соседними записями (а не только наличие свежей записи) — проверка is_recent даёт ложное «всё в порядке» там, где реально есть многочасовой разрыв внутри потока данных. | draft |
+| DP.METHOD.241 | Activate Githooks Fresh Clone Headless Runner | METHOD | `.githooks` не активируется автоматически во фреш-клоне headless-runner'а — init-скрипт раннера должен явно выполнять `git config core.hooksPath .githooks`, иначе хуки физически присутствуют в репо, но не подключены. | draft |
+| DP.METHOD.242 | Parametrize Governance Repo Not Hardcode | METHOD | Скрипт принимает путь к governance-репозиторию как параметр (или переносимую дату), а не хардкодит путь внутри логики — переносимость между установками разных пилотов. | draft |
+| DP.METHOD.243 | Iwe Scripts Envvar Fallback Portability | METHOD | Скрипт ищет путь к зависимому скрипту сначала через переменную окружения (`IWE_SCRIPTS`), и только при её отсутствии — через относительный путь по умолчанию, как fallback. | draft |
+| DP.METHOD.244 | Grep Audit Hardcoded Urls Before Decommission | METHOD | Перед выводом сервиса из эксплуатации (decommission) — grep-аудит по всем репозиториям на упоминание его URL, проверка входящего трафика за 7-14 дней и DNS; допущение «ничего не смотрит на этот сервис» без проверки — не факт. | draft |
+| DP.METHOD.245 | Add Reference Variable Secret Without Copy | METHOD | Паттерн Railway-подобной инфраструктуры: секрет передаётся между сервисами через ссылку на переменную (add_reference_variable) с сервиса-держателя, значение не покидает платформу и не попадает в контекст агента-исполнителя. | draft |
+| DP.METHOD.246 | Subprocess Cli Consumers Hidden Llm Class | METHOD | При переходе на другого LLM-провайдера SDK-аудит недостаточен: нужно также проверять subprocess-вызовы CLI-инструментов, которые сами используют LLM внутри — неочевидный класс потребителей, невидимый для аудита по коду прямых SDK-вызовов. | draft |
+| DP.METHOD.247 | Integrity Log Without Blocking Ritual | METHOD | Integrity-лог фиксирует аномалии (например, помечает день untrusted) без блокировки самого ритуала (day-close) — наблюдаемость отделена от прерывания процесса; блокировка ритуала — отдельное, более сильное решение. | draft |
+| DP.METHOD.248 | As Of Mandatory For Deterministic Fact Collector | METHOD | Детерминированный сборщик фактов принимает обязательный параметр `--as-of` (не берёт «сегодня» по умолчанию); `generated_at` во frontmatter результата — критерий свежести для последующих потребителей. | draft |
+| DP.METHOD.249 | Stale Mirror Classification Content And Ancestry | METHOD | Классификация 'устаревшего зеркала' репозитория перед reset --hard проверяет и содержимое (dirty files), и родословную коммитов (ancestry) — гейтинг только по содержимому dirty-файлов без учёта commit-graph может тихо осиротить реальный непушенный коммит, совпавший с устаревшим mirror-файлом. | draft |
+| DP.METHOD.251 | Build Time Placeholder To Runtime Envvar | METHOD | Плейсхолдеры вида {{WORKSPACE_DIR}}, разрешаемые на этапе сборки, заменяются на разрешение через переменную окружения на этапе выполнения — build-time плейсхолдеры ломаются при переносе рантайма (например, .iwe-runtime/ в Docker/WSL2), runtime env var переносим. | draft |
+| DP.METHOD.252 | Hypotheses Log Weekly Lpf Calibration | METHOD | Гипотезы о системе (не план, не факт) записываются в отдельный журнал при появлении; на регулярном ретро (Week Close) каждая сверяется: подтверждена / опровергнута / не проверялась. Метрика калибровки — доля подтверждённых среди проверенных. | draft |
+| DP.METHOD.253 | Self Change Method Isomorphic To Org Change | METHOD | Метод изменения себя структурно изоморфен методу организационного изменения: объект → характеристика → разрыв → стадия → действие. Разница только в масштабе и субъекте воли; принципиальная структура шагов одна и та же. | draft |
+| DP.METHOD.254 | Composite Role Intersection Pattern | METHOD | Новая специализированная роль проектируется как пересечение двух существующих ролей (составная роль, ⊗), а не с нуля — например, Наставник ИИ = Диагност ⊗ Навигатор. | draft |
 | DP.NAV.001 | Навигация знаний | NAV | 4-уровневая навигация знаний между репозиториями: FPF → SPF → Pack → Downstream | draft |
 | DP.ONT.001 | Онтология платформы | ONT | Единая онтология домена «Цифровая платформа развития интеллекта»: 5 первичных родов сущностей (Созидатель, ИТ-система, Действие, Организация, Артефакт), маршрутизация описаний (type-level → Pack, instance-level → Neon/DS/R2/Legacy), виды сущностей по SPF.SPEC.001, глоссарий, отношения, иерархия типов, кросс-Pack связи, реестр различений, аббревиатуры. | active |
 | DP.ORG.001 | Организация (род сущности) | ORG | Организация — коллективный субъект платформы: юр.лицо или сообщество со службами, сотрудниками, процессами. Первичный род наряду с Созидателем, ИТ-системой, Действием, Артефактом. Подтипы: МИМ, Aisystant, ШСМ. Целевая физ.реализация — схема platform-core #1 Neon (organizations/departments/employments) через ArchGate при первом FK. | draft |
@@ -662,6 +1286,19 @@ Manifest updated: /Users/tserentserenov/IWE/PACK-digital-platform/pack/digital-p
 | DP.ROLE.077 | Учётчик следов (trace-accountant) | ROLE | Единственный authorized writer в learning.domain_event. Принимает следы от сенсорных адаптеров, применяет consent-guard, нормализует, маршрутизирует по route_catalog, управляет trace_stubs и reconciler-отчётом. | draft |
 | DP.ROLE.078 | Владелец тира (Tier Authority) | ROLE | Единственный компонент, который вычисляет и пишет traits.tier. Операционная роль: меняет состояние персоны. Носитель — user-profile-service. | draft |
 | DP.ROLE.079 | Bot Agent Session Orchestrator | ROLE | Оркестратор live-агентной сессии IWE через Telegram: выбирает исполнителя (Claude/Kimi/Hermes) через factory, ведёт lifecycle сессии (start→run→pause→resume→close), принуждает audit + domain-scope, возвращает артефакты в Telegram. Не путать с Диспетчером очереди задач (DP.ROLE.045). | active |
+| DP.ROLE.080 | Владелец выдачи согласия на анализ данных (Consent Grant Authority) | ROLE | Единственный компонент, который пишет scope=data_analysis в learning.consent_grant и эмитит consent_granted в public.domain_event. Не отвечает за revoke, не отвечает за text_analysis/typing_tracking (владелец — бот). | draft |
+| DP.ROLE.081 | Ретранслятор канона | ROLE | Механически переносит содержимое канона в целевую организацию при каждом изменении — по активному обещанию (перевод или зеркалирование), не решает, что и когда публиковать. | draft |
+| DP.ROLE.082 | Руководитель продвижения | ROLE | Владелец домена «служба продвижения» (5 систем, артикулированных Алёной 19 апр 2026) — наполняет доменное содержание типов без права менять архитектурный каркас Pack. Первый прецедент роли «владелец домена без архитектурных полномочий» в этом Pack. | draft |
+| DP.ROLE.083 | External Access Grantor (выдающий пропуска внешним ИИ-клиентам) | ROLE | Выдаёт и отзывает пропуска (ict_ токены) внешним ИИ-клиентам (claude.ai Connector, VS Code) на основе тира пользователя — единственная точка выдачи, что для push-, что для pull-инициации. | draft |
+| DP.ROLE.085 | Разметчик типов пользовательских данных (Data Structurer) | ROLE | Раскладывает произвольную файловую базу пользователя по типам 2.1-2.4 (устойчивые факты / поток событий / доменные знания / неформализуемый остаток), обязательно карантинируя всё, что не должно попасть в генерацию. Детерминированная программа, LLM — только для явно неоднозначных файлов. | draft |
+| DP.ROLE.086 | Диспетчер отложенного запуска РП (WP Scheduler) | ROLE | Ставит РП в очередь на запуск в заданное время (launchd, будит Мак из сна), запускает выбранного агента headless с жёстким таймаутом, пишет отчёт; падение одного запуска не останавливает очередь. Детерминированная программа, LLM не использует. | draft |
+| DP.ROLE.087 | Куратор личного бренда (Personal Brand Curator) | ROLE | Собирает кандидатов на темы и факты личного бренда из платформенного и публичного следа человека, ведёт профиль его бренд-репо (setup, идемпотентный мерж, cross-reference) и кладёт всё на разбор живому владельцу; решений о публикации не принимает | active |
+| DP.ROLE.088 | Router — Маршрутизатор материала пользователя | ROLE | — | draft |
+| DP.ROLE.089 | Владелец домена без архитектурных полномочий (Domain Owner, No Arch Authority) | ROLE | Принимает операционные решения по конкретным системам домена без права вводить новые типы сущностей или менять архитектуру — эти решения требуют явного архитектурного ревью. | active |
+| DP.ROLE.090 | Инженер сопровождения (Sustaining Engineer) | ROLE | Операционная роль писателя peer-сессии для дефект-кластеров: берёт согласованный план фиксов по пачке issues, выполняет минимальные правки с регресс-тестами, закрывает issues с диагнозом. Специализация Разработчика-исполнителя: вход — дефекты, не постановка фичи. Культурный аналог — sustaining engineering (в отличие от new-development engineering). | active |
+| DP.ROLE.091 | Сторож данных (data-gap watchdog) | ROLE | Специализированная операционная роль: фоновый скрипт, который периодически проверяет содержимое (не живость процесса) зарегистрированных потоков персональных данных — health.db, WakaTime — на разрыв свежести сверх числового порога, и еженедельно подтверждает на canary-факте, что сам не деградировал в no-op. Скрипт ≠ агент (фиксированный flow, без LLM). | active |
+| DP.ROLE.092 | Аудитор знаний (knowledge-audit watchdog) | ROLE | Специализированная роль: launchd-таймер запускает Экстрактора (R2, LLM) ежемесячно в режиме knowledge-audit на ротационный scope Pack-репозиториев, доставляет сводку отчёта в Telegram. Таймер сам — скрипт (фиксированное расписание); исполнитель проверки внутри — LLM-агент (R2), не скрипт: структурная/контентная оценка требует суждения, не детерминированной проверки. | draft |
+| DP.ROLE.097 | Следователь (Causal Investigator) | ROLE | Ставит каждому утверждению программы развития рунг лестницы Пёрла, основание и границы использования («что утверждать можно / нельзя»), и отвечает, что нужно для перехода на рунг выше. Аналитическая роль: ничего не рекомендует и ничего не измеряет — размечает доказательность уже измеренного. | draft |
 | DP.RUNBOOK.001 | Runbook: Aist Bot Errors | RUNBOOK | Операционный runbook. Перенесено в DS-ecosystem-development → C2.IT-Platform | moved |
 | DP.SC.001 | Планирование дня | SC | Пользователь получает ясный план работы на день к началу рабочего дня | draft |
 | DP.SC.002 | Планирование и ревью недели | SC | Пользователь получает план недели на основе стратегии и итоги прошедшей недели | draft |
@@ -672,7 +1309,7 @@ Manifest updated: /Users/tserentserenov/IWE/PACK-digital-platform/pack/digital-p
 | DP.SC.007 | Триаж и техдолг | SC | Негативная обратная связь автоматически классифицируется, а техдолг приоритизируется в сессиях триажа | draft |
 | DP.SC.008 | Самовосстановление | SC | Платформа автоматически обнаруживает и устраняет сбои — от зависших пользователей до критических ошибок | draft |
 | DP.SC.009 | Аналитика и метрики | SC | Пользователь получает агрегированные метрики по качеству ответов, активности и затратам времени | draft |
-| DP.SC.010 | Рабочий ритм (ОРЗ) | SC | Рабочий день и каждая сессия структурированы по циклу Открытие → Работа → Закрытие — ничего не забыто, всё зафиксировано | draft |
+| DP.SC.010 | Рабочий ритм (ОРЗ) | SC | Работа структурирована по циклу Открытие → Работа → Закрытие на четырёх масштабах (сессия, день, неделя, месяц); это обещание покрывает день и сессию — ничего не забыто, всё зафиксировано | draft |
 | DP.SC.011 | Стратегирование и Планирование | SC | Зонтичное обещание сквозного цикла: неудовлетворённости → приоритеты (стратегирование) → утверждённый план недели (планирование). Реализуется двумя ролями (Стратег + Плановик) через DP.SC.030 + DP.SC.051. | draft |
 | DP.SC.012 | Онбординг | SC | Новый пользователь настраивает IWE и понимает что делать — от первого запуска до первого рабочего дня | draft |
 | DP.SC.013 | Рабочая сессия с Claude Code | SC | Пользователь выполняет задачу с ИИ-ассистентом — от WP Gate до Close с фиксацией знаний | draft |
@@ -717,6 +1354,18 @@ Manifest updated: /Users/tserentserenov/IWE/PACK-digital-platform/pack/digital-p
 | DP.SC.051 | Совместный недельный ритуал Стратега и Плановика | SC | Недельное планирование — совместный ритуал R1 Стратега (DP.ROLE.012) и Плановика (DP.ROLE.066): Плановик ведёт упаковку приоритетов в неделю; Стратег подключается, только если приоритеты устарели или состояние пилота изменилось. | active |
 | DP.SC.052 | vdv-skill | SC | Генерирует описание стадийного процесса по методу ВДВ или проверяет готовое описание по 6 принципам сцепки входов-выходов | active |
 | DP.SC.053 | Локальная сборка персонального руководства (приватный IWE-контур) | SC | Для пользователя со своим IWE и строгим приватным контуром персональное руководство собирается ЛОКАЛЬНО (в среде пользователя), а не на платформе: сырой личный контент (РП, рефлексии, captures, current_request) не покидает контур пользователя. Платформа отдаёт только производные (derived) данные и универсальное знание через MCP-шлюз под явным consent. Один метод DP.M.241, исполняемый в IWE-локусе; managed-обещание платформы — DP.SC.164. | draft |
+| DP.SC.054 | Process Runner | SC | — | draft |
+| DP.SC.055 | Разметка пользовательской базы знаний по типам данных | SC | Для человека с произвольной файловой базой (Obsidian/Notion-экспорт/plain files/своя БД) — зарегистрированного в IWE или нет — Разметчик раскладывает материал по типам 2.1-2.4 (устойчивые факты / поток событий / доменные знания / неформализуемый остаток) и обязательно карантинирует всё, что не должно попасть в генерацию (чужие PII, секреты, платёжные данные). Работает полностью локально, без наших серверов. | draft |
+| DP.SC.056 | Портативная сборка персонального руководства без серверов | SC | Для любого человека с размеченной базой (выход DP.SC.055) портативный исполнитель роли Портной (R27) собирает персональное руководство полностью локально: ноль обязательных серверов и честный provenance — каждый факт руководства атрибутирован источником в журнале решений (decision_log); при нехватке обязательных данных исполнитель отказывает с диагностикой, никогда не выдумывает. | draft |
+| DP.SC.057 | Маршрутизация знаний пользователя | SC | На вопрос «куда положить X» IWE отвечает: дом + режим (index/pointer/external) + обоснование по карте DP.KR.002 — или честное «вне карты», не выдумывает дом. | draft |
+| DP.SC.058 | Route skill — маршрутизация материала пользователя | SC | Скилл /route отвечает на вопрос пользователя «куда положить X» — материал любого типа (файл, ссылка, заметка, репо) получает дом + режим + тест класса по DP.KR.002, или честное «вне карты». | draft |
+| DP.SC.059 | Сторож разрывов данных (data-gap watchdog) | SC | Пилот получает Telegram-алерт при превышении числового порога разрыва свежести в зарегистрированном потоке персональных данных (health.db, WakaTime) — и гарантию, что сам детектор не умер молча | active |
+| DP.SC.060 | Живой доступ guide-kit к курируемым материалам платформы | SC | Портной (R27, носитель — guide-kit, WP-483) дополняет фундаментальный материал (режим А) свежими курируемыми материалами платформы вместо устаревающей статичной копии: живым запросом к публичному MCP-слою платформы (guides-mcp/knowledge-mcp) для подключённого пользователя, снимком через отдельный сервис скачивания для автономного пользователя без платформы вообще. Один SC, два локуса доставки — не два разных обещания. Честная деградация при недоступности источника, не крэш. | draft |
+| DP.SC.061 | Каденция аудита базы знаний (knowledge-audit) | SC | Пилот получает ежемесячный отчёт о структурной проверке Pack-репозиториев (пробелы, дубликаты, битые ссылки, устаревшие записи) без ручного напоминания себе запустить проверку | draft |
+| DP.SC.062 | Публикация курируемого манифеста в исследовательский репозиторий iwesys | SC | Ретранслятор канона (DP.ROLE.081) публикует ЯВНО ПЕРЕЧИСЛЕННЫЙ манифест уже-английских файлов из рабочего governance-репозитория (не весь repo/docs, без LLM-перевода на лету) в целевой публичный репозиторий iwesys — третий режим существующей роли, для потребителей без диспозиции 'вся документация репозитория публична' (WP-493 Лаборатория, будущий РП495). | active |
+| DP.SC.063 | Agent connect & select (простое подключение и выбор агента) | SC | Пилот получает: (1) повторяемый чеклист подключения нового файлового агента к IWE за конечное число шагов, без изобретения процесса заново; (2) простой способ решить, какому из уже подключённых агентов отдать конкретную задачу, без нового инструмента поверх существующей инфраструктуры. | draft |
+| DP.SC.064 | nightly-wp-actualization-and-decision-queue | SC | Каждую ночь конвейер сканирует все активные РП и держит карточки актуальными по сопутствующим эффектам; каждое утро пилот получает вопросы-решения парой «вопрос + предложенный ответ», отвечает одним проходом | draft |
+| DP.SC.066 | honest-rung-labelling | SC | Каждое утверждение о развитии, доходящее до потребителя (Портной, Навигатор, Стратег, Диагност), несёт рунг лестницы Пёрла, доказательную базу и явное «что утверждать нельзя»; интервенционная формулировка без данных рунга 2 не выпускается | draft |
 | DP.SC.101 | Вход и онбординг на платформе | SC | Новый участник регистрируется, создаёт ЦД и получает персональный стартовый маршрут — от любопытства к первому действию | draft |
 | DP.SC.102 | Непрерывное обучение | SC | Участник изучает руководства, выполняет задания в рабочей тетради, получает обратную связь от наставника или ИИ | draft |
 | DP.SC.103 | Работа над целевыми системами | SC | Участник применяет методологию FPF к реальным проектам — от учёбы к созиданию | draft |
@@ -737,10 +1386,11 @@ Manifest updated: /Users/tserentserenov/IWE/PACK-digital-platform/pack/digital-p
 | DP.SC.118 | Ассистент упоминаний в каналах | SC | Бот отслеживает упоминания пользователя в TG-каналах, генерирует черновик ответа через IWE и присылает в личку | draft |
 | DP.SC.119 | Рабочее пространство из браузера | SC | Пользователь создаёт и управляет IWE-пространствами из браузера — Pack, DS-репо, заметки — без git, без терминала, без VS Code | draft |
 | DP.SC.120 | Приёмник платежей (Payment Receiver) | SC | Webhook-приёмник: провайдеры (YooKassa, Stripe, Paybox) → verify → normalize → idempotent write → finance_payments (Neon) | draft |
+| DP.SC.121 | Актуальная онтология в ответах агентов | SC | Любой пользователь платформы получает от агента ответ, который не противоречит актуальной онтологии Pack (и опционально обогащён ссылками на концепты) | draft |
 | DP.SC.122 | Rewards Projection (точная проекция баллов по доменным событиям) | SC | Точная идемпотентная проекция из learning.domain_event в rewards.point_balances по reference.reward_rules через LISTEN/NOTIFY | draft |
 | DP.SC.123 | Platform Observability (internal — наблюдаемость инфраструктуры для команды) | SC | Минимально достаточный набор сигналов о здоровье 12 БД и ~10 сервисов для команды: реактивные ответы, проактивные алерты, retro-queries. SaaS-first (Better Stack owner external observability) + узкая projection в Neon для JOIN с business-данными. | draft |
 | DP.SC.124 | Lifework Pack Coaching | SC | Созидатель получает поэтапную помощь Портного в составлении документа очередного уровня охвата пакета Lifework при условии, что документ предыдущего уровня работает ≥6 месяцев | draft |
-| DP.SC.125 | Гостевой пропуск (реферальная виральность БР) | SC | Подписчик БР приглашает друга → друг получает 14 дней бесплатного БР → при оплате друга и удержании 30 дней приглашающий получает 1 месяц БР | draft |
+| DP.SC.125 | Реферальные приглашения «Инженерии интеллекта» | SC | Участник делится постоянной ссылкой → новый пользователь получает бессрочный бесплатный доступ → после его первой оплаты приглашающему начисляются 3000 бонусов | active |
 | DP.SC.126 | Подписка БР как массовый продукт | SC | Участник получает персональную траекторию роста интеллекта на всю жизнь — не курс по навыкам, а среда с памятью о нём, которая адаптируется через методологию, платформу и адаптивную персонализацию | draft |
 | DP.SC.127 | Редактор контента | SC | Автор получает топ-3 черновика для работы и сигналы о готовых постах в Day Open | draft |
 | DP.SC.128 | Ingest активности клуба (Discourse) | SC | Платформа получает события активности участников клуба systemsworld.club для расчёта баллов и аналитики | draft |
@@ -772,7 +1422,7 @@ Manifest updated: /Users/tserentserenov/IWE/PACK-digital-platform/pack/digital-p
 | DP.SC.154 | Мульти-агентная диалоговая сессия | SC | Пилот ставит задачу команде из 2+ peer-агентов разных вендоров; они многотурово обсуждают её, согласуют единый отчёт; любой может эскалировать к пилоту при принципиальном несогласии. | draft |
 | DP.SC.155 | Маршрут оснащения (Setup Journey) | SC | Пилот R2 на T1 открывает /setup и получает актуальный дашборд прогресса по пути T1→T4: текущий тир, ступень мастерства, что подключено, следующий шаг с CTA. Дашборд читает свежие данные (tier_detector + cp_assessments + onboarding_state) через asyncio.gather. Guided flow проводит шаг за шагом без повторных нажатий (double-tap protection). Последнее CTA-действие пишет last_nudge_at — предотвращает дубль от onboarding_controller в течение 24h. | draft |
 | DP.SC.156 | Обнаружение возможностей уровня (Что ещё?) | SC | Пользователь T1-T4 получает список доступных команд своего уровня одним нажатием из tier-экрана | draft |
-| DP.SC.157 | Оптимизированный вход в марафон | SC | T1-пользователь получает первый урок марафона за 4 действия от /start, без ручного ввода команд | draft |
+| DP.SC.157 | Оптимизированный вход в марафон | SC | T1-пользователь получает первое занятие марафона за 4 действия от /start, без ручного ввода команд | draft |
 | DP.SC.158 | Канон tier-сообщений бота | SC | Пользователь T1-T4 видит единообразное сообщение об уровне по шаблону с номером тира и описанием доступного | draft |
 | DP.SC.159 | Маршрутизатор задач IWE | SC | Пилот или агент получает: единственного исполнителя для любой входящей задачи — детерминированного (скрипт) или рассуждающего (LLM/скилл) — в соответствии с routing-тегом, проставленным WP Gate или Артефактором. | draft |
 | DP.SC.160 | Артефактор-Постановщик задач IWE | SC | Пилот или Маршрутизатор получает: из сырого запроса — структурированный РП с routing-тегом (task_type, class, artifact, budget_estimate), готовый к lookup в executor-catalog. | draft |
@@ -788,7 +1438,6 @@ Manifest updated: /Users/tserentserenov/IWE/PACK-digital-platform/pack/digital-p
 | DP.SC.170 | onboarder | SC | — | draft |
 | DP.SC.171 | conveyor-development | SC | — | draft |
 | DP.SC.172 | База инженерного стиля кода | SC | Агент-разработчик выдаёт код craft-уровня (без перечисленных запахов) при написании кода в репозиториях IWE | active |
-| DP.SC.173 | Реестр языковых стилей | SC | Реестр хранит языковые стили как данные (оси, голос, тон, регистры, жанры, пресеты) и компилирует фрагмент системного промпта по полному композитному ключу детерминированно | draft |
 | DP.SC.174 | Диспетчер контекста стилей | SC | Диспетчер вычисляет полный композитный ключ из сырого контекста хода (детектор канала + роль читателя), запрашивает фрагмент у реестра и инъектирует его в промпт до первого токена | draft |
 | DP.SC.175 | Выбор стиля пользователем | SC | Пользователь настраивает стиль по осям (модель Grammarly), пресетам или из текста-примера; выбор пишется как user_override_hash в каскад платформа→канал→пользователь и применяется со следующего хода | draft |
 | DP.SC.176 | Табло показателей пользователя | SC | Авторитетная панель показателей пользователя за прошедший день (5 тайлов РП414) считается вне критического пути (после закрытия суток), публикуется как зафиксированный факт дня со статусом свежести; потребители (Day Open, личная страница, фоновые роли) только читают, не пересчитывают | draft |
@@ -802,6 +1451,20 @@ Manifest updated: /Users/tserentserenov/IWE/PACK-digital-platform/pack/digital-p
 | DP.SC.184 | Bot Day Open | SC | — | draft |
 | DP.SC.185 | Владелец тира (Tier Authority) | SC | Единственный authoritative-источник уровня доступа (traits.tier T0-T4). Вычисляет, хранит и поддерживает актуальность тира персоны по lifecycle-событиям: подписка, AI-клиент, GitHub, admin. | draft |
 | DP.SC.186 | Bot Agent Session | SC | — | active |
+| DP.SC.187 | local-gateway-render | SC | — | draft |
+| DP.SC.188 | Синхронизация IWE-шаблона с англоязычной проекцией | SC | Каждое изменение README/docs личного русскоязычного шаблона IWE автоматически появляется переведённым в публичном английском репозитории iwesys/iwe-template — без участия автора и без отдельной команды на публикацию. | draft |
+| DP.SC.189 | Зеркалирование методического контента aisystant в МИМ | SC | Каждое изменение в одном из 11 методических репозиториев aisystant (docs, guides, main-docs и т.д.) автоматически публикуется как есть (без перевода) в парном репозитории организации МИМ, без штатного git-механизма fork/transfer и без публичного отображения родства между организациями. | draft |
+| DP.SC.190 | Подключение внешнего ИИ-клиента к персональным знаниям | SC | Человек с оплаченной подпиской (T3/T4) подключает claude.ai Connector или расширение VS Code к своим знаниям платформы одним действием — без ручной возни с токенами и конфигами. | active |
+| DP.SC.191 | Capacity commitment must decompose by load type | SC | — | — |
+| DP.SC.192 | Scheduled WP launch queue must run unattended with hard resource guards | SC | — | — |
+| DP.SC.193 | Generated domain content must pass an ontological-vs-lexical specificity lens before acceptance | SC | — | — |
+| DP.SC.194 | Конвейер личного бренда (Personal Brand Pipeline) | SC | Пользователь ступени Мастер+ получает управляемый контур личного бренда: репо бренда из шаблона, setup-сессию самоописания, регулярный сбор кандидатов на темы из его платформенного и публичного следа — с разбором живым владельцем и без выдуманных фактов | active |
+| DP.SC.195 | Pack replenishment by topic must fix decisions as typed DR-records with maps_to before section text generation | SC | — | — |
+| DP.SC.196 | Content-cleanup signal registry must never lose a registered signal | SC | — | — |
+| DP.SC.197 | Наставник (Режим 2) — оперативная помощь в чате | SC | Пилот в любой момент описывает своё текущее состояние своими словами в чате → Наставник (MIM.R.001, Режим 2 — связка Диагност⊗Навигатор⊗Преподаватель-предметник⊗Преподаватель-лидер) ставит диагноз и даёт рекомендацию, опираясь на известное о пилоте, или честно говорит, что знаний не хватает / даёт универсальный ответ | draft |
+| DP.SC.198 | agent-action-reversibility | SC | Пилот может остановить, изменить или отменить любое необратимое/общевидимое действие агента до его совершения; формализует уже действующую практику CLAUDE.md «Executing actions with care» | draft |
+| DP.SC.199 | agent-autonomy-progression | SC | Автономность агента на класс задач растёт по измеримому track record успешных закрытых циклов, не выдаётся одним актом; провал/откат сужает scope автоматически — механизм не спроектирован, только скелет обещания | draft |
+| DP.SC.201 | orz-pipeline | SC | Каждый такт ОРЗ (открытие/закрытие × сессия/день/неделя/месяц) обязан оставить в едином журнале валидную запись о попытке — успех, явный отказ или явную неприменимость — и никогда не пройти молча; персональное руководство и планы дня/недели читают эти записи как источник истины | draft |
 | DP.SOTA.001 | DDD Strategic (Khononov) | SOTA | Стратегический DDD: Bounded Context, Context Map, Ubiquitous Language — метод добычи и инженерной реализации доменного ядра | active |
 | DP.SOTA.002 | Context Engineering | SOTA | Дисциплина курирования контекста ИИ-агента: Write/Select/Compress/Isolate — что попадает в окно, в каком формате, как обновляется | active |
 | DP.SOTA.003 | Open API Specifications | SOTA | Экосистема открытых спецификаций интерфейсов: OpenAPI (sync), AsyncAPI (event-driven), CloudEvents (envelope) + Arazzo (workflows) | active |
@@ -832,13 +1495,18 @@ Manifest updated: /Users/tserentserenov/IWE/PACK-digital-platform/pack/digital-p
 | DP.SOTA.029 | Ai Era Two Crisis Groups | SOTA | — | draft |
 | DP.SOTA.030 | Eam Agent Manifest Standard | SOTA | — | draft |
 | DP.SOTA.031 | Async Factory Deterministic Pipeline | SOTA | — | draft |
+| DP.SOTA.032 | Semantic Chunking Rag | SOTA | — | draft |
+| DP.SOTA.033 | Ai Learning Platform Commoditization 2026 | SOTA | — | draft |
+| DP.SOTA.034 | Bigtech Context Commoditization | SOTA | — | draft |
+| DP.SOTA.035 | Always-on AI Mentor — Honest Degradation Under Thin Context | SOTA | Диагноз+рекомендация в чате по запросу, поверх личного профиля: field-паттерн — многошаговый orchestration (не один вызов модели), context-sufficiency gate ДО генерации (не самоотчёт модели inline), и системный риск — персонализация усиливает уверенные ложные ответы при скудном контексте, а не снижает | active |
+| DP.SOTA.036 | Типология шагов процессного конвейера: рефлекс/ИИ/пилот/интеграция + трёхэтапная кристаллизация | SOTA | Сравнение платформенной типизации шагов процесса (4 типа исполнителя + формальная FSM + трёхэтапная кристаллизация) с индустриальным SOTA декларативной типизации шагов (BPMN/Camunda/Zeebe) | current |
 | DP.SYS.001 | Детерминированные системы | SYS | Реестр детерминированных подсистем. Перенесено в DS-ecosystem-development → C2.IT-Platform | moved |
-| DP.VM.001 | P1 P9 Calibration Matrix | VM | Девять промежуточных польз новичка: как система засекает достижение каждой (прокси/БД) и как Онбордер ведёт к ней (доставка/предусловие/характеристика Первокурсника/событие тира). | — |
+| DP.VM.001 | P1 P9 Calibration Matrix | VM | Девять промежуточных польз новичка: как система засекает достижение каждой (прокси/БД) и как Онбордер ведёт к ней (доставка/предусловие/характеристика Стажёра/событие тира). | — |
 | DP.WP.001 | Отчёт экстракции | WP | Структурированный отчёт экстракции знаний с классификациями, предложениями и валидацией | draft |
 | DP.WP.002 | Ubiquitous Language | WP | Единый язык домена: глоссарий терминов, прорастающий во все артефакты — код, UI, документацию, тикеты, планы | draft |
 | DP.WP.003 | DayPlan | WP | Ежедневный план работы: приоритеты, бюджеты, carry-over с предыдущего дня | draft |
 | DP.WP.004 | WeekPlan | WP | Еженедельный план: итоги прошлой недели, РП текущей, бюджеты, контент-план, сверка со стратегией | draft |
-| DP.WP.005 | WeekReport | WP | DEPRECATED: итоги недели теперь записываются в секцию «Итоги W{N-1}» внутри WeekPlan (DP.WP.004). Отдельный файл WeekReport больше не создаётся. | deprecated |
+| DP.WP.005 | WeekReport | WP | Итоги недели (WeekReport) — отдельный документ недельного отчёта. *Примечание: в марте 2026 указан deprecated как prerejection для ОПТ-5, но впоследствии (РП297) формат восстановлен — используется как расчётный тайл панели F5. | active |
 | DP.WP.006 | Fleeting Notes | WP | Быстрые заметки пользователя: мысли, задачи, наблюдения — сырьё для Note Review и экстракции | draft |
 | DP.WP.007 | Consistency Report | WP | Отчёт проверки согласованности Pack-репо и downstream: расхождения, битые ссылки, дупликаты | draft |
 | DP.WP.008 | Code Scan Report | WP | Ежедневный отчёт по коммитам за 24ч: репо, авторы, ключевые изменения, TG-нотификация | draft |
@@ -851,4 +1519,4 @@ Manifest updated: /Users/tserentserenov/IWE/PACK-digital-platform/pack/digital-p
 | DP.WP.015 | WP-Registry | WP | Реестр всех рабочих продуктов (РП) стратегии: номер, название, статус — единое место для навигации по всей истории работы | draft |
 | DP.WP.016 | Stage Dependency Map (Карта этапов с зависимостями) | WP | Формат рабочего продукта Аналитика ограничений (DP.ROLE.054): план работы по устранению ограничения, представленный как dependency graph без дат и часов. Узлы = этапы (внутри узла — параллельные работы и РП), рёбра = жёсткая зависимость («следующий этап начинается только после завершения предыдущего»), external-рёбра = зависимости от работ в других РП / репо. | draft |
 
-> *Auto-generated by `generate-map.py` on 2026-06-24*
+> *Auto-generated by `generate-map.py` on 2026-08-09*

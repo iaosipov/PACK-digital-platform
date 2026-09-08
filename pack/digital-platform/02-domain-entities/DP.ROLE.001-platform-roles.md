@@ -145,7 +145,7 @@ Base LLM (Anthropic Claude / OpenAI GPT / etc.)
 | R6 | **Кодировщик** | Платформа DP | Implementation, Refactoring, Bug-Fix | Архитектура (R5), backlog (R7) | Код (коммиты), captures |
 | R7 | **Триажёр техдолга** | Платформа DP | Auto-Triage, Triage-Session | feedback_triage DB, inbox | Приоритизированный backlog, алерты |
 | R22 | **Оркестратор** | Система персонального развития | Orchestration Dispatch, Rhythm Adaptation | ЦД (состояние, engagement), config | Решение о составе цикла на день |
-| R27 | **Портной** | Система персонального развития | Portion Assembly | Программа, ЦД (профиль, история, стиль), ячейки | Персональная дневная порция |
+| R27 | **Портной** | Система персонального развития | Portion Assembly, Full-Guide Generation | Программа, ЦД (профиль, история, стиль), ячейки — или личная файловая база пользователя (guide-kit, WP-483) | Персональная дневная порция — или полное персональное руководство (6 файлов + портрет + блок табло) |
 | R28 | **Профилировщик** | Система персонального развития | DT Profile Calculation, DT Profile Sync | 2_collected (engagement), learning_history (BKT) | 3_derived в digital_twins (ступень, mastery, gaps, агентность) |
 | R29 | **Декомпозитор** | Экзокортекс | Stage Decomposition, Gap Detection | РП-контекст, формулировка задачи | Этапная карта (md-блок в WP-context, ≤4 этапа, I/O + чеклисты) |
 
@@ -232,6 +232,7 @@ obligations:
   - "Готовить презентации для семинаров (Marp + PDF)"
   - "Создавать описания мероприятий и продуктовые материалы"
   - "Соблюдать стиль и тон автора (голос владельца экзокортекса)"
+  - "Читать контент-бриф (WP-480) перед написанием: сегмент ЦА → тон (карта ЦА), продуктивный мем P-NNN для посадки, непродуктивный мем M-NNN для разбора (SA.CAT.001)"
 
 expectations:
   - from: "R1 Стратег"
@@ -240,6 +241,8 @@ expectations:
     expects: "Текст соответствует замыслу, не нужно существенно переписывать"
   - from: "R15 Валидатор"
     expects: "Пост готов к публикации после review"
+  - from: "WP-480 контент-бриф"
+    expects: "Сегмент/тон и мем (P-NNN/M-NNN) заданы к моменту начала написания (topic-log.yaml, статус accepted)"
 
 style_reference:
   name: "PostNauka-style"
@@ -652,6 +655,10 @@ obligations:
   - "Учитывать программу, методику, профиль, историю, стиль, контекст дня"
   - "Адаптировать глубину погружения (Bloom) под текущий уровень"
   - "Подбирать формат подачи (примеры, задачи, теория) под стиль ученика"
+  - "Собирать полное персональное руководство (6-файловый комплект) — из ЦД или из произвольной личной файловой базы пользователя (guide-kit, WP-483)"
+  - "Формировать портрет и блок табло как часть руководства"
+  - "Вести журнал происхождения фактов (decision_log) и честно отказывать при нехватке обязательных данных, не домысливать"
+  - "Дополнять фундаментальный материал (режим А) свежими курируемыми материалами платформы — живым запросом к публичному MCP-слою для подключённых пользователей или снимком для автономных (Ф9, WP-483); честная деградация при недоступности источника, не крэш"
 
 expectations:
   - from: "R16 Ученик"
@@ -670,25 +677,34 @@ inputs:
   6_content: "DS-principles-curriculum/cells/ — доступные ячейки"
   7_style: "ЦД L1 (1_3.21_Стиль_обучения) — предпочтения"
   8_feedback: "ЦД L2 (2_3) — история ошибок от Оценщика"
+  9_personal_base: "guide-kit: файловая база пользователя, типизированная по осям 2.1-2.4 (WP-476) — альтернатива входам 3/4/6/7/8 в портативном контуре без платформы"
+  10_curated_platform_materials: "guides-mcp/knowledge-mcp публичный слой (живой запрос, подключённые пользователи) или снимок с сервиса скачивания (автономные, DP.SC.060, WP-483 Ф9) — курируемые универсальные материалы платформы, не заменяет вход 6_content, дополняет его свежими данными для режима А"
 
 methods:
   - name: "Portion Assembly"
     description: "8 входов → выбор ячеек × глубина × формат → персональная дневная порция"
+  - name: "Full-Guide Generation"
+    description: "Профиль (платформенный или личная база) → полное персональное руководство (6 файлов + портрет + блок табло), с журналом происхождения каждого факта"
 
 work_products:
   - product: "Персональная дневная порция (набор материалов × глубина × формат)"
     recipient: "R8 Синхронизатор → I1 Бот → R16 Ученик"
     trigger: "R22 Оркестратор запросил порцию"
+  - product: "Персональное руководство (6-файловый комплект + портрет + блок табло)"
+    recipient: "R16 Ученик — через платформенную доставку или личный репозиторий (guide-kit)"
+    trigger: "Расписание рендера (платформа) или явный запрос пересборки (guide-kit)"
 
 current_holders:
-  - holder: "TBD (Ф1 MVP)"
+  - holder: "guide-kit (agents/tailor/planner.py+horizons.py+prompt.md мигрируют в guide-kit/generator/, WP-483)"
     grade: 2
-    covers_scenarios: [Portion-Assembly]
-    instruments: [TBD]
+    covers_scenarios: [Portion-Assembly, Full-Guide-Generation]
+    instruments: [planner.py, horizons.py, prompt.md, adapter.py]
+    note: "Целевое состояние — guide-kit единственный носитель роли. Факт на 16.07.2026: платформенный переходник задеплоен и cron переключён на guide-kit как основной движок (15.07, DS-autonomous-agents@78223e2 + `GUIDE_KIT_HOME` в `/etc/iwe/env`) — render-pilot-guides.py (DS-autonomous-agents) теперь вызывает ядро guide-kit, а не свою копию. Старая тройка (agents/tailor/planner.py+horizons.py+prompt.md) физически ещё не удалена — вывод из эксплуатации заблокирован решением пилота (Ф1.5, WP-483, найдено архитектурное расхождение ядер на синтетическом крайнем случае: пустой mastery_by_area+bottleneck=M1, зависит от незаданного `GUIDE_KIT_CURRICULUM_PATH`)."
 
 failure_modes:
   - "Level Mismatch — глубина не соответствует уровню ученика"
   - "Content Gap — запрошена ячейка, которой нет в curriculum"
+  - "Silent Invention — факт в руководстве без источника вместо честного пробела (закрывается hard-fail policy в adapter.py, WP-483)"
 
 related_roles:
   - role: "R22 Оркестратор"
@@ -697,6 +713,8 @@ related_roles:
     interaction: "Оценщик оценивает результат прохождения → Портной учитывает в следующей порции"
   - role: "R8 Синхронизатор"
     interaction: "Синхронизатор доставляет порцию по расписанию"
+  - role: "MIM.R.001 Наставник"
+    interaction: "Наставник ведёт этап Регулярности (Р1+Р4 чек-листа WP-522) совместно с Портным: Портной собирает порцию/руководство по расписанию, Наставник — точка опоры между доставками"
 
 distinction: "Портной ≠ Автор (контент уже есть). Портной ≠ Методист (методика в Pack). Портной = компонует готовое под конкретного человека."
 grade: 2+
@@ -712,7 +730,7 @@ grade: 2+
 | R8 | **Синхронизатор** | Экзокортекс | Scheduler Dispatch, Code-Scan, Pack Projection, Notify, Consistency Check, Unsatisfied Report | Время + config, git repos, Pack frontmatter | Projections, TG Notifications, Consistency Report |
 | R9 | **Шаблонизатор** | Экзокортекс | Template Sync, Drift Detection, Semantic Validation, First-Time Setup | Platform files (CLAUDE.md, prompts, memory/) | Актуальный шаблон, Drift Report |
 | R10 | **Статистик** | Платформа DP | Metrics Collection, Analytics Report, Time Tracking | qa_history, user_profiles, WakaTime API | Агрегированные метрики, /analytics |
-| R11 | **Наладчик** | Платформа DP | L1 Unstick, L2 Auto-fix, L3 Restart, L4 Escalate | FSM timeout, error_logs, health check | FSM reset, Fix PRs, GitHub Issues |
+| R11 | **Наладчик** (разг. синоним: «ремонтник») | Платформа DP | L1 Unstick, L2 Auto-fix, L3 Restart, L4 Escalate | FSM timeout, error_logs, health check | FSM reset, Fix PRs, GitHub Issues |
 | R12 | **Оценщик** | Платформа DP | Bloom Eval, WP Validation, Fixation | Ответ ученика + эталон, Pack entity draft | Bloom-оценка, валидация по SPF |
 | R13 | **Проводник** | Платформа DP | FSM Routing, Tier Gating, Progressive Disclosure | Запрос пользователя, user_profile.tier | FSM Transition, Access Control Decision |
 | R21 | **Публикатор** | Экосистема | Daily Scan, Scheduled Publish, Manual Publish, Comment Check | DS-Knowledge-Index (status=ready), scheduled_publications | Опубликованные посты, расписание, уведомления |
@@ -1138,24 +1156,26 @@ related_roles:
 
 > Каждый Pack владеет своими ролями (DDD: роль = часть Bounded Context). Этот индекс — единая точка входа для навигации по всем ролям экосистемы.
 
+> **Актуализировано 2026-08-12 (WP-498, аудит реестра):** прежняя статистика («37 ролей: 23 DP + 7 EDU + 4 PD + 3 MIM») устарела и не сверялась с фактическими файлами — не хардкодить общий счёт без пересчёта per Pack, он расходится с §3.2/§3.5 этого же файла (там уже 37 строк `R<N>` только по DP). EDU-строка (`pack/education/`) указывала на путь, не существующий после расформирования PACK-education в PACK-MIM (см. `PACK-MIM/CLAUDE.md`) — удалена, слита с MIM-строкой ниже.
+
 | Pack | Коды | Кол-во | Тип | Файл |
 |------|------|--------|-----|------|
-| **DP** (Digital Platform) | R1–R27 | 23 | Platform | [§3.2 этого файла](#32-каталог-ролей-платформы) |
-| **MIM** (Education methods) | MIM.R.006–010 | 5+merged | Domain-agnostic | [PACK-MIM/02-domain-entities/](../../../../PACK-MIM/pack/education/02-domain-entities/02A-roles.md) |
+| **DP** (Digital Platform) | R1–R30, R41–R47 | 37 | Platform | [§3.2 этого файла](#32-каталог-ролей-платформы) |
+| **MIM** (Мастерская) | MIM.R.001–011 | 11 | Domain-specific | [PACK-MIM/MIM.R.*](../../../../PACK-MIM/pack/mim/02-domain-entities/) |
 | **PD** (Personal Dev) | PD.R.001–004 | 4 | Domain-specific | [PACK-personal/02A-roles.md](../../../../PACK-personal/pack/personal-development/02-domain-entities/02A-roles.md) |
-| **MIM** (Мастерская) | MIM.R.001–003 | 3 | Domain-specific | [PACK-MIM/MIM.R.*](../../../../PACK-MIM/pack/mim/02-domain-entities/) |
+
+> **Наставник (`MIM.R.001`) и Онбордер (`DP.ROLE.067`)** — обе роли активны и глубоко проработаны (WP-498, WP-406), но раньше не были представлены в этом индексе ни строкой, ни ссылкой. Наставник живёт в MIM (зонтичная роль, Режим 2 — связка MIM.R.001⊗MIM.R.007⊗MIM.R.009⊗MIM.R.011); Онбордер — в DP (`02-domain-entities/DP.ROLE.067-onboarder.md`), но в таблицу §3.2 не входит — как и Портной (`DP.ROLE.030`, определён только details-блоком «R27 Портной» внутри §3.2, без отдельного файла), Онбордер идентифицируется своим Pack-ID, без платформенного `R<N>`-номера вовсе (это не то же самое, что R23–R26 — те присутствуют в таблице §3.2 и несут ОБА идентификатора одновременно, R23=DP.ROLE.023 и т.д.).
 
 **Классификация (3 уровня):**
 
 ```
-Level 0: Platform (R1-R27)           ← в шаблоне экзокортекса, нужны всем
-Level 1: Domain-agnostic (MIM.R.006-010)   ← универсальные, для любого предмета
-Level 2: Domain-specific (PD/MIM/*)  ← привязаны к одному домену
+Level 0: Platform (DP, R-номера)      ← в шаблоне экзокортекса, нужны всем
+Level 1/2: Domain-specific (MIM/PD/*) ← привязаны к одному домену, Pack-ID без R-номера
 ```
 
 **В шаблоне экзокортекса:** только Level 0 (Platform). Pack-роли доступны по ссылкам при установке соответствующего Pack.
 
-**Итого:** 37 ролей (23 DP + 7 EDU + 4 PD + 3 MIM).
+**Известный, не устранённый в этой правке дрейф (см. WP-498.md находка 12.08):** нумерация R27/R28 расходится между этим каноном (R27=Портной, R28=Профилировщик) и конвенцией, зашитой в `FMT-exocortex-template` (R27=Навигатор, R28=Диагност, десятки downstream-файлов) — полный ренейм отложен пилотом, отдельный РП.
 
 #### Различение: определение роли vs SOP vs реализация (DP.D.042)
 
@@ -1243,7 +1263,7 @@ Level 2: Domain-specific (PD/MIM/*)  ← привязаны к одному до
 | **I1 Бот** | R13 Проводник | 1 | aiogram FSM, middleware, TG Bot API, Neon DB (user_profiles) | FSM-Routing, Access-Control, Tier-Gating |
 | **I1 Бот + I9** | R21 Публикатор | 1 | handlers/discourse.py, Discourse API, GitHub API, Neon DB, TG Bot API | All scenarios |
 | **TBD** | R22 Оркестратор | 2 | TBD (Ф3 MVP) | Orchestration-Dispatch, Rhythm-Adaptation |
-| **TBD** | R27 Портной | 2 | TBD (Ф1 MVP) | Portion-Assembly |
+| **guide-kit** | R27 Портной | 2 | planner.py, horizons.py, prompt.md, adapter.py | Portion-Assembly, Full-Guide-Generation |
 | **A2 Пользователь** | R14-R20 | 4 | TG, Claude Code CLI, VS Code, бумага | Все пользовательские сценарии |
 
 **Статистика РА:** 2 агента (A1 Claude, A2 Пользователь) × 23 роли → ~26 уникальных назначений, 10 инструментов (I1-I10).

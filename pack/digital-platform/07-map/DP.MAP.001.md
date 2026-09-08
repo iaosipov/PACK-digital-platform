@@ -2,14 +2,14 @@
 id: DP.MAP.001
 name: Pack Navigation Map
 scope: full-pack
-created: 2026-06-24
-last_updated: 2026-06-24
+created: 2026-08-09
+last_updated: 2026-08-09
 generated: true
 ---
 
 # [DP.MAP.001] Pack Navigation Map
 
-> Auto-generated from frontmatter on 2026-06-24. Do not edit manually.
+> Auto-generated from frontmatter on 2026-08-09. Do not edit manually.
 
 ---
 
@@ -20,34 +20,60 @@ generated: true
 | AISYS (AISYS) | 4 |
 | ARCH (ARCH) | 9 |
 | ASSIST (ASSIST) | 1 |
-| CONCEPT (CONCEPT) | 3 |
-| Distinctions (D) | 88 |
+| Characteristics (CHR) | 1 |
+| CONCEPT (CONCEPT) | 4 |
+| Distinctions (D) | 272 |
 | ECON (ECON) | 1 |
 | EXOCORTEX (EXOCORTEX) | 1 |
-| Failure Modes (FM) | 153 |
-| IWE (IWE) | 13 |
-| KR (KR) | 2 |
-| Methods (M) | 290 |
+| Failure Modes (FM) | 315 |
+| IWE (IWE) | 14 |
+| KR (KR) | 3 |
+| Methods (M) | 373 |
 | Maps (MAP) | 2 |
-| METHOD (METHOD) | 20 |
+| METHOD (METHOD) | 177 |
 | NAV (NAV) | 1 |
 | ONT (ONT) | 1 |
 | ORG (ORG) | 1 |
 | ROADMAP (ROADMAP) | 2 |
-| ROLE (ROLE) | 64 |
+| ROLE (ROLE) | 77 |
 | RUNBOOK (RUNBOOK) | 1 |
-| SC (SC) | 138 |
-| SoTA Annotations (SOTA) | 30 |
+| SC (SC) | 163 |
+| SoTA Annotations (SOTA) | 35 |
 | SYS (SYS) | 1 |
 | VM (VM) | 1 |
 | Work Products (WP) | 16 |
-| **Total** | **843** |
+| **Total** | **1476** |
 
 ## Distinctions
 
 | ID | Name | Summary | Status |
 |----|------|---------|--------|
+| DP.D.001 | Объект ≠ Модель | — | active |
+| DP.D.002 | Модель ≠ Данные | — | active |
+| DP.D.003 | Данные ≠ Представление (view) | — | active |
+| DP.D.004 | Индикатор ≠ Факт | — | active |
+| DP.D.005 | Входной индикатор ≠ Производный индикатор | — | active |
+| DP.D.006 | Генеративный текст ≠ Source-of-truth | — | active |
+| DP.D.007 | Качество модели ≠ Качество данных | — | active |
+| DP.D.008 | Синхронизация ≠ Копирование | — | active |
+| DP.D.009 | ИИ-агент ≠ ИИ-ассистент (режимы одной системы, не разные типы) | — | active |
+| DP.D.010 | Архитектурная характеристика ≠ Архитектурный принцип | — | active |
+| DP.D.011 | Platform-space ≠ User-space | — | active |
+| DP.D.012 | Знание ≠ Информация | — | active |
+| DP.D.013 | Навигация ≠ Поиск | — | active |
+| DP.D.014 | Оперативная память ≠ Справочник | — | active |
+| DP.D.015 | ИИ-система ≠ ИТ-система | — | active |
+| DP.D.016 | Capture-to-Pack ≠ Knowledge Extraction | — | active |
+| DP.D.017 | Стратегический DDD ≠ Тактический DDD | — | active |
+| DP.D.018 | Model ≠ View (3 паттерна) | — | active |
+| DP.D.019 | DSL ≠ DSLM | — | active |
+| DP.D.020 | Capture During-Work ≠ After-Work | — | active |
+| DP.D.021 | Вайб-моделирование ≠ Профессиональное моделирование | — | active |
+| DP.D.022 | Три уровня проверяемости (формальная ≠ семантическая ≠ операционная) | — | active |
+| DP.D.023 | Роль ≠ Агент; Агент ≠ Инструмент | — | active |
+| DP.D.024 | Semantic Search ≠ Keyword Search | — | active |
 | DP.D.025 | Harness ≠ Agent | Harness (упряжь/обвязка) определяет результат больше, чем мощность агента/модели | active |
+| DP.D.026 | Хранимый счётчик ≠ Вычисляемая проекция | — | active |
 | DP.D.027 | Content Budget Model (3 оси) | Длина, глубина и персонализация контента — три независимые оси, управляемые раздельно | active |
 | DP.D.028 | User Data Tiers — тирование данных пользователя | Данные пользователя растут с тиром платформы: T0 без Ory (telegram_id) → T1 с Ory (UUID) → T2 (активная подписка) профиль + история + универсальные руководства (одинаковые для всех) → T3 (подключён любой AI-клиент: claude.ai / Claude Code / VS Code / Telegram) персональные артефакты — персональное руководство (WP-149) + Гермес знает историю (Память.Derived) → T4 (+ GitHub) личный Pack + ИИ-агенты (со-мыслитель). T3-условие = AI-клиент подключён, НЕ «ЦД заполнен» (устаревшее, см. DP.D.052; семантика T3 — консенсус WP-406 Ф13). Ортогональные оси: TM (наставник), TA (администратор), TD (разработчик) | active |
 | DP.D.029 | Language Model ≠ World Model | LLM = пассивные знания о мире из текстов (кабинетный учёный). World Model = активная модель, обновляемая из взаимодействия с реальностью (инженер). Критерий: замыкает ли система цикл действие-измерение-обновление | active |
@@ -59,7 +85,18 @@ generated: true
 | DP.D.035 | Data Policy — политика данных IWE | Единая политика данных платформы: что собирается, где хранится, кому доступно, как удалить. Принятие — при установке шаблона (setup.sh). Агрегирует DP.D.028, DP.D.031, DP.ARCH.005, DP.ARCH.006, DP.ARCH.007 | active |
 | DP.D.036 | BYOB Knowledge Architecture | Различение BYOB (Bring Your Own Backend) vs Managed: данные пользователя хранятся на его ресурсах, платформа даёт код и L2-знания. Связано с MCP Hub (ADR-018 v2) и контурами L2/L4. | draft |
 | DP.D.037 | Рабочий продукт как инструмент связи | РП — не красиво оформленные данные, а инструмент, показывающий связь между элементами и работающий на достижение миссии | active |
+| DP.D.038 | Обучение (Pre-Training) ≠ Онбординг (Context Engineering, НЕ HR-процесс) | — | active |
+| DP.D.039 | Обещание (= сценарий использования) ≠ Описание метода ≠ Сервис | — | active |
 | DP.D.040 | Мировоззрение → Pack: аналогия художника | Художник кодирует мировоззрение в произведение. Профессионал кодирует доменное знание в Pack. Оба трансформируют внутреннее в описание | active |
+| DP.D.041 | Статистическое знание (AI) ≠ Верифицированное знание (Pack) | — | active |
+| DP.D.042 | Генерация паттернов (AI) ≠ Генерация смысла (человек) | — | active |
+| DP.D.043 | Рынок знания (commodity) ≠ Рынок компиляции (растёт) | — | active |
+| DP.D.044 | Смена роли в диалоге ≠ Расширение промпта | — | active |
+| DP.D.045 | ЦД-CEO (Executive) ≠ ЦД-Model (Passive Replica) | — | active |
+| DP.D.046 | Экзоскелет (Exoskeleton) ≠ Автопилот (Autopilot) | — | active |
+| DP.D.047 | Квалификация (стадия развития) ≠ Тир (уровень оснащения) | — | active |
+| DP.D.048 | Скрипт ≠ Агент | — | active |
+| DP.D.049 | Лог ≠ Инцидент ≠ State file | — | active |
 | DP.D.050 | Роли Созидателя | 5 ролей Созидателя (Ученик, Интеллектуал, Профессионал, Исследователь, Просветитель). Каждый человек выполняет все 5 одновременно. Внутри каждой роли — ступени мастерства. Основа траектории персонального развития. | active |
 | DP.D.052 | Различение: Персона / Память / Контекст | Три слоя пользовательской модели — замена legacy-термина «ЦД». Критерий разделения = writer + owner (source-of-truth), не когнитивный и не по TTL. Персона = distributed-entity (identity-anchor + Git declarations + Neon refs), Память = platform-owned Neon, Контекст (= Проекция) = runtime-ephemeral. v2: разделены оси Writer / Identity-anchor / State-storage / Snapshot-unit (вместо склейки Owner+Артефакт); добавлено различение Носитель ≠ Персона ≠ Декларация Персоны (§10). | active |
 | DP.D.053 | Problem Task Workflow | — | active |
@@ -90,6 +127,11 @@ generated: true
 | DP.D.078 | Ценностный язык ≠ Технический язык (в user-facing копии) | — | active |
 | DP.D.079 | Smoke Technical Vs Processing Signal | — | active |
 | DP.D.080 | Контрольная роль ≠ Операционная роль | — | active |
+| DP.D.083 | Persistent TaskTracker (filesystem) ≠ Ephemeral TodoWrite (session memory) | — | active |
+| DP.D.084 | Workspace-координация peer'ов ≠ Conversational-сессия peer'ов | — | active |
+| DP.D.086 | Дистрибутив-bundle ≠ Дистрибутив-coupling | — | active |
+| DP.D.087 | OAuth pending state in-memory ≠ OAuth pending state externalized (БД) | — | active |
+| DP.D.088 | `environment.d` (декларативный, persistent) ≠ `systemctl --user set-environment` (императивный, ephemeral) | — | active |
 | DP.D.089 | Cascading failure ≠ Independent failures | — | active |
 | DP.D.090 | Structural smoke ≠ E2E smoke (по типу данных) | — | active |
 | DP.D.091 | Выровненные на boundary шкалы ≠ Параллельные с tandem-стыком | — | — |
@@ -101,10 +143,14 @@ generated: true
 | DP.D.097 | Loop control у вызывающей роли, не у вызываемой | — | active |
 | DP.D.098 | Ground truth ≠ Self-assessment для валидации proxy-моделей | — | active |
 | DP.D.099 | Метрика чтения ≠ метрика downstream-эффекта | — | — |
+| DP.D.100 | IWE как платформа доказательств ценности ≠ система продуктивности | — | active |
 | DP.D.101 | Shared Module Sharing: Symlink (α) ≠ Submodule (β) ≠ Vendor Copy (γ / γ-prime) | — | active |
 | DP.D.102 | Четыре канала событий IWE по семантике | — | active |
 | DP.D.103 | Специализация агента через контекст ≠ специализация через дообучение | Два уровня специализированного агента: уровень 1 — универсальное LLM-ядро + роль в контексте (Pack + промпт); уровень 2 — дообученное LLM-ядро, роль запечена в веса. Разные оси: где живёт доменное знание. | active |
 | DP.D.104 | Прогресс к награде ≠ Показ баланса | — | — |
+| DP.D.105 | Pack-internal frontmatter check ≠ DS-level prose check (scope линтера) | — | active |
+| DP.D.106 | Trigger по состоянию ≠ Trigger по счётчику (для архитектурных переключений) | — | active |
+| DP.D.107 | Ui Ack Vs Side Effect | — | proposed |
 | DP.D.108 | Поведенческий ≠ Технический bottleneck | — | active |
 | DP.D.109 | TOC Bottleneck (вклад в потерю Throughput) ≠ Readiness Gap (разрыв готовности) | — | active |
 | DP.D.110 | Pillar-текст ≠ Conversion Post | — | active |
@@ -129,12 +175,153 @@ generated: true
 | DP.D.129 | Historical Membership Vs Current Channel | — | — |
 | DP.D.130 | Технологическая ось онбординга ≠ Содержательная ось | — | — |
 | DP.D.131 | Костюм ≠ Оснащение (тир) | — | active |
-| DP.D.132 | Первокурсник ≠ Участник сообщества (промежуточное состояние входа ≠ полная готовность) | — | active |
+| DP.D.132 | Стажёр ≠ Участник сообщества (промежуточное состояние входа ≠ полная готовность) | — | active |
 | DP.D.133 | Три уровня изоляции данных в IWE | Данные в IWE изолируются на трёх независимых уровнях: БД-уровень (vault-паттерн), schema-уровень (aisystant schema), table/column-уровень (RLS + column grants). Каждый уровень защищает от разного класса нарушений. Уровни не заменяют друг друга — нарушение одного не компенсируется другим. | active |
+| DP.D.134 | Logout (Kratos login-сессия) ≠ Отзыв OAuth-grant (Hydra) | — | active |
+| DP.D.135 | Метод входа (authentication method) ≠ LLM-аккаунт (ресурсная подписка) | — | active |
 | DP.D.136 | Предиктор выживания схемы ≠ качество дизайна | — | active |
 | DP.D.137 | exocortex/CLAUDE.md slot (workspace-root backup) ≠ governance CLAUDE.md | — | active |
+| DP.D.138 | Локализация-как-derived-only ≠ Два параллельных продукта | — | active |
+| DP.D.139 | JIT provisioning через client-mediated flow ≠ direct-link flow | — | active |
+| DP.D.140 | Наблюдатель-сторож (observability) ≠ Сервис доставки | — | active |
+| DP.D.141 | Источник доставки ≠ Политика-на-место ≠ Физический транспорт | — | active |
+| DP.D.142 | Тело контента (рендер-в-место) ≠ Уведомление о контенте (сообщение) | — | active |
+| DP.D.143 | Интеграция как архитектурная конвенция ≠ Интеграция в открытом зонтике | — | active |
+| DP.D.144 | Пустой output контрольной роли ≠ «нет находок» | — | active |
+| DP.D.145 | Probe-канал (прямая проверка) ≠ Cascade detection (обнаружение через следствия) | — | active |
+| DP.D.146 | Бизнес-алерт ≠ Технический алерт | — | active |
+| DP.D.147 | Минимальный содержательный барьер (GREEN скрипта) ≠ Полное качество артефакта | — | active |
+| DP.D.148 | Разбор «на бумаге» (walkthrough) ≠ Наблюдаемый артефакт (smoke) | — | active |
+| DP.D.149 | Git (декларативный слой) ≠ Neon (операционный слой) ≠ Session (эфемерный слой) | — | active |
+| DP.D.150 | Детерминированное пост-условие (в движок) ≠ Семантическое пост-условие (в Haiku) | — | active |
+| DP.D.151 | Распределённая шина захвата следов ≠ Локальная шина (Local Gateway) | — | active |
+| DP.D.152 | Corpus-split строчный тег (decision-уровень) ≠ Сессионный тег (session-уровень) | — | active |
+| DP.D.153 | ICT-токен (ict_...) ≠ Ory OAuth (claude.ai / VS Code коннектор) | — | active |
 | DP.D.154 | Топология орг-структуры IWE: iwesys ≠ aisystant ≠ mimecosys | — | draft |
 | DP.D.155 | Active Day Definition | — | active |
+| DP.D.156 | Операция агента, воспроизводимая ядром без него ≠ Авторитетная новая суть, закреплённая агентом | — | active |
+| DP.D.157 | Прокси-на-пути (роутинг/расходы) ≠ Наблюдаемость-сбоку (трассировка/оценка качества) | — | active |
+| DP.D.158 | Основное бизнес-событие ≠ Сторонний best-effort захват (деградация без блокировки) | — | active |
+| DP.D.159 | Последовательная выкатка по направлению зависимости ≠ Параллельная выкатка (аддитивная фича через слои в разных репо) | — | active |
+| DP.D.160 | Типизация (is-a, отнесение к роду) ≠ Синонимия (is-named) — семантика specializes в графе понятий | — | active |
+| DP.D.161 | Выход фазы для машины-потребителя = структура в БД (VIEW) ≠ человекочитаемый отчёт | — | active |
+| DP.D.164 | Метрика покрытия N/A (неприменима) ≠ Coverage PASS (критерий выполнен) | — | active |
+| DP.D.165 | SPF (фреймворк вторых/доменных принципов) ≠ Pack (результат применения SPF) | — | active |
+| DP.D.166 | Ось происхождения (Base/Pack/DS) ≠ Ось охвата (FPF/DPF/LPF) | — | active |
+| DP.D.174 | Локальный pre-push хук ≠ серверный branch-protection | — | active |
+| DP.D.175 | Зона суверенитета данных = машина владельца, не managed cloud | — | active |
+| DP.D.176 | Учебный контент (guide/) ≠ Операционный контент (panel/) | — | active |
+| DP.D.177 | Прокси-метрика ≠ прямая метрика | — | draft |
+| DP.D.178 | LPF — сквозная классификация фрагментов ≠ физический контейнер (папка, репо) | — | active |
+| DP.D.179 | Политика при сбое ≠ видимость сбоя в мониторинге | — | draft |
+| DP.D.180 | Сгенерированный файл ≠ Живой файл — машиночитаемый критерий | — | active |
+| DP.D.181 | Платформенный LLM-кошелёк ≠ личный BYOK-кошелёк | — | — |
+| DP.D.182 | IWE как рабочая среда ≠ образовательная платформа | — | active |
+| DP.D.183 | Машинный ноль в измеренном поле ≠ результат измерения «ноль» | — | active |
+| DP.D.184 | Пустая витрина ≠ отсутствие данных в источнике | — | active |
+| DP.D.185 | Разделение прав = сдерживание (containment), ≠ устранение причины | — | active |
+| DP.D.186 | Документация снижает вероятность ошибки ≠ инвариант в коде устраняет её физически | — | active |
+| DP.D.187 | SYNC-CORE (общее ядро инструкций) ≠ Claude-specific inject-hook | — | active |
+| DP.D.188 | Возраст процесса ≠ Зависание процесса | — | active |
+| DP.D.189 | no ≠ conditional-no ≠ defer (три статуса готовности системы к охвату) | — | active |
+| DP.D.190 | `updated_at` строки-контейнера ≠ актуальность данных внутри строки | — | active |
+| DP.D.191 | Mitigation ≠ Fix: статус дефекта остаётся открытым при снижении риска без устранения причины | — | active |
+| DP.D.192 | Per-event rule engine ≠ stateful accumulation: разные вычислительные модели, разные компоненты | — | active |
+| DP.D.193 | Имя поля/константы ≠ семантика текущей операции | — | active |
+| DP.D.194 | Sanity check ≠ валидация на реальном масштабе | — | active |
+| DP.D.195 | U.Method холоничен — U.Role нехолонична | — | — |
+| DP.D.196 | Org Role Assignment Vs Infra Readiness | — | draft |
+| DP.D.198 | Вычисляемый статус ≠ характеристика (строка таблицы критериев) | — | active |
+| DP.D.199 | RLS-политика ≠ Защита для роли с BYPASSRLS | — | active |
+| DP.D.200 | FORCE ROW LEVEL SECURITY ≠ Защита от роли с атрибутом BYPASSRLS | — | active |
+| DP.D.201 | Защита-в-коде (флаг + тест) ≠ Требование-в-документе | — | active |
+| DP.D.202 | Логическое «готово» ≠ Операционное «готово» | — | active |
+| DP.D.203 | iCloud app container ≠ iCloud Drive — данные iOS-приложений доступны только через API | — | active |
+| DP.D.204 | Method Map Vs State Axis | Каталог методов изменения состояния объекта — слой рычагов внутри существующей оси, не новое измерение модели состояний. Тест: это состояние объекта или инструмент воздействия на состояние? | draft |
+| DP.D.205 | WP-ID vs PII — публичный идентификатор задачи ≠ персональные данные | Номер задачи (WP-\d+) — публичный реестровый идентификатор, не PII. Блокирование WP-номеров PII-guard = false positive. Тест: может ли пользователь сам упомянуть эту строку в публичном чате без раскрытия приватных данных? | active |
+| DP.D.206 | git notes ≠ видимый аудиторский след | — | active |
+| DP.D.207 | Config, документирующий себя «для будущей миграции», = заброшенность, не черновик | — | active |
+| DP.D.208 | Проверка, читающая всегда-пустое поле = тавтологический pass (data-blocker) | — | active |
+| DP.D.209 | Дрейф производного реестра = разность множеств (orphan-ID), не regex «найден ID» | — | active |
+| DP.D.210 | Тонкий клиент сигналит через нейтральную шину ≠ тонкий клиент с write к доверенному хранилищу | — | active |
+| DP.D.211 | Параметр генерации как машиночитаемое поле-контракт (тестируемо) ≠ инструкция только в промпте | — | active |
+| DP.D.212 | Gateway (требует Bearer для L2) ≠ Прямой бэкенд (отдаёт L2 анонимно) | — | active |
+| DP.D.213 | Категориальный policy-факт (сигнал вышестоящей роли) ≠ Семантика пути чужого домена (контекстное правило) | — | active |
+| DP.D.214 | Durable user-opt-out (у Доставщика) ≠ Time-boxed policy-fact навигатора (в движке) | — | active |
+| DP.D.215 | Асинхронный policy-fact на следующий батч ≠ Синхронный governor (для capped-класса доставки) | — | active |
+| DP.D.216 | Outcome-DoD (результат работает у получателя) ≠ Output-DoD (артефакт поставлен) | — | active |
+| DP.D.217 | dev-checkout resource ≠ prod-runtime resource → read-side snapshot | — | active |
+| DP.D.218 | regex 'has-data-in-format' ≠ 'success-without-data' in shell output detection | — | active |
+| DP.D.219 | Compression ≠ Lazy — различения без advance-signal требуют split hot/warm, а не lazy-load | — | active |
+| DP.D.220 | Режим отказа lazy-компонента = деградация (capability недоступна в сессии) ≠ блокировка работы | — | active |
+| DP.D.221 | Качественный порог мастерства ≠ Счётчик очков/частоты | — | active |
+| DP.D.222 | Non-blocking аудит (рекомендательный канал) ≠ Слой защиты (blocking-by-default) | — | active |
+| DP.D.223 | Видимое узкое место (наглядный дефицит) ≠ Связывающее ограничение (TOC bottleneck) | — | active |
+| DP.D.224 | Сужение объёма (scope) как дешёвый рычаг ≠ Сужение объёма, когда объём = носитель сигнала | — | active |
+| DP.D.225 | Просроченный шлюз — блокирующее предусловие (сбой) ≠ Восполнимая разведка (задержка) | — | active |
+| DP.D.226 | Уровень принципов (степень общности: ZPF/FPF/SPF/TPF) ≠ Слой репозиториев (место хранения: Base/Pack/DS) | — | active |
+| DP.D.227 | Singular-ресурс (0..1 на владельца) ≠ Plural-ресурс (0..N на владельца): безопасность confirm-скопом зависит от кардинальности | — | active |
+| DP.D.228 | Способ исполнения как поле-данные авторитетного каталога ≠ магическая строка/конвенция имени файла в коде | — | active |
+| DP.D.229 | Жёсткий отказ при отсутствии обещанного исполнителя ≠ тихий fallback в дорогую модель | — | active |
+| DP.D.230 | Тест на гард/валидацию обязан падать без фикса ≠ тест декорирует гард (зелёный ≠ гард работает) | — | active |
+| DP.D.231 | Owned узкий контракт enqueue (producer → API/RPC) ≠ raw cross-service SQL write | — | active |
+| DP.D.232 | Единый писатель append-only журнала (один writer-модуль) ≠ N независимых писателей | — | active |
+| DP.D.233 | Тихое исключение при деплое (silent-exclude) ≠ Уведомление об устаревании (notify-deprecate) | — | active |
+| DP.D.234 | Метод сборки (логика компиляции) ≠ Место исполнения (резидентность данных) ≠ Поверхность отображения (витрина/репо) | — | active |
+| DP.D.235 | Создание артефакта-руководства (единоразовая работа) ≠ Конвейер его обновления (recurring process) | — | active |
+| DP.D.236 | Доставка обучения к рабочему контексту ≠ Производственное действие как шаг развития | — | active |
+| DP.D.237 | Уникальный элемент связки ≠ Уникальная связка как целое (Bundle Moat) | — | active |
+| DP.D.238 | Смещённый прокси ≠ честное «не знаем» | — | active |
+| DP.D.239 | Pack-тип ≠ DB-таблица ≠ DB-строка | — | active |
+| DP.D.240 | domain event ≠ interpretation of fact in immutable log | — | active |
+| DP.D.241 | Реестр (registry) ≠ Продовое состояние (production state) | — | active |
+| DP.D.242 | Событие перехода (per-transition) ≠ Событие состояния (per-state) | — | active |
+| DP.D.243 | Контур IWE ≠ Физическое место ≠ Доверие/Контроль (Substrate Criterion) | — | active |
+| DP.D.244 | Формализуемое знание (Pack/FPF/SPF) ≠ LPF-знание (встроено в личный опыт носителя роли) | — | active |
+| DP.D.245 | Владение (универсальное ≠ персональное) ≠ Держатель (мы курируем ≠ пользователь принёс) — источники Портного | — | active |
+| DP.D.246 | indexable knowledge ≠ pointer record | — | active |
+| DP.D.247 | local user compute ≠ AI/human work in our zone | — | active |
+| DP.D.248 | `last_verified` timestamp ≠ доказательство реальной верификации | — | active |
+| DP.D.249 | SC (Service Clause) ≠ Метод верификации (Verification Method) | — | active |
+| DP.D.250 | Владелец домена с архитектурными полномочиями ≠ Владелец домена без архитектурных полномочий | — | active |
+| DP.D.251 | Service-Layer Permission ≠ Execution-Layer Obligation | — | — |
+| DP.D.252 | Ступень (stage) ≠ Степень квалификации (qualification degree) | — | active |
+| DP.D.253 | Модель тиров объектов IWE (платформенное / командное / личное) | — | active |
+| DP.D.254 | PublicShelf (только published) ≠ Workshop (черновики + мастерская) — split контент-репо по lifecycle-статусу | — | active |
+| DP.D.255 | Один механизм в двух местах ≠ два слоя defense-in-depth (барьеры независимы только при семантической разнице) | — | active |
+| DP.D.256 | Поле-принуждение в редактируемом конфиге = договорённость, не принуждение (схема проверяет формат, не provenance) | — | active |
+| DP.D.257 | Синхронизированный файл ≠ локальный файл | — | — |
+| DP.D.258 | PaaS под управлением пользователя ≠ SaaS-агрегатор | — | — |
+| DP.D.259 | scaffold-инициация ≠ point-capture ≠ онтологическая интеграция (три роли производства Pack-знания) | — | active |
+| DP.D.260 | «Обнаружение → действие» контур ≠ «литерал → вычисленное» (диагностика gap-ов в скаффолдах) | — | active |
+| DP.D.261 | Parliament Model (Платформа) ≠ Local Coordination Hub (IWE) | — | active |
+| DP.D.262 | Platform (L2) ≠ IWE Template (L3) ≠ Personal IWE (L4) — контуры системы | — | active |
+| DP.D.263 | Контуры (L1-L4) ≠ Тиры (T0-T4 + TM/TA/TD) | — | active |
+| DP.D.264 | Method (уровень роли) ≠ Instrument (уровень назначения) | — | active |
+| DP.D.265 | Кастомизация агента (Harness Engineering) ≠ Дообучение (Fine-Tuning) | — | active |
+| DP.D.266 | Баллы (геймификация) ≠ Бонусы (лояльность) ≠ Ступень (квалификация) | — | active |
+| DP.D.267 | Context Engineering ≠ Prompt Engineering | — | active |
+| DP.D.268 | In-memory session state (auto-cleanup on redeploy) ≠ Persistent session state без TTL (zombie accumulation) | — | active |
+| DP.D.269 | content_role ≠ process_position (двухосная модель роли в multi-agent peer-сессии) | — | active |
+| DP.D.270 | Косметический баг ≠ Operational alert | — | active |
+| DP.D.271 | pool.acquire(timeout) ≠ command_timeout в asyncpg | — | active |
+| DP.D.272 | IWE-в-браузере ≠ перенос в Claude.ai ≠ урезанная копия VS Code | — | active |
+| DP.D.273 | Стратегическая доменная роль ≠ infrastructure-agent | — | active |
+| DP.D.274 | Negative definition ≠ Positive definition (для кодификации craft) | — | active |
+| DP.D.275 | Голос (Voice) ≠ Тон (Tone) агента | — | active |
+| DP.D.276 | «Двери» ≠ «Полосы» в сегментации аудиторий | — | active |
+| DP.D.277 | P2W: «Principles-to-Work» (deprecated) ≠ «Problem-to-Work» (canonical) | — | active |
+| DP.D.278 | Прерывистый отказ ≠ Непрерывная деградация | — | draft |
+| DP.D.279 | Шкала серьёзности ≠ Идентификатор находки | — | draft |
+| DP.D.280 | Две оценки одного конструкта в разное время несравнимы без совпадающей методологии | — | draft |
+| DP.D.284 | `--allowedTools` в headless Claude Code принимает только полные namespaced имена MCP-инструментов | — | draft |
+| DP.D.285 | Разделитель оси О: конкретный экземпляр, не глагол-отношение | — | draft |
+| DP.D.286 | «Нет данных» vs ложный «недоступен»/«0» в дашборде | — | draft |
+| DP.D.287 | Прикладное мастерство = личное, не платформенное | — | draft |
+| DP.D.288 | Быстрое закрытие vs Полное закрытие (сессия/день/неделя/месяц) | — | draft |
+| DP.D.289 | Лестница ИИ-агентов: чат-бот ≠ stateless-агент ≠ stateful-агент с памятью пользователя ≠ агент с непрерывной личностью | Четыре ступени ИИ-агентов различаются техническим носителем, непрерывностью личности и владельцем памяти; ступень не измеряет культуру, мастерство, качество или полномочия. | active |
+| DP.D.290 | Измерительный вопрос ≠ Интервенционный вопрос | Вопрос, питающий gate/метрику, формулируется без пресуппозиций (искажают самоотчёт); интервенционный вопрос (рефлексия собеседника) может использовать пресуппозицию, если её можно отвергнуть без цены. | active |
+| DP.D.291 | Вещь (физический объект) ≠ «вещь» (разговорное «нечто») | В обучающих и методических текстах «вещь» зарезервирована за физическими объектами; для ментального - «пункт/мысль/идея/различение»; в живом чате разговорное употребление допустимо. | active |
 
 ## Methods
 
@@ -231,7 +418,7 @@ generated: true
 | DP.M.089 | Ф0-исследование cost baseline перед LLM-оптимизацией | — | draft |
 | DP.M.090 | Mutation Testing для CI Enforcement Guards в Pack-репо | — | draft |
 | DP.M.091 | Scope Guard — enforcement Parliament-модели через enum + schema isolation | — | active |
-| DP.M.092 | Infra Artifact As Create Flow Step | — | active |
+| DP.M.092 | Infra Artifact As Create Flow Step | — | superseded |
 | DP.M.093 | CI артефакт встраивается в create-flow, не отдельная задача | — | active |
 | DP.M.094 | Dual-signal enforcement gate для ритуального перехода | — | active |
 | DP.M.095 | Atomic cross-repo terminology sync | — | active |
@@ -269,6 +456,7 @@ generated: true
 | DP.M.140 | Двухфазный жизненный цикл онтологических терминов: forming → formalized | — | draft |
 | DP.M.141 | Выбор source в pack_refs: ID Pack vs docs + ontology_anchor | — | — |
 | DP.M.142 | CI Setup Flag Mode Separation | — | draft |
+| DP.M.144 | Digital Twin staleness diagnostic — calc_at before code | — | draft |
 | DP.M.145 | Terminology replace — multi-pass verify through peer agent | — | draft |
 | DP.M.146 | Working-hypothesis marker with verification source | — | — |
 | DP.M.147 | Semantic-first / Performance-later layered integration | — | draft |
@@ -328,7 +516,7 @@ generated: true
 | DP.M.205 | Gamification Rate Limit by Event Controllability | — | — |
 | DP.M.206 | Fast-fail-and-restart предпочтительнее in-process reconnect когда состояние коннекта = source-of-truth подписки | — | active |
 | DP.M.207 | Explicit choice до stateful default при первом входе | — | active |
-| DP.M.208 | Diagnostics до behavioral nudge при stuck-сегменте | — | active |
+| DP.M.208 | Diagnostics до behavioral nudge при stuck-сегменте | — | superseded |
 | DP.M.209 | Dry-run = 50% production migration: полный checklist с явным блокером | — | active |
 | DP.M.210 | Трёхуровневая сегментация застрявших пользователей (α/β/γ) для диагностики bottleneck | — | active |
 | DP.M.211 | Диагностика L1 FAIL в concept-coverage по регистрационному зазору | — | active |
@@ -336,11 +524,15 @@ generated: true
 | DP.M.213 | UPSERT + xmax=0 — атомарное определение INSERT vs UPDATE | — | active |
 | DP.M.214 | Silent OAuth Token Provisioning — провиженинг через session cookie | — | active |
 | DP.M.215 | SQL NOT EXISTS guard для predicate-based row exclusion | — | active |
+| DP.M.216 | DNS A-record cutover — zero-downtime переезд домена | — | active |
 | DP.M.217 | Glue Requires Executor Pipeline Decomposition | — | active |
 | DP.M.218 | Defense-in-depth протокола: Close-check + Open-autofix | — | active |
 | DP.M.219 | BY-SCRIPT маркер — идемпотентная авто-инжекция в шаблонный файл | — | active |
 | DP.M.220 | Threshold-or-time авто-коммит с daily squash | — | active |
+| DP.M.221 | Infrastructure Snapshot Living Artifact | — | draft |
+| DP.M.222 | Event Type Three Component Atomic Deploy | — | — |
 | DP.M.223 | Marp тёмная тема — layout-классы для структурированных презентаций | — | — |
+| DP.M.224 | Двухшаговый онбординг бота: путь → конфигурация | — | draft |
 | DP.M.225 | Identity-anchor персонаж в семинаре | — | draft |
 | DP.M.226 | Прогрессивное заполнение карточки в семинаре (3 точки) | — | draft |
 | DP.M.230 | Двухуровневая защита async replay-loop от infinite retry (outer + per-event wait_for) | — | active |
@@ -430,6 +622,84 @@ generated: true
 | DP.M.325 | Radar Analog Search Before Build | — | draft |
 | DP.M.326 | Crystallization Threshold | — | draft |
 | DP.M.327 | Multi Level Lookup Diagnostic Precision | — | draft |
+| DP.M.328 | Yaml Preload Pure Bash Lookup | — | draft |
+| DP.M.329 | Идемпотентность вебхука на уровне ограничения БД (ON CONFLICT DO NOTHING) | — | active |
+| DP.M.331 | Agent Audit Trail as Append-only Sidecar | Машиночитаемый журнал действий агента хранится как отдельный append-only файл (audit-<id>.jsonl) рядом с человекочитаемым тредом сессии. Записывает события, которых нет в треде: вызовы инструментов, чтение/запись файлов, коммиты. Включается в коммит хода → переживает git reset --hard. | — |
+| DP.M.332 | Sanity-guard quarantine pattern | Guard срабатывает двухслойно: (1) аномальная запись получает статус карантина, не финальный статус; (2) каждое срабатывание оставляет durable-след в инцидент-таблице. Уведомление эфемерно, инцидент-запись — нет. Решение о финализации отделено от детекции. | — |
+| DP.M.333 | Failure mode matrix per event type | Явная таблица 'тип события → режим отказа' как артефакт дизайна до реализации. Юридически значимые события (согласие) при сбое инфраструктуры принимаются в очередь и дозаписываются; привилегии честно ждут. Один дефолт для всей системы = архитектурная ошибка. | — |
+| DP.M.334 | Commented-out code with explanation as primary evidence of intentional disablement | При расследовании silent data gap первый поиск — git log --pickaxe + grep закомментированных строк с объяснением в планировщиках и main entry points. Закомментированный код с явным объяснением = primary evidence того, что компонент намеренно остановлен при миграции. | — |
+| DP.M.335 | Adversarial Layered Review for Security-Critical Components | Для security-critical компонентов первое «полное» решение — baseline для adversarial review, не финал. Peer последовательно ищет attack surface в принятом fix; каждый новый fix открывает следующую поверхность. 2-3 раунда существенно меняют архитектуру решения. | — |
+| DP.M.339 | Break-glass Key Distribution via Agent | При создании аварийного (break-glass) ключа агент играет роль генератора и передатчика: приватная часть показывается пилоту один раз, локальная копия удаляется. Хранение break-glass ключа — исключительно за человеком. Агент генерирует автоматический ключ и закрытый аварийный ключ в одной операции, но логика хранения у них разная. | — |
+| DP.M.340 | Skill Resource Guard: Open-first, Close-last | Любой скилл, изменяющий файлы, открывает ресурс-гуард как первый шаг (до первого Write/Edit в сессии) и закрывает как последний шаг (после push, best-effort). Паттерн предотвращает конкурентный доступ нескольких агентов к одним и тем же файлам в мульти-агентной среде. | — |
+| DP.M.341 | Verify Existing Security Pattern Before Implement | — | — |
+| DP.M.342 | Grant Execute Not Direct Table Access Via Security Definer | — | — |
+| DP.M.343 | App User Id Set Local Rls Bridge Shared Role | — | — |
+| DP.M.344 | Pre-apply discovery: фактический delta прода до применения схемы | — | active |
+| DP.M.345 | Render-Checklist Separation from Generator Script | — | active |
+| DP.M.346 | Dual Lens Publication Verification | Два параллельных субагента разной природы (конформность фреймворку / адверсарный SOTA-поиск) перед публикацией — диверсификация линз ловит разные классы ошибок, которые одна проверка не обнаруживает. | — |
+| DP.M.347 | Portrait First Reference Fallback | Рендер персонализированного артефакта: сначала читается пользовательский контекст (portrait), при отсутствии — graceful fallback на общий справочник. Интерфейс результата одинаков независимо от источника. | — |
+| DP.M.348 | Content First Audit Phase Order | — | — |
+| DP.M.349 | Commit Msg Guard Bypass Tags | — | — |
+| DP.M.350 | Idempotent SQL migration: DDL-guards для safe re-run | Каждый DDL-оператор в миграции должен быть idempotent: CREATE TABLE IF NOT EXISTS, DROP IF EXISTS, DO $$ BEGIN ... EXCEPTION WHEN duplicate_object ... END $$ для CREATE ROLE / GRANT. Принцип: миграция безопасна для N-кратного выполнения с одинаковым конечным состоянием. | — |
+| DP.M.351 | Neon pgbouncer advisory lock: 20×30s retry + infinite reconnect outer loop | — | active |
+| DP.M.352 | Pull-based offline-consent handover | При split cloud/local storage с ограниченным consent-режимом: облако пишет stub+TTL, возвращает 'принято в ожидании'; локальный инстанс при reconnect вытягивает и подтверждает. Адаптер stateless. Альтернатива push = потеря данных при offline. | — |
+| DP.M.353 | Event dedup window in routing catalog | Окно дедупликации события (dedup_window) зависит от семантики типа события, а не от архитектуры компонента. Параметр должен жить в routing_catalog.yaml рядом с маршрутами, не хардкодиться в Учётчике/воркере. Тест: можно ли изменить окно без деплоя компонента? | — |
+| DP.M.354 | consent_unverified infra-fault write-path | При недоступности consent-DB на write-path: записывать с меткой consent_unverified, не блокировать запись. Infra-сбой ≠ policy-deny. Fail-closed при infra-сбое = SPOF. Downstream аудитор видит метку и принимает решение. | — |
+| DP.M.355 | Reflex classify-before-llm-invoke dispatcher gate | В двухконтурном диспетчере (рефлекс + LLM) classify() по сигнатуре признаков должна вызываться ДО invoke_claude(). Нарушение: рефлекс-маршрут не экономит токены и не снижает latency. Дополнительный инвариант: confidence=0.0 для LLM-пути (неопределённая уверенность). | — |
+| DP.M.356 | Routing Gate: extend existing convention over parallel structure | При появлении нового типа контента/артефакта — сначала проверить существующую конвенцию (grep по SoT). Если существующий тип можно расширить новым полем frontmatter — расширять, не создавать параллельную структуру. Тест: «добавить поле к существующему типу = тот же результат?» Да → параллельная структура не нужна. | — |
+| DP.M.357 | Multistage pipeline carry-over: starvation guard via accumulators | Накопители между стадиями конвейера держат carry-over между итерациями: неизрасходованные единицы переходят в следующий прогон. Защищает от голодания последующих стадий при сбое предыдущей. Проектировочный инвариант: узкое место = самая медленная производящая стадия → автоматизировать первой. | — |
+| DP.M.358 | Grep existing planning slots before creating new ones | Перед добавлением нового слота/секции в систему планирования (DayPlan, WeekPlan, Strategy) — grep по шаблонам. Если слот с похожим назначением уже есть — наполнять его, не создавать параллельный. Нарушение = дрейф (OwnerIntegrity): два слота с одним смыслом. | — |
+| DP.M.359 | Static delta-aware lint for bare-commit guard | Grep по изменённым .claude/skills/** и scripts/** на bare `git commit -m` без pathspec; срабатывает только при коммите, вносящем новый bare-commit паттерн. Нет lifecycle, нет стейта, ловит регрессию. | — |
+| DP.M.360 | Server Side Auth Context Enrichment | — | — |
+| DP.M.361 | Histogram before reclassify | Перед переклассификацией команды/эндпоинта или изменением порога алерта собрать распределение латентности (P50/P90/P99) за N дней. Единичный алерт = выборка из 1, недостаточно для решения. | — |
+| DP.M.362 | Prefetch snapshot empty guard | Когда prefetch-запрос возвращает all-empty результаты (сбой сети/сервиса), не перезаписывать рабочий снапшот. Рабочий снапшот сохраняется и используется downstream-конвейером как fallback. | — |
+| DP.M.363 | FSM reset via write-ahead new key | Для сброса FSM-сессии записывать новый ключ с временным суффиксом (write-ahead), а не удалять существующий. Следующее сообщение получает новый session_id → FSM не находит записи → чистый контекст. Исключает race-condition при конкурентных сообщениях. | — |
+| DP.M.364 | Offline-fallback с явным TTL снапшота | При загрузке кеш-снапшота проверить три условия последовательно: отсутствие файла / повреждение JSON / устаревание >TTL. При любом — вернуть None и переключиться на локальные seeds. Инвариант: pipeline никогда не блокируется из-за недоступности снапшота. | — |
+| DP.M.365 | Граница безопасной компрессии инструктивного файла (peer-review как страж инварианта) | — | active |
+| DP.M.366 | Detector Baseline Forward Only | Ретроспективное сканирование без ground truth даёт ложную уверенность. Baseline нового детектора ставится с даты первого события с явными метками, не с даты создания скрипта. | — |
+| DP.M.367 | Per-Entity Advisory Lock for Concurrent Background Tasks | Два и более фоновых процесса, способных одновременно мутировать один и тот же объект, требуют advisory lock по идентификатору объекта. SELECT ... FOR UPDATE SKIP LOCKED обеспечивает serial execution для одного объекта без deadlock при параллельной обработке очереди. | — |
+| DP.M.368 | Per-file byte/token ratio calibration | MEDIAN_RATIO = медиана (bytes(f)/tokens(f)) по всем файлам выборки — не одиночный вызов токенайзера на конкатенации. Граничные эффекты BPE при склейке дают смещённое effective ratio, а не константу пофайловой нормализации. | — |
+| DP.M.369 | DRR Adequacy Pass | 6-вопросный чеклист ArchGate шаг 4.6: проверяет, что архитектурное/протокольное/продуктовое решение операционализировано, а не только записано. ≥1 ❌ → вернуться к детализации. | — |
+| DP.M.370 | Dual-source behavioral scanner | Детектор поведенческого паттерна в логах с двумя независимыми каналами: tagged (явная метка, confidence=high) + pattern-matched (regex, confidence=low). Каналы репортируются отдельно, не суммируются. Baseline — с даты первого tagged-события, не с даты создания скрипта. | — |
+| DP.M.371 | Байт/5 как прокси токенов при отсутствии API-доступа | — | draft |
+| DP.M.372 | flock: один общий лок на весь проход vs per-item при последовательной внутренней обработке | — | — |
+| DP.M.373 | Живое воспроизведение + снимок артефакта: детерминированное закрытие альтернативной гипотезы | — | — |
+| DP.M.374 | Webhook Jwt Identity Provider Auth | — | — |
+| DP.M.375 | Bidirectional Git Sync Split Timers | — | — |
+| DP.M.376 | Source Scoped Candidate Pool Retrieval | — | — |
+| DP.M.377 | Corpus Fanout Positioning Palette | — | forming |
+| DP.M.378 | Triple Check Public Platform Text | — | forming |
+| DP.M.379 | Условный запуск дорогостоящих шагов агента | — | draft |
+| DP.M.380 | Retry-директива с форматным якорем | — | — |
+| DP.M.381 | ВДВ-аудит конвейера на мёртвые Выходы | — | draft |
+| DP.M.382 | Squash-коммит с атрибуцией автора при публикации в публичный репо | — | draft |
+| DP.M.383 | Onboarding Work-Not-Learn Frame (Онбординг-фрейм «ты работаешь, не учишься») | — | active |
+| DP.M.384 | Close Known Gap Immediately During Review (Немедленное закрытие known-gap при ревью) | — | active |
+| DP.M.385 | Independent Agent Convergence as Confidence Signal (Совпадение независимых агентов = confidence signal) | — | active |
+| DP.M.386 | Mentor Context-Sufficiency Gate | — | draft |
+| DP.M.387 | Row Digest без mutable-полей для GDPR-совместимого ретро-якорения | — | active |
+| DP.M.388 | Backward compat при rename ключа Digital Twin | — | active |
+| DP.M.389 | Диагностика OAuth через последовательное исключение гипотез | — | active |
+| DP.M.390 | Keyword-триаж как масштабируемый batch-метод Knowledge Extraction | — | active |
+| DP.M.391 | M-мем антитезис как структурный крючок контента | — | active |
+| DP.M.392 | Встраивать паттерн из каталога в текст без называния кода | — | active |
+| DP.M.393 | T0-guard: условная активация сервисной клаузы | — | active |
+| DP.M.394 | 2-ступенчатый гейт совпадения в routing-vocab | — | active |
+| DP.M.395 | --build-host обязателен при деплое Docker-образа с Apple Silicon в Railway | — | active |
+| DP.M.396 | Карта целевой аудитории как инструмент контент-решений (Audience-Map-Driven Communication) | — | draft |
+| DP.M.397 | Терминологическая миграция «работа, не образование» (Terminology Migration: Work Not Learn) | — | draft |
+| DP.M.398 | Разные пути подключения к БД в одном репо — диагностика риска конфликта | — | draft |
+| DP.M.399 | Checkpoint и resume-on-crash для batch-прогонов с внешним API | — | draft |
+| DP.M.400 | BIGSERIAL-монотонность как tip-детектор без графового обхода | — | draft |
+| DP.M.401 | «Какой ход открылся» — явный вопрос при закрытии РП | — | draft |
+| DP.M.402 | World-research фаза перед дизайном нового типа конвейера — обязательна как Ф1 | — | draft |
+| DP.M.403 | Наблюдаемый сигнал подтверждения State-Transition Gate | — | draft |
+| DP.M.404 | Явный предмет рассуждения в Ритуале согласования | — | draft |
+| DP.M.407 | Тест L4-Personal vs L2-Platform: работает ли компонент без нашей инфраструктуры? | — | draft |
+| DP.M.409 | При закрытии gating-условия: проверить реализацию в смежных РП | — | draft |
+| DP.M.410 | Pull-only паттерн при разделении GitHub-организации: новая org тянет, не получает push | — | draft |
+| DP.M.411 | Override env-var для переиспользования guard в соседнем контексте без смены дефолта | — | draft |
+| DP.M.412 | Состояние перед уведомлением: идемпотентный порядок завершения | — | active |
 
 ## Work Products
 
@@ -439,7 +709,7 @@ generated: true
 | DP.WP.002 | Ubiquitous Language | Единый язык домена: глоссарий терминов, прорастающий во все артефакты — код, UI, документацию, тикеты, планы | draft |
 | DP.WP.003 | DayPlan | Ежедневный план работы: приоритеты, бюджеты, carry-over с предыдущего дня | draft |
 | DP.WP.004 | WeekPlan | Еженедельный план: итоги прошлой недели, РП текущей, бюджеты, контент-план, сверка со стратегией | draft |
-| DP.WP.005 | WeekReport | DEPRECATED: итоги недели теперь записываются в секцию «Итоги W{N-1}» внутри WeekPlan (DP.WP.004). Отдельный файл WeekReport больше не создаётся. | deprecated |
+| DP.WP.005 | WeekReport | Итоги недели (WeekReport) — отдельный документ недельного отчёта. *Примечание: в марте 2026 указан deprecated как prerejection для ОПТ-5, но впоследствии (РП297) формат восстановлен — используется как расчётный тайл панели F5. | active |
 | DP.WP.006 | Fleeting Notes | Быстрые заметки пользователя: мысли, задачи, наблюдения — сырьё для Note Review и экстракции | draft |
 | DP.WP.007 | Consistency Report | Отчёт проверки согласованности Pack-репо и downstream: расхождения, битые ссылки, дупликаты | draft |
 | DP.WP.008 | Code Scan Report | Ежедневный отчёт по коммитам за 24ч: репо, авторы, ключевые изменения, TG-нотификация | draft |
@@ -573,10 +843,12 @@ generated: true
 | DP.FM.128 | Pytest: тест не запускается из-за ImportError при collection (Python ≤3.9) | — | — |
 | DP.FM.129 | Broken Symlink Silent Config Empty | — | — |
 | DP.FM.130 | Os Expanduser No Shell Vars | — | active |
+| DP.FM.131 | Incomplete Lifecycle Tooling Registry Rot | — | active |
 | DP.FM.132 | Microservice Tier Sot Mismatch | — | — |
 | DP.FM.133 | Backup Restore No 3Way Merge | — | active |
 | DP.FM.134 | Vocabulary Split Aux Subsections | — | — |
 | DP.FM.135 | Projection Rule No Backfill Fallback Mask | — | — |
+| DP.FM.136 | Unanchored Grep Frontmatter False Positive | — | — |
 | DP.FM.137 | Asymmetric Alert Suppression Paths | — | — |
 | DP.FM.138 | Shared Db Without Env Discriminator | — | — |
 | DP.FM.139 | Llm Proxy Default Timeout Too Short | — | — |
@@ -609,6 +881,166 @@ generated: true
 | DP.FM.166 | Schema Consumer Contract Breach | — | draft |
 | DP.FM.167 | Тихий False от upstream отключает except-fallback | — | draft |
 | DP.FM.168 | Метрика=0 для активного пользователя: code-review фильтра до проверки raw-данных | — | draft |
+| DP.FM.169 | Тихий fallback в content pipeline: acceptance PASS при деградации содержания | — | draft |
+| DP.FM.170 | Literal Guard Pattern Mismatch On Day One | Guard проверяет наличие коммита через жёсткое совпадение текста, но реальные коммиты используют другой синтаксис. Guard сломан в момент деплоя. | — |
+| DP.FM.171 | Ui Visibility Vs Code Access | — | — |
+| DP.FM.186 | Append Only Phantom Early Writer | — | — |
+| DP.FM.187 | Raw Template Execution Silent Artifacts | — | — |
+| DP.FM.188 | Shared Db Owner Nonattribution | — | — |
+| DP.FM.189 | Hash Without Prev Chain False Immutability | — | — |
+| DP.FM.190 | Validator No Enforcement Point | — | — |
+| DP.FM.191 | Source-of-truth в смертной папке РП: закрытие РП ломает внешние ссылки | SoT-файл создан внутри рабочей папки РП; при закрытии РП уходит в архив — внешние ссылки из платформенных файлов становятся битыми без сигнала. | active |
+| DP.FM.192 | Subshell Redirect Silences Exit Code | — | — |
+| DP.FM.193 | Git Dead Hook Core Hookspath | — | — |
+| DP.FM.194 | Launchd Stale Pid Port Occupation | — | — |
+| DP.FM.195 | Retroactive history cleanup to hit deadline (ретроактивная чистка истории ради дедлайна) | — | active |
+| DP.FM.196 | Deferred Sql In Auto Executed Migration File | — | — |
+| DP.FM.197 | Replay Tool Misidentified As Incoming Buffer | — | — |
+| DP.FM.198 | Crypto Shredding Not Gdpr Erasure | — | — |
+| DP.FM.199 | Role Revoke Schema Owner Bypass | — | — |
+| DP.FM.200 | Audit Log Missing Source Service | — | — |
+| DP.FM.201 | Bsd Gnu Sed Ampersand Escaping | — | — |
+| DP.FM.202 | Multiple Registries One Entity Drift | — | — |
+| DP.FM.203 | Deployed Consensus Not Final Verification | — | — |
+| DP.FM.204 | Multi Row Insert Forks Trigger Chain | — | — |
+| DP.FM.205 | Fsm Intermediate State Without Exit Path | — | — |
+| DP.FM.206 | Ddl In Ensure Schema Locks Every Run | — | — |
+| DP.FM.207 | Grep Keyword Not Anchored To Header False Green | — | — |
+| DP.FM.208 | Bash32 Ifs Tab Nosplit | — | draft |
+| DP.FM.209 | Sql Injection Fstring Parameter | — | draft |
+| DP.FM.210 | Zsh Bsd Grep Multiline False Green | — | draft |
+| DP.FM.211 | Gitignore Env Pattern Incomplete | — | draft |
+| DP.FM.212 | git filter-branch --all уничтожает refs/stash (multi-parent) | — | — |
+| DP.FM.213 | git filter-branch на текущей ветке синхронизирует worktree — файлы физически удаляются | — | — |
+| DP.FM.214 | Zsh Word Split Bsd Grep Multiline False Green | — | draft |
+| DP.FM.215 | Semaphore Agent Id Race Parallel Sessions | — | draft |
+| DP.FM.216 | Multi Owner Aggregate Policy Granularity | — | draft |
+| DP.FM.217 | Shell Pid Not Agent Session Pid | — | draft |
+| DP.FM.218 | Wrong Diagnosis Hides Real Bug | — | draft |
+| DP.FM.219 | Type Cast In Where Breaks Index | — | — |
+| DP.FM.220 | Health Check Ddl Side Effect False Fail | — | — |
+| DP.FM.221 | Timezone Msk Utc Date Comparison False Nudge | — | — |
+| DP.FM.222 | Verbal Permission Not Process Env | — | — |
+| DP.FM.223 | Verifier Hallucinated Verdict with Zero Tool Calls | — | active |
+| DP.FM.224 | Smart Sync Stub Exists Not Local | — | — |
+| DP.FM.225 | rsync --delete с пустой delta-staging директорией уничтожает все артефакты | — | — |
+| DP.FM.226 | git worktree add из remote-ветки создаёт detached HEAD — push без явного refspec падает | — | — |
+| DP.FM.227 | Bash set -e: [ cond ] && cmd внутри функции теряет exemption — функция возвращает exit 1 | — | — |
+| DP.FM.228 | Railway liveness probe падает на 401 при /health за auth | — | — |
+| DP.FM.229 | LLM aggregator single-key SPOF: model-fallback список не защищает от ключа с limit | — | draft |
+| DP.FM.230 | return вместо raise в async-воркере маскирует сбой через exit(0) | — | draft |
+| DP.FM.231 | Ambiguous parameter name carrying two semantic axes → silent wrong result | — | active |
+| DP.FM.232 | Phantom field: моделировать поле, которого нет в реальном выходе источника | — | draft |
+| DP.FM.233 | Форма записи append-only журнала изменена без подъёма schema_version | — | draft |
+| DP.FM.234 | Provider migration tail — offline scripts stay on old provider | После миграции online-путей на новый LLM/API-провайдер offline-скрипты (ingestion, cron, переиндексация, инструменты разработчика) молча продолжают использовать старый провайдер, пока не будут запущены вручную. | — |
+| DP.FM.235 | Eager framework context bloat: служебный каркас агента съедает контекст-бюджет до полезной работы | — | draft |
+| DP.FM.236 | Преждевременная инвалидация кеша: сброс ДО успешного promote | — | draft |
+| DP.FM.237 | Provenance-стейт стража вне репо: решение работает на одной машине, невидимо CI | — | draft |
+| DP.FM.238 | Self-referential exemption: whitelist исключений в одном репо с аудитором | — | draft |
+| DP.FM.239 | Архитектурное решение не зафиксировано в VCS: тихий сбой без видимого следа | — | draft |
+| DP.FM.240 | Откат одного параметра без связанного: риск перетекает в новую ветку | — | draft |
+| DP.FM.241 | Полисемия термина-источника: новое различение наследует двойственность и порождает баг-спутник | — | draft |
+| DP.FM.242 | Ложная аналогия по поверхностному сходству API: вынужденный констрейнт ≠ выбранная настройка | — | draft |
+| DP.FM.243 | Детерминированный расчёт делегирован LLM: правдоподобная заглушка вместо результата | — | draft |
+| DP.FM.244 | Staged-delete другого агента поглощается коммитом при multi-agent git-работе | — | draft |
+| DP.FM.245 | Inline-комментарий не обходит валидатор присутствия литерала | — | draft |
+| DP.FM.246 | Stale Active Wp In Memory Table | Quick Close не включает шага обновления MEMORY.md — закрытый РП остаётся в таблице «Текущая работа» как активный до следующего явного протокола. | — |
+| DP.FM.247 | Payment Api Ambiguous Terminal Status | — | — |
+| DP.FM.248 | Metric Threshold Unit Rename | — | — |
+| DP.FM.249 | Env-var с устаревшим дефолтом переименованного репо | — | draft |
+| DP.FM.250 | FETCH_HEAD race: параллельные git pull на одном рабочем дереве задваивают файл | — | — |
+| DP.FM.251 | OnBootSec gap collapse: начальный зазор между таймерами схлопывается при долгой uptime | — | — |
+| DP.FM.252 | git pull.rebase=true глобально переопределяет --ff-only, направляя команду в rebase-логику | — | — |
+| DP.FM.253 | Инструмент читает legacy-источник после переезда source of truth — прод не видит новых данных | — | draft |
+| DP.FM.254 | LLM silent truncation: finish_reason=length без проверки записывает частичный вывод | — | draft |
+| DP.FM.255 | Transitive shim dependency: пакет используется только как HTTP-клиент для стороннего провайдера, блокирует CI | — | draft |
+| DP.FM.256 | Conditional LLM cleanup: постобработка зависит от входных данных → частичная утечка разметки | — | draft |
+| DP.FM.257 | Railway project-scoped токен: неверный заголовок `Bearer` вместо `Project-Access-Token` → 401 | — | draft |
+| DP.FM.258 | Parallel agent branch switch in shared checkout | — | — |
+| DP.FM.259 | Measurement gaming — form checklist completion without substance | — | — |
+| DP.FM.260 | Check infrastructure path resolution error masked as logic error | — | — |
+| DP.FM.262 | Shared Error Db Env Leak | — | — |
+| DP.FM.263 | Git Copy Instead Of Move Cross Repo | — | — |
+| DP.FM.264 | Housekeeping Semaphore Missing Slug | — | — |
+| DP.FM.265 | Catch-all exception in fallback function masks systematic errors as normal behaviour | — | active |
+| DP.FM.266 | Exit Code Not Structural Correctness | — | — |
+| DP.FM.267 | Publish Job In Mirror Not Source | — | — |
+| DP.FM.268 | Checkout Persist Credentials Overrides App Token | — | — |
+| DP.FM.269 | Time Window Scope Gate Parallel Agents | — | — |
+| DP.FM.270 | Bootstrap Migration Drift Multi Version | — | — |
+| DP.FM.271 | Автоматический ремонт перезаписывает файлы с owner:user | — | — |
+| DP.FM.272 | mtime как критерий scope-gate недостаточен при headless-операциях | — | — |
+| DP.FM.273 | GitHub List API обрезает результат при превышении page size без явной ошибки | — | — |
+| DP.FM.274 | psql без ON_ERROR_STOP=1 в heredoc: SQL-ошибка не останавливает скрипт | — | active |
+| DP.FM.275 | Serverless DB cold-start: первый запрос после паузы транзиентно падает | — | active |
+| DP.FM.276 | Regex верификатора LLM-вывода не учитывает вариативность пунктуации → ложный негатив | — | active |
+| DP.FM.277 | Dispatch по структурному тегу вместо содержимого секции: ветка никогда не срабатывает | — | active |
+| DP.FM.278 | Cloudflare AI Workers getEmbedding: HTTP 500 при таймауте — не логическая ошибка | — | active |
+| DP.FM.279 | Day Open hook не транзитивно вызывает дочерние скрипты | — | active |
+| DP.FM.280 | Cross Db Staging Tables Must Exist On Both Ends | — | candidate |
+| DP.FM.281 | Iterative Edit Regression in Untouched Parts (Регрессия конкретности при итеративной правке) | При итеративной правке текста проверяется только дельта изменений, а не весь текст целиком. В результате нетронутые фрагменты регрессируют: ранее конкретные формулировки становятся абстрактными, потому что правка одного блока восстанавливает абстракцию в соседнем. | active |
+| DP.FM.282 | github.event.commits Null on workflow_dispatch (Отсутствие commits при ручном триггере) | При запуске GitHub Actions через workflow_dispatch поле github.event.commits отсутствует (null), а не пустой массив. toJSON(null) возвращает строку «null», и jq .[] завершается ошибкой вместо пустого результата. | active |
+| DP.FM.283 | Dead Pipeline Step with No Output Consumer (Мёртвый шаг конвейера: выход без потребителя) | Шаг конвейера объявляет Выход, но потребителя этого Выхода внутри контура нет. Шаг становится мёртвым: он выполняется, но его результат никем не используется. Типичный сценарий — нарушение порядка refresh → read: мёртвый шаг стоит между обновлением данных и их чтением. | active |
+| DP.FM.284 | Dead Env Var with Live Secret (Мёртвая env-переменная с живым значением секрета) | При ротации или переключении LLM-бэкенда старый API-ключ остаётся как env-переменная в деплой-платформе. Код уже переключился на новый бэкенд и ключ не читает, но ключ живёт в сервисе: ненужный доступ, ложное ощущение безопасности. | active |
+| DP.FM.285 | hasExtraUsageEnabled Invisible Overage (Невидимое автосписание за превышение квоты Claude Max) | Флаг hasExtraUsageEnabled: true в ~/.claude.json разрешает Anthropic автоматически списывать за превышение квоты подписки Claude Max. Флаг не виден в Claude Code UI — нужно проверять Anthropic Console. При расследовании регулярных API-расходов без явного кода-потребителя проверять этот флаг в первую очередь. | active |
+| DP.FM.286 | Silent Semantic Loss on Hot-File Compression (Тихая потеря смысла при сжатии hot-файла) | При LLM-сжатии hot-файлов (CLAUDE.md, distinctions.md) агент теряет семантику правил или различений — без явной ошибки. Детектор противоречий фиксирует только downstream-симптом (путаницу терминов в действиях агента), а не upstream-событие (момент сжатия). Разрыв между потерей и обнаружением = 1-2 хода. | active |
+| DP.FM.287 | Параллельное авторство одного Pack-файла двумя агентами → тихий дрейф версий | — | active |
+| DP.FM.288 | Shell-гейт: NUL-разделитель не сгенерирован → цикл выполняет 0 итераций → exit 0 | — | active |
+| DP.FM.289 | SQLite date() возвращает NULL: offset без двоеточия (+HHMM) не распознаётся | — | active |
+| DP.FM.290 | Apple Health resting_heart_rate: несколько строк на дату — выбирать по received_at DESC | — | active |
+| DP.FM.291 | Промпт/скрипт не мигрирован в service-репо при переезде протокола — тихая развилка версий | — | active |
+| DP.FM.292 | JWT-single-flag: достаточен для 1 продукта, ломается при N типах | — | active |
+| DP.FM.296 | Некорректный путь в routing-vocab молча блокирует KE — defer вместо accept | — | active |
+| DP.FM.297 | Денормализованный счётчик/enum в шапке артефакта молча дрейфует от таблицы-факта в теле | — | active |
+| DP.FM.298 | Lifecycle-скрипт ищет по устаревшему glob-паттерну — молчаливый no-op при смене конвенции | — | active |
+| DP.FM.299 | Критерий верификатора без описанного addressed-пути делает механический PASS недостижимым | — | active |
+| DP.FM.300 | Исключение кода retry-механизма поглощается внешним try/except | — | active |
+| DP.FM.334 | Network hang in iterator loop | — | active |
+| DP.FM.335 | Install/update скрипт безусловно перезаписывает конфиг пользователя | — | active |
+| DP.FM.336 | Resource-picker отбирает по recency без фильтра active-status | — | active |
+| DP.FM.337 | ArchGate проверяет новую функцию, не регрессию соседних сервисов | — | active |
+| DP.FM.338 | Month-Range Set Filter Drops Middle Months | set{from.month, to.month} фильтрация пропускает средние месяцы при 30-дневном окне, охватывающем 3+ календарных месяца. Исправление: walk с инкрементом месяца и year rollover. | draft |
+| DP.FM.339 | Diff-aware guard слеп к indirect-обходу (запрещённый вызов рождается в рантайме через переменную/генерацию) | — | draft |
+| DP.FM.340 | Cross-repo импорт на уровне модуля без checkout-guard | — | active |
+| DP.FM.341 | Шлюз согласия с отброшенным возвращаемым значением | — | active |
+| DP.FM.342 | Exact-token replace без ограничения строкой H1 даёт ложные срабатывания при выравнивании ID | — | active |
+| DP.FM.346 | wp-sync-bundle.sh слепой к markdown-зачёркиванию: done-строка выглядит как pending | — | draft |
+| DP.FM.347 | Partial fix одного экземпляра bug-класса: создаёт иллюзию безопасности при живых соседних экземплярах | — | draft |
+| DP.FM.348 | re.sub: пользовательский текст с backslash в replacement → crash (invalid backreference) | — | draft |
+| DP.FM.349 | Lookup по значению поля YAML: count > 1 → молчаливый выбор случайного файла | — | draft |
+| DP.FM.350 | Нетранзакционный DELETE+INSERT в индексаторе чанков теряет данные при прерывании | — | draft |
+| DP.FM.351 | ON CONFLICT DO NOTHING молча обрывает цепочку parent-chunk | — | draft |
+| DP.FM.352 | Живая интерактивная сессия агента вступает в гонку с headless-вызовами за OAuth-токен | — | draft |
+| DP.FM.353 | Ошибочный путь env-var маскируется локальной копией скрипта | — | draft |
+| DP.FM.354 | Сравнение хэшей для 3-way-merge файлов структурно не работает без базового хэша | — | draft |
+| DP.FM.355 | Moonshot прямой API-ключ умер 401 — рабочий fallback: OAuth-подписка kimi login | — | draft |
+| DP.FM.356 | Cron-конвейер с неявным пропуском strategy_day — нужен явный лог пропуска | — | draft |
+| DP.FM.357 | Массовая архивация РП удаляет активные runtime-кэши, если они лежат в inbox/WP-N/cache/ | — | draft |
+| DP.FM.358 | git worktree не открывает одну ветку дважды — для параллельных агентов нужна per-session branch | — | draft |
+| DP.FM.359 | PENDING-инструкции в headless-скаффолде не выполняются — нужен детерминированный скрипт-забор | — | draft |
+| DP.FM.360 | Прод-сервис вызывает LLM-провайдера напрямую в обход прокси — невидимые расходы | — | draft |
+| DP.FM.361 | Коллизия кода сервисного обещания в реестре при назначении по «max+1» | — | draft |
+| DP.FM.362 | Проверка наличия структуры ловит контент-паттерн внутри ячеек — false positive | — | draft |
+| DP.FM.363 | Внутренняя нестыковка секций одного living-документа | — | draft |
+| DP.FM.364 | Эмодзи в имени сущности дублируется при рендере | — | draft |
+| DP.FM.365 | session-guard: warn-блок молчит при переименовании семафора | — | draft |
+| DP.FM.366 | check-trace-satisfaction возвращает vacuous ok при нулевых гейтах | — | draft |
+| DP.FM.367 | Same-code sweep по многим файлам оставляет протухшие cross-ref'ы | — | draft |
+| DP.FM.368 | Хук вызывает скрипт с несуществующим флагом — глобальный fail-closed на все коммиты | — | draft |
+| DP.FM.369 | Односторонний template-sync откатывает фиксы, сделанные в приёмнике | — | draft |
+| DP.FM.370 | Производный вид молча теряет строки при несовпадении формата | — | draft |
+| DP.FM.371 | Сторож в том же домене отказа не заметит собственную смерть | — | draft |
+| DP.FM.372 | Автокоммит update-конвейера может утащить пользовательский конфиг с секретами в публичный форк | — | draft |
+| DP.FM.373 | Карта маршрутизации отвечает «какой тип куда», не «какой домен ближе» | — | draft |
+| DP.FM.374 | Артефакт задеплоен, но не подключён к вызывающему чек-листу — wiring gap | — | draft |
+| DP.FM.375 | Два каталога с общим ID-пространством: потребители старого молча получают устаревшие версии | — | draft |
+| DP.FM.376 | Демотирование полных текстов в lazy меняет пути файлов — linkcheck обязателен как отдельный шаг | — | draft |
+| DP.FM.378 | Дублирующий канал доставки зависимости — латентный обрыв сборки при инвалидации кеша | — | draft |
+| DP.FM.379 | Самообходимый секрет-маркер: маркер исключения из проверки сам является секретом | — | draft |
+| DP.FM.380 | Race condition UTC-логгер vs локальный time-check при пересечении дня | — | draft |
+| DP.FM.381 | Remote-aware guard: git fetch + log HEAD..origin вместо bare git log | — | draft |
+| DP.FM.382 | CI-проверка на своём коммите, не на размере диффа | — | draft |
+| DP.FM.383 | Скрипт-напоминалка + WakeSystem = гонка инициализации | — | draft |
 
 ## SoTA Annotations
 
@@ -644,6 +1076,11 @@ generated: true
 | DP.SOTA.029 | Ai Era Two Crisis Groups | — | draft |
 | DP.SOTA.030 | Eam Agent Manifest Standard | — | draft |
 | DP.SOTA.031 | Async Factory Deterministic Pipeline | — | draft |
+| DP.SOTA.032 | Semantic Chunking Rag | — | draft |
+| DP.SOTA.033 | Ai Learning Platform Commoditization 2026 | — | draft |
+| DP.SOTA.034 | Bigtech Context Commoditization | — | draft |
+| DP.SOTA.035 | Always-on AI Mentor — Honest Degradation Under Thin Context | Диагноз+рекомендация в чате по запросу, поверх личного профиля: field-паттерн — многошаговый orchestration (не один вызов модели), context-sufficiency gate ДО генерации (не самоотчёт модели inline), и системный риск — персонализация усиливает уверенные ложные ответы при скудном контексте, а не снижает | active |
+| DP.SOTA.036 | Типология шагов процессного конвейера: рефлекс/ИИ/пилот/интеграция + трёхэтапная кристаллизация | Сравнение платформенной типизации шагов процесса (4 типа исполнителя + формальная FSM + трёхэтапная кристаллизация) с индустриальным SOTA декларативной типизации шагов (BPMN/Camunda/Zeebe) | current |
 
 ## Maps
 
@@ -667,14 +1104,14 @@ generated: true
 
 | ID | Name | Summary | Status |
 |----|------|---------|--------|
-| DP.ARCH.001 | Архитектура платформы | 3-слойная архитектура ИТ-платформы с 7 характеристиками (ЭМОГССБ) и 25 принципами: эволюционируемость, масштабируемость, обучаемость, генеративность, скорость, современность, безопасность | active |
+| DP.ARCH.001 | Архитектура платформы | 3-слойная архитектура ИТ-платформы с 7 характеристиками (ЭМОГССБ) и 34 принципами: эволюционируемость, масштабируемость, обучаемость, генеративность, скорость, современность, безопасность | active |
 | DP.ARCH.002 | Тиры платформы | 4 оси полномочий: T0–T4 (учащийся) + TM1–TM3 (наставник) + TA1–TA4 (администратор) + TD1 (разработчик). Каждый тир — конфигурация среды по 5 измерениям. Оси полномочий ортогональны: один человек = T + TM? + TA? + TD?. Отдельно — 2 оси онбординга (оснащение × развитие), см. §2б. | draft |
 | DP.ARCH.003 | Архитектура Digital Twin — единая точка расчёта и чтения | 8 принципов разделения Calculator / Reader. Единственный калькулятор — R28 Profiler. Интерфейсы — stateless витрины. Каждая цифра трассируется к IND-коду метамодели. | active |
 | DP.ARCH.004 | Архитектура данных Neon (Database-per-BoundedContext) | 12 баз данных Neon по принципу database-per-BoundedContext. Сводная таблица, карта, ERD по каждой БД, связи, потоки, реестр физ.объектов с маркерами О/С/Р/К, revenue-sharing механика (контракты/сплиты/выплаты), points-ledger (event-sourcing) + эмиссионный отчёт, верификация по чеклистам SPF.SPEC.005, замечаниям Андрея Д1-Д12 и категориям WP-257. | active |
-| DP.ARCH.005 | Персона (декларативная модель созидателя) | Персона — distributed-entity, представляющая одного носителя (человека) в IWE. Composition: identity-anchor (Ory subject_id или Pre-Grant claim_token) + declarations (Git PACK-personal/DS-my-strategy/captures) + refs (Neon persona_grants). Писатель деклараций = пользователь (или агент по его поручению с acceptance); identity-anchor издаётся системой регистрации. Заменяет часть монолита ЦД (DP.ARCH.003). v1.1 (2026-05-31): добавлен §0 — Носитель ≠ Персона ≠ Декларация + lifecycle anchor. | approved |
-| DP.ARCH.006 | Память (Observed события + Derived агрегаты) | Память — операционный слой модели пользователя. Писатель = платформа runtime, владелец = Neon. Два под-слоя: Observed (append-only события) + Derived (вычисляемые агрегаты, бывший узкий ЦД). Event Sourcing + CQRS. BKT, HLR, engagement, misconceptions, qualifications. Замещает основную часть монолита DP.ARCH.003. | approved |
-| DP.ARCH.007 | Проекция (runtime-компиляция под потребителя) | Проекция — эфемерный runtime-слой: агент на лету собирает из Памяти и Персоны ответ под одного потребителя (LLM-промпт, пользовательский view, nudge). Writer = агент в runtime. Owner = нет (не хранится дольше одного вызова). Заменяет часть монолита ЦД (DP.ARCH.003) — §7 Views + §17 Nudge Engine. | approved |
-| DP.ARCH.008 | Enforcement требует наблюдателя вне субъекта | Архитектурный принцип реализации правил агента: правило, которое проверяется самим агентом по памяти, имеет нулевую силу. Наблюдатель должен находиться ВНЕ субъекта, действия которого он контролирует. Шкала сил: memory (0) → hook (средняя) → deterministic generation (максимальная). | approved |
+| DP.ARCH.005 | Персона (декларативная модель созидателя) | Персона — distributed-entity, представляющая одного носителя (человека) в IWE. Composition: identity-anchor (Ory subject_id или Pre-Grant claim_token) + declarations (Git PACK-personal/DS-my-strategy/captures) + refs (Neon persona_grants). Писатель деклараций = пользователь (или агент по его поручению с acceptance); identity-anchor издаётся системой регистрации. Заменяет часть монолита ЦД (DP.ARCH.003). v1.1 (2026-05-31): добавлен §0 — Носитель ≠ Персона ≠ Декларация + lifecycle anchor. | active |
+| DP.ARCH.006 | Память (Observed события + Derived агрегаты) | Память — операционный слой модели пользователя. Писатель = платформа runtime, владелец = Neon. Два под-слоя: Observed (append-only события) + Derived (вычисляемые агрегаты, бывший узкий ЦД). Event Sourcing + CQRS. BKT, HLR, engagement, misconceptions, qualifications. Замещает основную часть монолита DP.ARCH.003. | active |
+| DP.ARCH.007 | Проекция (runtime-компиляция под потребителя) | Проекция — эфемерный runtime-слой: агент на лету собирает из Памяти и Персоны ответ под одного потребителя (LLM-промпт, пользовательский view, nudge). Writer = агент в runtime. Owner = нет (не хранится дольше одного вызова). Заменяет часть монолита ЦД (DP.ARCH.003) — §7 Views + §17 Nudge Engine. | active |
+| DP.ARCH.008 | Enforcement требует наблюдателя вне субъекта | Архитектурный принцип реализации правил агента: правило, которое проверяется самим агентом по памяти, имеет нулевую силу. Наблюдатель должен находиться ВНЕ субъекта, действия которого он контролирует. Шкала сил: memory (0) → hook (средняя) → deterministic generation (максимальная). | active |
 | DP.ARCH.009-decisions | Decisions | — | active |
 
 ### ASSIST
@@ -690,6 +1127,7 @@ generated: true
 | DP.CONCEPT.001 | Концепция платформы | Концепция ИТ-платформы экосистемы: цифровой двойник, ИИ-системы, интеграции, отчуждаемость | active |
 | DP.CONCEPT.003 | Адаптивная персонализация | Принцип и механизм платформы: адаптируется под человека через три слоя — персонализацию, индивидуализацию и адаптивность | active |
 | DP.CONCEPT.004 | Three Layers Ai Work | 3 слоя работы с ИИ: разовый запрос (нет контекста) → роль и инструкция (постоянный системный контекст) → накопленная среда (история решений, документы, проекты). Переход между слоями определяется объёмом переданного контекста, а не моделью или промпт-техникой | draft |
+| DP.CONCEPT.005 | User Data Pipeline Types | 4 типа конвейеров личных данных: 2.1 биометрика/устройства, 2.2 поведенческие следы платформы, 2.3 агентские следы и знания, 2.4 персональный контекст для агентских решений. Каждый конвейер требует отдельной политики хранения, согласия и residency. | draft |
 
 ### ECON
 
@@ -720,12 +1158,14 @@ generated: true
 | DP.IWE.011 | IWE Runtime Host Contract | — | draft |
 | DP.IWE.011-adapter-claude-code | Claude Code Adapter for IWE Host Contract | — | active |
 | DP.IWE.011-adapter-headless | Headless Adapter for IWE Host Contract | — | active |
+| DP.IWE.012 | Talk Mode — голосовой surface поверх IWE-сессии | — | active |
 
 ### KR
 
 | ID | Name | Summary | Status |
 |----|------|---------|--------|
-| DP.KR.001 | Маршрутизация знаний IWE | Полная карта маршрутизации: какой тип контента куда записывать — от ZP до memory/, от Pack до 0.9.Inbox. Единый source-of-truth для агента и пользователя | draft |
+| DP.KR.001 | Маршрутизация знаний IWE | Полная карта маршрутизации: какой тип контента куда записывать — от ZP до memory/, от Pack до 0.9.Inbox. Единый source-of-truth для агента и пользователя | active |
+| DP.KR.002 | Пользовательская карта маршрутизации знаний | Карта маршрутизации разнотипного материала пользователя (4 онтологических класса + Praxis) → дом + режим (index/pointer/external). Отличие от DP.KR.001: та — агентская, ~22 платформенных типа; эта — пользовательская: материал жизни и работы. | active |
 | DP.KR.030 | Принцип триады учёт-доступ-аудит | Три функции институционального контроля — Учёт, Доступ, Аудит — должны быть структурно разделены. Совмещение любых двух из трёх в одной роли нарушает принцип независимости контроля. KR.030 = foundation серии (delivered WP-214). KR.031–033 = refinement-принципы каждой ветки; отложены, создаются при отдельном РП по необходимости. Серия KR.030–039 зарезервирована. | active |
 
 ### METHOD
@@ -752,6 +1192,163 @@ generated: true
 | DP.METHOD.061 | Incremental Architecture Seed Order | — | draft |
 | DP.METHOD.062 | Skill Description Scope Guard | — | draft |
 | DP.METHOD.063 | Wp To Pack Migration Flow | WP→Pack migration flow: WP-document = thinking workspace (mutable), Pack = canonical source of truth (stable). After crystallization — content migrates to Pack, WP moves to archive. | draft |
+| DP.METHOD.064 | Outcome Gate Pending Status | gate:outcome-pending — formal interim phase status between 'mechanism verified' and 'prod behaviour confirmed'. Prevents premature phase closure when tests pass but production observation period not yet complete. | draft |
+| DP.METHOD.065 | Verifier Before Assembly | Verifier-before-assembly: explicit source availability check before content generation. Returns missing_source:<name> flags instead of silently falling back to defaults. | draft |
+| DP.METHOD.066 | Probe First | Probe-first: read-only разведка live-системы ДО реализации фазы, чья карточка делает проверяемые фактические утверждения о системе. | draft |
+| DP.METHOD.067 | Honest Provenance Backfill | При backfill provenance-колонки для данных неустановленного происхождения: 'unknown'+'flagged' (очередь аудита), не правдоподобный-но-непроверенный источник. | draft |
+| DP.METHOD.068 | Denormalize Provenance Column | При хранении провенанс-ссылки в сущности: денормализовать reference-колонку прямо в сущность, а не создавать отдельную canonical-таблицу-справочник — это избегает второго источника истины. | draft |
+| DP.METHOD.096 | Phase Absorption By Child Wp | При росте дочернего РП в самостоятельный зонтичный — зонтичный-родитель явно передаёт конкретные фазы дочернему и переопределяет свой scope. Смешение scope между РП запрещено (OwnerIntegrity). | draft |
+| DP.METHOD.097 | Explicit Date Arg Reproducibility | Скрипт-генератор с date-dependent output принимает дату явно как --date YYYY-MM-DD. datetime.now() как единственный источник даты запрещён: делает вывод нетестируемым и ретроактивный рендеринг невозможным. | draft |
+| DP.METHOD.098 | Dedicated Style Gate Pipeline | Выделенный пост-генерационный gate с детерминированным словарём проверяет стиль/compliance LLM-вывода. Style-инструкция в промпте = 'попросить'; gate = 'проверить'. Оба нужны. | draft |
+| DP.METHOD.099 | Local Gateway Render Extension | Local Gateway = тонкий MCP-сервер, расширяемый операциями над локальными файлами пилота. Каждое расширение = отдельный Service Clause. Ограничение: онлайн только при работающей машине пилота. | draft |
+| DP.METHOD.100 | Testing As Specification | Тест задаёт форму ожидаемого выхода — это и есть спецификация. Хороший тест читается как требование: при этом входе — этот выход. Тест без observable assertion (assert True, вечно-зелёный тест) — не тест, а шум. Документация устаревает; тест — вместе с кодом. | draft |
+| DP.METHOD.101 | Append Only Audit Journal Integrity | Hash-chain trigger + SELECT FOR UPDATE на stream_tip + JCS + OTS anchors = дизайн append-only аудит-журнала с tamper-evidence и serialized writes без гонки хешей. Применимо к любому журналу с требованием non-repudiation. | draft |
+| DP.METHOD.102 | Principle Hierarchy Zpf Tpf | Иерархия ZPF→FPF→SPF→TPF→LPF классифицирует принципы по специфичности применения. Поиск: сверху вниз (от универсального к инстансу/носителю). Загрузка в агента: снизу вверх (LPF→ZPF), чтобы специфические перевешивали общие при конфликте. | draft |
+| DP.METHOD.103 | Language Parametric Onboarding Route | — | — |
+| DP.METHOD.104 | Lpf Role Substitution Test | — | — |
+| DP.METHOD.105 | Rule By Function Not Location | — | — |
+| DP.METHOD.106 | Mutation Test Honesty Check | — | — |
+| DP.METHOD.107 | Rule By Template Structure | — | — |
+| DP.METHOD.108 | Error Counter Scale Diagnostic | — | — |
+| DP.METHOD.109 | Measurement Layer Check Before Data Wait | — | — |
+| DP.METHOD.110 | Alert Repeat Ack Gate | — | — |
+| DP.METHOD.111 | Date Failure From First Launch Log Boundary | — | — |
+| DP.METHOD.112 | Silent Component Triage Necessity First | — | — |
+| DP.METHOD.113 | Acl Companion Artifact Schema Pipeline | — | — |
+| DP.METHOD.114 | Diagnostics On Transient Failure | — | — |
+| DP.METHOD.115 | Storage Writer Diagnosis Via Grants | — | — |
+| DP.METHOD.116 | Позиционирование user_id в хэш-цепочке при праве на забвение | Позиция user_id внутри vs снаружи хэшируемого содержимого — обязательная развилка дизайна для append-only журнала с PII и требованием GDPR right-to-erasure. | active |
+| DP.METHOD.117 | Мёртвый форк скрипта: верификация grep + прямое удаление | Безопасное устранение расходящейся копии инструмента: grep-верификация отсутствия вызовов + прямое удаление. Wrapper-редирект отклоняется: маскирует ошибку, создаёт ложный легитимный вход. | active |
+| DP.METHOD.118 | Peer Dispute First Source Verification | — | — |
+| DP.METHOD.119 | Watchdog check guard order (последовательные guard-условия) | — | active |
+| DP.METHOD.120 | Multi-session reconcile gate (явный reconcile-ход при N>2 параллельных сессиях) | — | active |
+| DP.METHOD.121 | Admin Delete Immutable Log Session Local Bypass | Административное удаление записи из immutable append-only журнала: 4-шаговая атомарная транзакция с SESSION_LOCAL bypass триггера только-для-последней-записи. Применимо к любому append-only хранилищу с GDPR-требованиями. | draft |
+| DP.METHOD.122 | Month Close Rebuild Strategic Context | — | — |
+| DP.METHOD.123 | Migration Number Collision As Coordination Signal | — | — |
+| DP.METHOD.124 | Stateless Windowed Recompute | — | — |
+| DP.METHOD.125 | Guard Normalized Ratio Not Raw Numerator | — | — |
+| DP.METHOD.126 | Context Freshness Flag | — | — |
+| DP.METHOD.127 | Wp Next Step Guide Block | — | — |
+| DP.METHOD.128 | Detector Selftest Synthetic Regression | — | — |
+| DP.METHOD.129 | Quarterly Cadence Month Close Mod3 | — | — |
+| DP.METHOD.130 | Atomic Upsert On Conflict Race Prevention | — | — |
+| DP.METHOD.131 | IO/calc/store ingest pipeline pattern | Трёхслойный паттерн для идемпотентного data-ingest из внешних источников: IO-слой (чтение сырых данных), calc-слой (нормализация/агрегация без хранения), store-слой (запись только при не-None; transient-контракт: None = 'нет данных за период' → пропустить, не писать нули). Дополнительно: chunking батчей против таймаутов внешнего API. | established |
+| DP.METHOD.132 | GitHub App over fine-grained PAT for team pipelines | При командной разработке (>1 человека имеют доступ к репо) → GitHub App обязателен для постоянных конвейеров. Fine-grained PAT привязан к личному аккаунту — команда не видит, не может ротировать; срок ≤1 год = дополнительный административный долг. GitHub App — org-scoped: видим и ротируется централизованно. | established |
+| DP.METHOD.133 | GitHub Actions workflow permissions declaration | GitHub Actions workflow с `permissions: contents: write` не требует отдельной настройки прав на уровне репо. GITHUB_TOKEN получает права из декларации в workflow. Применимо ко всем workflow с push/commit/release операциями. | established |
+| DP.METHOD.134 | Authored File Deferred Conflict Delivery | — | — |
+| DP.METHOD.135 | Render Checklist Separate Artifact | — | — |
+| DP.METHOD.136 | Archive Integrity Listing Baseline | — | — |
+| DP.METHOD.137 | Staged Migration Read Path Deferred Delete | — | — |
+| DP.METHOD.138 | Knowledge Atom Normal Form Multi Consumer | — | — |
+| DP.METHOD.139 | Methodology Pilot One Document Before Corpus | — | — |
+| DP.METHOD.140 | E2E Pipeline Shakedown | — | — |
+| DP.METHOD.141 | Sota Sheet Lite Before Pack Name | — | — |
+| DP.METHOD.142 | Единый реестр для одного типа сущности (Single Registry for Entity Type) | — | — |
+| DP.METHOD.143 | Явная tolerate нефатального exit code в CI-скрипте | — | — |
+| DP.METHOD.144 | Feature flag вместо удаления кода при dual-write cutover | — | — |
+| DP.METHOD.145 | Parse Once Shell Config | Читать конфиг-файл (YAML/JSON) один раз в параллельные bash-массивы; последующие lookup — чистый bash без subprocess. Устраняет N×fork overhead при многократном обращении к одному файлу. | draft |
+| DP.METHOD.146 | Activate On Prefix Lazy Load | Activate-on-prefix: каркасный компонент держится как hot-стаб (1-2 строки: триггер + инструкция); полный контент грузится хуком при обнаружении детерминированного лексического advance-signal в сообщении. Экономит контекст-бюджет. | draft |
+| DP.METHOD.147 | Cashback Provider Api Strict Sum Validation | При интеграции с API-провайдером, проверяющим сумму по каталогу: передавать полную цену провайдеру, списывать бонусы отдельно после подтверждения (cashback-модель). Не пытаться передавать дисконтированную сумму. | draft |
+| DP.METHOD.148 | Mascot Rest State Silence | Rest state companion/маскота = отсутствие действия, не новое эмоциональное состояние. Любой visible-сигнал покоя (пыль, потускнение) создаёт guilt trigger → disengagement. | draft |
+| DP.METHOD.149 | Derived Artifact Reinterprets Canon Untouched | Когда производный артефакт конфликтует с базовым каноном: переосмысление живёт только в производном, канон не редактируется. Конфликт фиксируется в content-cleanup backlog. | draft |
+| DP.METHOD.150 | Tiered Hot File Split | Разбивка HOT-файла, превышающего лимит (150 строк), на три уровня: Tier-A (полный текст, ≤15 критических позиций), Tier-B (одна строка на позицию, ~20), Tier-C (только имена). Полные тексты Tier-B/C — в warm-файле (lazy). Паттерн применим к любому HOT-файлу: роли, SOTA, чеклисты. | draft |
+| DP.METHOD.151 | Classify Before Count | Перед объявлением объёма миграции (N объектов) — классифицировать весь пул по целевому атрибуту и получить реальный N'. SELECT count(*) WHERE target_attr до start. Предотвращает ложный прогресс: '4/65' при реальном объёме N'=12 читается как 6% вместо 33%. | draft |
+| DP.METHOD.152 | Time Window Content Type Rotation | Time-window эвристика принудительной ротации трудоёмких типов контента: если за последние N дней нет принятого контента типа T_heavy → предложить T_heavy вместо резервного. Предотвращает систематическое вытеснение трудоёмких типов более лёгкими. | draft |
+| DP.METHOD.153 | Semantic Constant Migration Handshake | При поэтапной миграции к новому consumer — вводить семантическую константу в общий контракт (Service Clause) вместо routing по строковым литералам. Константа объявляет намерение на стороне enqueue (legacy) и на стороне matcher (новый consumer). Тест: 'если поменяется строка — нужно менять в двух местах?' Да → нужна константа в контракте. | draft |
+| DP.METHOD.154 | Bypass Class Taxonomy | Bypass-class taxonomy: для каждого класса обхода security-гарда — отдельный regression-тест, подтверждающий, что нужный слой его ловит. Пустой класс = непокрытый вектор атаки. | draft |
+| DP.METHOD.155 | Deadline Triage Date Over Gates | При конфликте дата vs шлюзы vs сигнал — приоритет резки: сначала дата (если не внешнее обязательство), затем дополнительные требования, последним — носитель сигнала и блокирующие предусловия. | draft |
+| DP.METHOD.156 | External Fact Resolution | Когда внутренний спор двух ролей сводится к одному внешнему факту, недоступному ни одной из них — прекратить перетягивание и вынести единственный точечный вопрос носителю факта, оба варианта оформив как готовые исполняемые ветки. | draft |
+| DP.METHOD.157 | Two Axis Distinction Form | Различение, чья суть — 'это две разные оси', записывать двумя отдельными именованными строками + пояснительной строкой 'где:', а не одной слитной. Слитная форма воспроизводит ровно тот синоним, против которого заведено различение. | draft |
+| DP.METHOD.158 | Or Gate Multi Track Maturity | Для систем с двумя независимыми осями прогресса (учебная ступень, квалификационный уровень) использовать OR-гейт с независимым порогом на каждой оси. AND-гейт исключает опытных пользователей, вошедших через альтернативный путь. | draft |
+| DP.METHOD.159 | Авто-детект состояния через минимальные сигналы с одним вопросом при неоднозначности | — | — |
+| DP.METHOD.160 | Аддитивный маршрутизатор новой оси без регрессии | — | — |
+| DP.METHOD.161 | Процесс закрытия пишет входные данные для следующего периода | — | — |
+| DP.METHOD.162 | Auth Layering Public Base | При слиянии двух сервисов с разными уровнями доступа — базой выбирать публичный (fail-closed по умолчанию), авторизацию добавлять поверх. Обратный подход (взять приватный и вырезать авторизацию) создаёт fail-open при ошибке конфига. | draft |
+| DP.METHOD.163 | Ci Allowlist Over Blocklist | CI-защита конфигурации через allowlist (явный список разрешённых) надёжнее blocklist (grep по подозрительным именам). Blocklist пропускает нейтрально-именованные нарушения; allowlist блокирует любое имя вне списка. | draft |
+| DP.METHOD.164 | Fail Closed Unknown Service Mode | При отсутствующем или неизвестном значении параметра режима сервиса — отказать с явной ошибкой (HTTP 500 / exit 1), не делать fallback в публичный режим. Тихий fallback = fail-open при ошибке деплоя. | draft |
+| DP.METHOD.165 | Public Showcase Final Result Only | При интеграции личного репо с публичной витриной — ограничивать публикуемую область директорией финальных артефактов (guide/). Сырые данные (inbox, memory, профиль) не должны попадать в публичную область. | draft |
+| DP.METHOD.166 | Read From Canonical Engine Table | Если в системе есть компонент, который пишет канонические данные в БД (engine), — читать оттуда, не из локального файла. Локальный файл для тестирования = кандидат на расхождение с production-путём. | draft |
+| DP.METHOD.167 | Схлопывание однотемных записей MEMORY.md в hub-файл (hub-collapse) | — | — |
+| DP.METHOD.168 | ResidencyGate: статическая декларация потребности данных + динамическое состояние согласия | — | — |
+| DP.METHOD.169 | Corpus dedup prefilter must enumerate all prior passes | — | — |
+| DP.METHOD.170 | Трёхслойная модель сбора персональных данных (privacy-first) | — | — |
+| DP.METHOD.172 | Верификация самодостаточности EN-дистрибуции: три оси | — | — |
+| DP.METHOD.173 | Независимый верификатор с изоляцией контекста | — | active |
+| DP.METHOD.174 | Аварийный рычаг fail-closed: явная фраза-подтверждения, не булев флаг | — | active |
+| DP.METHOD.175 | Взаимозависимые изменения БД деплоятся с наблюдаемым промежутком | — | active |
+| DP.METHOD.176 | N параллельных субагентов с изоляцией контекста как adversarial quality gate | — | active |
+| DP.METHOD.177 | Последовательные раунды верификации с изоляцией контекста | — | active |
+| DP.METHOD.178 | User-facing tool closure requires live acceptance test | — | active |
+| DP.METHOD.179 | SoTA-check at Pack creation step 1.5 to prevent domain fragmentation | — | active |
+| DP.METHOD.180 | Pre Promotion Peer Gate | — | candidate |
+| DP.METHOD.181 | Трёхуровневый вердикт проверки согласованности знаний: clear / moved-to-cold / gone | — | active |
+| DP.METHOD.182 | Commit-time pre-commit hook как точка shift-left enforcement инварианта знаний | — | active |
+| DP.METHOD.183 | Cache miss rate как первичная метрика наблюдаемости LLM-системы с prompt caching | — | active |
+| DP.METHOD.184 | Optional-executable hook: L1 вызывает L3-расширение через проверку [ -x ] | — | active |
+| DP.METHOD.185 | Subsection вместо самостоятельной команды при расширении инструментария | — | active |
+| DP.METHOD.186 | FSM Read-Model как альтернатива permission-системе при N состояниях на пользователя | — | active |
+| DP.METHOD.188 | Три поля реестра: tier / target_tier / migration_trigger | — | active |
+| DP.METHOD.189 | Operator-first rollout: новая фича/модель — сначала на операторском аккаунте | — | active |
+| DP.METHOD.190 | Retry-once-then-alert: алерт после одного retry для немедленной детекции регрессии качества | — | active |
+| DP.METHOD.191 | Cherry-pick recovery: восстановление коммита с чужой ветки при параллельном merge | — | active |
+| DP.METHOD.194 | R30 Assembly/Hybrid: различение-кандидаты — только из собственных SoTA-источников Pack | — | active |
+| DP.METHOD.195 | Apply-captures session как триггер регистрации нового Pack и применения defer-кандидатов | — | active |
+| DP.METHOD.196 | ArchGate: прецедент инцидента в том же артефакте весомее общего правила | — | active |
+| DP.METHOD.197 | ArchGate: функциональная регрессия оператора перевешивает архитектурную чистоту | — | active |
+| DP.METHOD.198 | Dual-writer с дизъюнктными диапазонами ID — управляемый паттерн | — | active |
+| DP.METHOD.199 | Smoke-тест миграции под реальной ролью, не суперпользователем | — | active |
+| DP.METHOD.200 | Backport в upstream-ветку как критерий закрытия хотфикса | Хотфикс считается закрытым только после backport в upstream/staging-ветку + verify-скрипт перед каждой волной доставки. | active |
+| DP.METHOD.201 | Gate-consistency + детерминированный rerunner для автономного протокола | Идемпотентный scheduled protocol: перед запуском проверить существование артефактов (gate-consistency), при повторном прогоне с теми же входными — тот же результат без дублирования. | active |
+| DP.METHOD.202 | Manifest-only version check | Pre-release gate: сравнить version в манифесте с первой строкой CHANGELOG, чтобы поймать забытый generate-manifest.sh до публикации. | active |
+| DP.METHOD.203 | Status Field As Production Gate | Поле status в трекере backlog'а как формальный production gate: только записи со status=accepted попадают в pipeline исполнения. Rejected-записи не удаляются — формируют anti-pattern corpus. Применимо к любому конвейеру с регулярными артефактами. | draft |
+| DP.METHOD.204 | Unified Collector Over Precomputed Cache | Если live-данные и historical-данные требуют одинакового парсинга — единый сборщик, читающий сырые данные при каждом запросе, дешевле, чем предкомпьютинг + дублирующий live-путь. Тест: 'нужна ли та же логика для live-данных?' | draft |
+| DP.METHOD.205 | Acceptance Sampling для LLM Batch Output (30 проб, порог 90%) | — | draft |
+| DP.METHOD.206 | Nullable draft_path как разделитель Intent-Accepted vs Artifact-Exists | — | draft |
+| DP.METHOD.207 | Pg Dump Compression In Wrapper | pg_dump вызывается с compress=0 (без встроенного сжатия), сжатие выносится в обёртывающий скрипт отдельным шагом. Разделение ответственности: дамп — данные, обёртка — формат хранения. | draft |
+| DP.METHOD.208 | Lambda Replace For Special Chars | В re.sub используется lambda-замена (`lambda m: literal`) вместо строкового replacement-паттерна, когда заменяющий текст может содержать спецсимволы (`\1`, `\g<0>`), которые re-движок иначе интерпретирует как backreference. | draft |
+| DP.METHOD.209 | Migrate To Lazy Before Slim Cut | При слимировании hot-контекста: сначала полный текст переносится в lazy-файл, и только ПОСЛЕ этого в hot-файле делается срез/выжимка. Порядок необратим — срез до переноса теряет контент безвозвратно. | draft |
+| DP.METHOD.210 | Cron Reminder Skip Aware | Cron-напоминание проверяет, не был ли соответствующий период уже закрыт вручную, прежде чем сработать — иначе автоматика дублирует уже выполненное действие. | draft |
+| DP.METHOD.211 | Explain Verify Index Scan | После создания/изменения vector-индекса — верифицировать фактический план запроса через EXPLAIN, подтверждая Index Scan, а не полагаться на факт наличия индекса в схеме. | draft |
+| DP.METHOD.212 | Grep Guard User Facing Separate Pass | После смены терминологии в кодовой базе/Pack — grep-guard на остатки старого термина запускается отдельным проходом по user-facing строкам (тексты для пилота), не только по внутренним идентификаторам/коду. | draft |
+| DP.METHOD.213 | Status History On Entity Restore | При восстановлении Pack-сущности, ошибочно помеченной как removed/удалённая, история статусов (когда и почему была помечена removed, когда восстановлена) сохраняется в файле, а не стирается заменой на чистый active. | draft |
+| DP.METHOD.214 | Transcript Uncertainty Markers No Diarization | При транскрипции аудио без диаризации голосов — неочевидные реплики помечаются явным маркером неопределённости (например [?]), повреждённые шумом фрагменты помечаются в тексте, вместо тихого пропуска или уверенной атрибуции без основания. | draft |
+| DP.METHOD.215 | Deferred Contribution To Owner Backlog | Вклад, найденный в рамках одной задачи, но принадлежащий по смыслу другому РП/артефакту, записывается в backlog карточки-владельца этого артефакта, а не остаётся в контексте того, кто его нашёл. | draft |
+| DP.METHOD.216 | Narrow Blocker Nudge Vs Full Unfreeze | При обнаружении блокирующего вопроса — сначала предпочтителен узкий, конкретный вопрос пилоту (толчок), а не полная разморозка всей фазы/раздела общим вопросом; узкий вопрос двигает работу быстрее, общий вопрос остаётся отдельно как опциональный follow-up. | draft |
+| DP.METHOD.217 | Three Factor Phase Triage Ranking | Триаж фаз/пунктов каталога ранжируется по трём независимым факторам одновременно: связка с активным РП, приоритет недели, трудозатраты — а не по одному фактору (например, только по порядку появления). | draft |
+| DP.METHOD.218 | Seed Thresholds Conditional Over Pass Fail | Пороги верификации PASS/CONDITIONAL/FAIL, помеченные как seed (ещё не откалиброванные пилотом), трактуются так: CONDITIONAL считается более надёжным сигналом, чем точная граница между PASS и FAIL, до момента пилотной калибровки. | draft |
+| DP.METHOD.220 | Homes Yaml Declarative Routing Map | homes.yaml — декларативная карта маршрутизации артефактов по репозиториям, вместо хардкода путей размещения внутри скриптов; пофайловый классификатор + дефолт-правило для неоднозначных случаев. | draft |
+| DP.METHOD.221 | Verify Tool Docs Against Actual Behavior | Документацию инструмента (описание механизма) нужно верифицировать против фактического поведения кода, а не считать текст описания автоматически достоверным. | draft |
+| DP.METHOD.222 | Execution Mode Constraint Satisfaction Not Script | Протокол моделируется как набор ограничений (constraint-satisfaction), а не как линейный скрипт с фиксированным порядком шагов — [[gate]] = предусловие, блокирует; [[narrative]] = демонстрационный порядок, skippable, вход «с середины» штатен при соблюдении всех гейтов. | draft |
+| DP.METHOD.223 | Verifier Scope Parameter Own Scale | Верификатор гейтов протокола принимает scope-параметр, ограничивающий проверку файлом своего масштаба (например, day-close не должен передавать week-close/SKILL.md как проверяемый scope) — иначе проверка блокируется на чужих гейтах. | draft |
+| DP.METHOD.224 | Order Invariant Gate Instead Of Self Set Marker | Гейт согласия/допуска реализуется через структурный инвариант порядка создания артефактов (например, Write контекст-файла возможен только через определённый скрипт-создатель), а не через самовыставляемый маркер, который агент может проставить себе сам. | draft |
+| DP.METHOD.225 | Longlived Wp Actualization History To Archive | Актуализация долгоживущего РП: история переносится в архив, ядро замысла остаётся в основном контексте, needs-decision-пункты выносятся явным списком отдельно. | draft |
+| DP.METHOD.226 | Race Integration Test On Prod Infra | Интеграционный тест гонки (race condition) на реальной боевой инфраструктуре (не эмулятор) — тест воспроизводит гонку токен-коалесера на боевом Cloudflare Durable Object, поскольку локальный эмулятор недостаточно точно повторяет тайминги реальной инфраструктуры. | draft |
+| DP.METHOD.227 | Migration Smoke Byte Parity Coverage Matrix | Смок-тест миграции каталога: байтовый паритет старого подмножества (глубины прежних записей не меняются ни на байт) + матрица покрытия новых сочетаний (например, «область × ступень») + живой аргумент выдержки на пилоте (реальная эксплуатация до и после миграции). | draft |
+| DP.METHOD.228 | Vendored By Tag Provenance Outside Copy | Чужой компонент вендорится в репозиторий закреплённым тегом версии; provenance (какой именно тег, откуда) хранится ВНЕ самой копии (отдельный манифест), а drift-gate запрещает правки на месте — обновление возможно только через смену закреплённого тега. | draft |
+| DP.METHOD.229 | Local Exclusion Manifest Survives Platform Update | Локальные пользовательские исключения из платформенного обновления хранятся в отдельном файле (update-manifest.local.json), который update.sh никогда не трогает — вместо union-merge с апстримом, который не позволил бы пользователю «раз-исключить» путь. | draft |
+| DP.METHOD.230 | Contract Formalizes After Two Full Cycles | Контракт (например, обещание «ни одна находка не теряется») формализуется письменно только после двух полных циклов обкатки практики, а не заранее — преждевременная формализация фиксирует недоказанное поведение. | draft |
+| DP.METHOD.231 | Contract Evolution Optional Reference Block Not File | Эволюция формата записи (например, контент-брифа) отдаётся опциональным блоком со ссылками-идентификаторами (не копиями данных) внутри существующей структуры, а не отдельным обязательным файлом или обязательным полем — так изменения справочных каталогов не каскадируют в уже записанные брифы. | draft |
+| DP.METHOD.232 | Intra Batch Pairwise Compare Before Index Check | Экстрактор/R15-разбор сравнивает accept-кандидатов одного типа попарно ВНУТРИ текущего батча ДО проверки против существующего Pack-индекса — иначе дубли с одинаковым timestamp записи (появившиеся в одном батче) не ловятся, так как индекс на момент проверки ещё не содержит соседей из текущего отчёта. | draft |
+| DP.METHOD.233 | Full Context Slim Hot Triggers Lazy Texts | Полное слимирование контекстного каркаса: hot-слой содержит только триггеры и нормы, полные тексты демотированы в lazy-файлы; целевой бюджет hot-слоя ограничен явной метрикой (например M2 ≤12K токенов). | draft |
+| DP.METHOD.234 | Charset Gate Cyrillic Block On External Publish | Барьер качества на публикацию для внешней аудитории через запрет определённого набора символов (например кириллицы) — конвейер публикации отклоняет контент, содержащий недопустимые символы, до того как он достигнет внешнего читателя. | draft |
+| DP.METHOD.236 | Precommit Map Regen Isolated From Uncommitted | Pre-commit регенерация производного артефакта (например, MAP) изолируется от uncommitted-работы в рабочей копии — регенерация не должна затрагивать или конфликтовать с незакоммиченными изменениями, не относящимися к самой регенерации. | draft |
+| DP.METHOD.237 | Third Review Round Context Contamination Enemy | Третий раунд код-ревью субагентом (свежий, без контекста двух предыдущих раундов) находит дефекты, которые пропустили два предыдущих ручных раунда — контаминация контекста предыдущих диагнозов мешает обнаружению новых дефектов. | draft |
+| DP.METHOD.238 | Normalize Rcs Dict Before Cross System Export | Слой нормализации переводит личное контекстное состояние (relative-contextual-state) во внутреннем словарном представлении в переносимую нормализованную форму перед межсистемным экспортом; merge-hook разрешает конфликты при импорте, не перезаписывая ни одну из сторон. | draft |
+| DP.METHOD.239 | Core Conflict Gate Manual Classification Not Automerge | CONFLICT-файлы конфигурации/протокола ядра (CLAUDE.md, protocol-*, memory-файлы) требуют ручной классификации при слиянии, а не автоматического мержа — боевой прогон подтвердил: гейт держит конфликты ядра, откатов не было. | draft |
+| DP.METHOD.240 | Data Gap Watchdog Checks Adjacent Timestamps | Сторож разрывов данных проверяет временную дистанцию между соседними записями (а не только наличие свежей записи) — проверка is_recent даёт ложное «всё в порядке» там, где реально есть многочасовой разрыв внутри потока данных. | draft |
+| DP.METHOD.241 | Activate Githooks Fresh Clone Headless Runner | `.githooks` не активируется автоматически во фреш-клоне headless-runner'а — init-скрипт раннера должен явно выполнять `git config core.hooksPath .githooks`, иначе хуки физически присутствуют в репо, но не подключены. | draft |
+| DP.METHOD.242 | Parametrize Governance Repo Not Hardcode | Скрипт принимает путь к governance-репозиторию как параметр (или переносимую дату), а не хардкодит путь внутри логики — переносимость между установками разных пилотов. | draft |
+| DP.METHOD.243 | Iwe Scripts Envvar Fallback Portability | Скрипт ищет путь к зависимому скрипту сначала через переменную окружения (`IWE_SCRIPTS`), и только при её отсутствии — через относительный путь по умолчанию, как fallback. | draft |
+| DP.METHOD.244 | Grep Audit Hardcoded Urls Before Decommission | Перед выводом сервиса из эксплуатации (decommission) — grep-аудит по всем репозиториям на упоминание его URL, проверка входящего трафика за 7-14 дней и DNS; допущение «ничего не смотрит на этот сервис» без проверки — не факт. | draft |
+| DP.METHOD.245 | Add Reference Variable Secret Without Copy | Паттерн Railway-подобной инфраструктуры: секрет передаётся между сервисами через ссылку на переменную (add_reference_variable) с сервиса-держателя, значение не покидает платформу и не попадает в контекст агента-исполнителя. | draft |
+| DP.METHOD.246 | Subprocess Cli Consumers Hidden Llm Class | При переходе на другого LLM-провайдера SDK-аудит недостаточен: нужно также проверять subprocess-вызовы CLI-инструментов, которые сами используют LLM внутри — неочевидный класс потребителей, невидимый для аудита по коду прямых SDK-вызовов. | draft |
+| DP.METHOD.247 | Integrity Log Without Blocking Ritual | Integrity-лог фиксирует аномалии (например, помечает день untrusted) без блокировки самого ритуала (day-close) — наблюдаемость отделена от прерывания процесса; блокировка ритуала — отдельное, более сильное решение. | draft |
+| DP.METHOD.248 | As Of Mandatory For Deterministic Fact Collector | Детерминированный сборщик фактов принимает обязательный параметр `--as-of` (не берёт «сегодня» по умолчанию); `generated_at` во frontmatter результата — критерий свежести для последующих потребителей. | draft |
+| DP.METHOD.249 | Stale Mirror Classification Content And Ancestry | Классификация 'устаревшего зеркала' репозитория перед reset --hard проверяет и содержимое (dirty files), и родословную коммитов (ancestry) — гейтинг только по содержимому dirty-файлов без учёта commit-graph может тихо осиротить реальный непушенный коммит, совпавший с устаревшим mirror-файлом. | draft |
+| DP.METHOD.251 | Build Time Placeholder To Runtime Envvar | Плейсхолдеры вида {{WORKSPACE_DIR}}, разрешаемые на этапе сборки, заменяются на разрешение через переменную окружения на этапе выполнения — build-time плейсхолдеры ломаются при переносе рантайма (например, .iwe-runtime/ в Docker/WSL2), runtime env var переносим. | draft |
+| DP.METHOD.252 | Hypotheses Log Weekly Lpf Calibration | Гипотезы о системе (не план, не факт) записываются в отдельный журнал при появлении; на регулярном ретро (Week Close) каждая сверяется: подтверждена / опровергнута / не проверялась. Метрика калибровки — доля подтверждённых среди проверенных. | draft |
+| DP.METHOD.253 | Self Change Method Isomorphic To Org Change | Метод изменения себя структурно изоморфен методу организационного изменения: объект → характеристика → разрыв → стадия → действие. Разница только в масштабе и субъекте воли; принципиальная структура шагов одна и та же. | draft |
+| DP.METHOD.254 | Composite Role Intersection Pattern | Новая специализированная роль проектируется как пересечение двух существующих ролей (составная роль, ⊗), а не с нуля — например, Наставник ИИ = Диагност ⊗ Навигатор. | draft |
 
 ### NAV
 
@@ -846,6 +1443,19 @@ generated: true
 | DP.ROLE.077 | Учётчик следов (trace-accountant) | Единственный authorized writer в learning.domain_event. Принимает следы от сенсорных адаптеров, применяет consent-guard, нормализует, маршрутизирует по route_catalog, управляет trace_stubs и reconciler-отчётом. | draft |
 | DP.ROLE.078 | Владелец тира (Tier Authority) | Единственный компонент, который вычисляет и пишет traits.tier. Операционная роль: меняет состояние персоны. Носитель — user-profile-service. | draft |
 | DP.ROLE.079 | Bot Agent Session Orchestrator | Оркестратор live-агентной сессии IWE через Telegram: выбирает исполнителя (Claude/Kimi/Hermes) через factory, ведёт lifecycle сессии (start→run→pause→resume→close), принуждает audit + domain-scope, возвращает артефакты в Telegram. Не путать с Диспетчером очереди задач (DP.ROLE.045). | active |
+| DP.ROLE.080 | Владелец выдачи согласия на анализ данных (Consent Grant Authority) | Единственный компонент, который пишет scope=data_analysis в learning.consent_grant и эмитит consent_granted в public.domain_event. Не отвечает за revoke, не отвечает за text_analysis/typing_tracking (владелец — бот). | draft |
+| DP.ROLE.081 | Ретранслятор канона | Механически переносит содержимое канона в целевую организацию при каждом изменении — по активному обещанию (перевод или зеркалирование), не решает, что и когда публиковать. | draft |
+| DP.ROLE.082 | Руководитель продвижения | Владелец домена «служба продвижения» (5 систем, артикулированных Алёной 19 апр 2026) — наполняет доменное содержание типов без права менять архитектурный каркас Pack. Первый прецедент роли «владелец домена без архитектурных полномочий» в этом Pack. | draft |
+| DP.ROLE.083 | External Access Grantor (выдающий пропуска внешним ИИ-клиентам) | Выдаёт и отзывает пропуска (ict_ токены) внешним ИИ-клиентам (claude.ai Connector, VS Code) на основе тира пользователя — единственная точка выдачи, что для push-, что для pull-инициации. | draft |
+| DP.ROLE.085 | Разметчик типов пользовательских данных (Data Structurer) | Раскладывает произвольную файловую базу пользователя по типам 2.1-2.4 (устойчивые факты / поток событий / доменные знания / неформализуемый остаток), обязательно карантинируя всё, что не должно попасть в генерацию. Детерминированная программа, LLM — только для явно неоднозначных файлов. | draft |
+| DP.ROLE.086 | Диспетчер отложенного запуска РП (WP Scheduler) | Ставит РП в очередь на запуск в заданное время (launchd, будит Мак из сна), запускает выбранного агента headless с жёстким таймаутом, пишет отчёт; падение одного запуска не останавливает очередь. Детерминированная программа, LLM не использует. | draft |
+| DP.ROLE.087 | Куратор личного бренда (Personal Brand Curator) | Собирает кандидатов на темы и факты личного бренда из платформенного и публичного следа человека, ведёт профиль его бренд-репо (setup, идемпотентный мерж, cross-reference) и кладёт всё на разбор живому владельцу; решений о публикации не принимает | active |
+| DP.ROLE.088 | Router — Маршрутизатор материала пользователя | — | draft |
+| DP.ROLE.089 | Владелец домена без архитектурных полномочий (Domain Owner, No Arch Authority) | Принимает операционные решения по конкретным системам домена без права вводить новые типы сущностей или менять архитектуру — эти решения требуют явного архитектурного ревью. | active |
+| DP.ROLE.090 | Инженер сопровождения (Sustaining Engineer) | Операционная роль писателя peer-сессии для дефект-кластеров: берёт согласованный план фиксов по пачке issues, выполняет минимальные правки с регресс-тестами, закрывает issues с диагнозом. Специализация Разработчика-исполнителя: вход — дефекты, не постановка фичи. Культурный аналог — sustaining engineering (в отличие от new-development engineering). | active |
+| DP.ROLE.091 | Сторож данных (data-gap watchdog) | Специализированная операционная роль: фоновый скрипт, который периодически проверяет содержимое (не живость процесса) зарегистрированных потоков персональных данных — health.db, WakaTime — на разрыв свежести сверх числового порога, и еженедельно подтверждает на canary-факте, что сам не деградировал в no-op. Скрипт ≠ агент (фиксированный flow, без LLM). | active |
+| DP.ROLE.092 | Аудитор знаний (knowledge-audit watchdog) | Специализированная роль: launchd-таймер запускает Экстрактора (R2, LLM) ежемесячно в режиме knowledge-audit на ротационный scope Pack-репозиториев, доставляет сводку отчёта в Telegram. Таймер сам — скрипт (фиксированное расписание); исполнитель проверки внутри — LLM-агент (R2), не скрипт: структурная/контентная оценка требует суждения, не детерминированной проверки. | draft |
+| DP.ROLE.097 | Следователь (Causal Investigator) | Ставит каждому утверждению программы развития рунг лестницы Пёрла, основание и границы использования («что утверждать можно / нельзя»), и отвечает, что нужно для перехода на рунг выше. Аналитическая роль: ничего не рекомендует и ничего не измеряет — размечает доказательность уже измеренного. | draft |
 
 ### RUNBOOK
 
@@ -866,7 +1476,7 @@ generated: true
 | DP.SC.007 | Триаж и техдолг | Негативная обратная связь автоматически классифицируется, а техдолг приоритизируется в сессиях триажа | draft |
 | DP.SC.008 | Самовосстановление | Платформа автоматически обнаруживает и устраняет сбои — от зависших пользователей до критических ошибок | draft |
 | DP.SC.009 | Аналитика и метрики | Пользователь получает агрегированные метрики по качеству ответов, активности и затратам времени | draft |
-| DP.SC.010 | Рабочий ритм (ОРЗ) | Рабочий день и каждая сессия структурированы по циклу Открытие → Работа → Закрытие — ничего не забыто, всё зафиксировано | draft |
+| DP.SC.010 | Рабочий ритм (ОРЗ) | Работа структурирована по циклу Открытие → Работа → Закрытие на четырёх масштабах (сессия, день, неделя, месяц); это обещание покрывает день и сессию — ничего не забыто, всё зафиксировано | draft |
 | DP.SC.011 | Стратегирование и Планирование | Зонтичное обещание сквозного цикла: неудовлетворённости → приоритеты (стратегирование) → утверждённый план недели (планирование). Реализуется двумя ролями (Стратег + Плановик) через DP.SC.030 + DP.SC.051. | draft |
 | DP.SC.012 | Онбординг | Новый пользователь настраивает IWE и понимает что делать — от первого запуска до первого рабочего дня | draft |
 | DP.SC.013 | Рабочая сессия с Claude Code | Пользователь выполняет задачу с ИИ-ассистентом — от WP Gate до Close с фиксацией знаний | draft |
@@ -911,6 +1521,18 @@ generated: true
 | DP.SC.051 | Совместный недельный ритуал Стратега и Плановика | Недельное планирование — совместный ритуал R1 Стратега (DP.ROLE.012) и Плановика (DP.ROLE.066): Плановик ведёт упаковку приоритетов в неделю; Стратег подключается, только если приоритеты устарели или состояние пилота изменилось. | active |
 | DP.SC.052 | vdv-skill | Генерирует описание стадийного процесса по методу ВДВ или проверяет готовое описание по 6 принципам сцепки входов-выходов | active |
 | DP.SC.053 | Локальная сборка персонального руководства (приватный IWE-контур) | Для пользователя со своим IWE и строгим приватным контуром персональное руководство собирается ЛОКАЛЬНО (в среде пользователя), а не на платформе: сырой личный контент (РП, рефлексии, captures, current_request) не покидает контур пользователя. Платформа отдаёт только производные (derived) данные и универсальное знание через MCP-шлюз под явным consent. Один метод DP.M.241, исполняемый в IWE-локусе; managed-обещание платформы — DP.SC.164. | draft |
+| DP.SC.054 | Process Runner | — | draft |
+| DP.SC.055 | Разметка пользовательской базы знаний по типам данных | Для человека с произвольной файловой базой (Obsidian/Notion-экспорт/plain files/своя БД) — зарегистрированного в IWE или нет — Разметчик раскладывает материал по типам 2.1-2.4 (устойчивые факты / поток событий / доменные знания / неформализуемый остаток) и обязательно карантинирует всё, что не должно попасть в генерацию (чужие PII, секреты, платёжные данные). Работает полностью локально, без наших серверов. | draft |
+| DP.SC.056 | Портативная сборка персонального руководства без серверов | Для любого человека с размеченной базой (выход DP.SC.055) портативный исполнитель роли Портной (R27) собирает персональное руководство полностью локально: ноль обязательных серверов и честный provenance — каждый факт руководства атрибутирован источником в журнале решений (decision_log); при нехватке обязательных данных исполнитель отказывает с диагностикой, никогда не выдумывает. | draft |
+| DP.SC.057 | Маршрутизация знаний пользователя | На вопрос «куда положить X» IWE отвечает: дом + режим (index/pointer/external) + обоснование по карте DP.KR.002 — или честное «вне карты», не выдумывает дом. | draft |
+| DP.SC.058 | Route skill — маршрутизация материала пользователя | Скилл /route отвечает на вопрос пользователя «куда положить X» — материал любого типа (файл, ссылка, заметка, репо) получает дом + режим + тест класса по DP.KR.002, или честное «вне карты». | draft |
+| DP.SC.059 | Сторож разрывов данных (data-gap watchdog) | Пилот получает Telegram-алерт при превышении числового порога разрыва свежести в зарегистрированном потоке персональных данных (health.db, WakaTime) — и гарантию, что сам детектор не умер молча | active |
+| DP.SC.060 | Живой доступ guide-kit к курируемым материалам платформы | Портной (R27, носитель — guide-kit, WP-483) дополняет фундаментальный материал (режим А) свежими курируемыми материалами платформы вместо устаревающей статичной копии: живым запросом к публичному MCP-слою платформы (guides-mcp/knowledge-mcp) для подключённого пользователя, снимком через отдельный сервис скачивания для автономного пользователя без платформы вообще. Один SC, два локуса доставки — не два разных обещания. Честная деградация при недоступности источника, не крэш. | draft |
+| DP.SC.061 | Каденция аудита базы знаний (knowledge-audit) | Пилот получает ежемесячный отчёт о структурной проверке Pack-репозиториев (пробелы, дубликаты, битые ссылки, устаревшие записи) без ручного напоминания себе запустить проверку | draft |
+| DP.SC.062 | Публикация курируемого манифеста в исследовательский репозиторий iwesys | Ретранслятор канона (DP.ROLE.081) публикует ЯВНО ПЕРЕЧИСЛЕННЫЙ манифест уже-английских файлов из рабочего governance-репозитория (не весь repo/docs, без LLM-перевода на лету) в целевой публичный репозиторий iwesys — третий режим существующей роли, для потребителей без диспозиции 'вся документация репозитория публична' (WP-493 Лаборатория, будущий РП495). | active |
+| DP.SC.063 | Agent connect & select (простое подключение и выбор агента) | Пилот получает: (1) повторяемый чеклист подключения нового файлового агента к IWE за конечное число шагов, без изобретения процесса заново; (2) простой способ решить, какому из уже подключённых агентов отдать конкретную задачу, без нового инструмента поверх существующей инфраструктуры. | draft |
+| DP.SC.064 | nightly-wp-actualization-and-decision-queue | Каждую ночь конвейер сканирует все активные РП и держит карточки актуальными по сопутствующим эффектам; каждое утро пилот получает вопросы-решения парой «вопрос + предложенный ответ», отвечает одним проходом | draft |
+| DP.SC.066 | honest-rung-labelling | Каждое утверждение о развитии, доходящее до потребителя (Портной, Навигатор, Стратег, Диагност), несёт рунг лестницы Пёрла, доказательную базу и явное «что утверждать нельзя»; интервенционная формулировка без данных рунга 2 не выпускается | draft |
 | DP.SC.101 | Вход и онбординг на платформе | Новый участник регистрируется, создаёт ЦД и получает персональный стартовый маршрут — от любопытства к первому действию | draft |
 | DP.SC.102 | Непрерывное обучение | Участник изучает руководства, выполняет задания в рабочей тетради, получает обратную связь от наставника или ИИ | draft |
 | DP.SC.103 | Работа над целевыми системами | Участник применяет методологию FPF к реальным проектам — от учёбы к созиданию | draft |
@@ -931,10 +1553,11 @@ generated: true
 | DP.SC.118 | Ассистент упоминаний в каналах | Бот отслеживает упоминания пользователя в TG-каналах, генерирует черновик ответа через IWE и присылает в личку | draft |
 | DP.SC.119 | Рабочее пространство из браузера | Пользователь создаёт и управляет IWE-пространствами из браузера — Pack, DS-репо, заметки — без git, без терминала, без VS Code | draft |
 | DP.SC.120 | Приёмник платежей (Payment Receiver) | Webhook-приёмник: провайдеры (YooKassa, Stripe, Paybox) → verify → normalize → idempotent write → finance_payments (Neon) | draft |
+| DP.SC.121 | Актуальная онтология в ответах агентов | Любой пользователь платформы получает от агента ответ, который не противоречит актуальной онтологии Pack (и опционально обогащён ссылками на концепты) | draft |
 | DP.SC.122 | Rewards Projection (точная проекция баллов по доменным событиям) | Точная идемпотентная проекция из learning.domain_event в rewards.point_balances по reference.reward_rules через LISTEN/NOTIFY | draft |
 | DP.SC.123 | Platform Observability (internal — наблюдаемость инфраструктуры для команды) | Минимально достаточный набор сигналов о здоровье 12 БД и ~10 сервисов для команды: реактивные ответы, проактивные алерты, retro-queries. SaaS-first (Better Stack owner external observability) + узкая projection в Neon для JOIN с business-данными. | draft |
 | DP.SC.124 | Lifework Pack Coaching | Созидатель получает поэтапную помощь Портного в составлении документа очередного уровня охвата пакета Lifework при условии, что документ предыдущего уровня работает ≥6 месяцев | draft |
-| DP.SC.125 | Гостевой пропуск (реферальная виральность БР) | Подписчик БР приглашает друга → друг получает 14 дней бесплатного БР → при оплате друга и удержании 30 дней приглашающий получает 1 месяц БР | draft |
+| DP.SC.125 | Реферальные приглашения «Инженерии интеллекта» | Участник делится постоянной ссылкой → новый пользователь получает бессрочный бесплатный доступ → после его первой оплаты приглашающему начисляются 3000 бонусов | active |
 | DP.SC.126 | Подписка БР как массовый продукт | Участник получает персональную траекторию роста интеллекта на всю жизнь — не курс по навыкам, а среда с памятью о нём, которая адаптируется через методологию, платформу и адаптивную персонализацию | draft |
 | DP.SC.127 | Редактор контента | Автор получает топ-3 черновика для работы и сигналы о готовых постах в Day Open | draft |
 | DP.SC.128 | Ingest активности клуба (Discourse) | Платформа получает события активности участников клуба systemsworld.club для расчёта баллов и аналитики | draft |
@@ -966,7 +1589,7 @@ generated: true
 | DP.SC.154 | Мульти-агентная диалоговая сессия | Пилот ставит задачу команде из 2+ peer-агентов разных вендоров; они многотурово обсуждают её, согласуют единый отчёт; любой может эскалировать к пилоту при принципиальном несогласии. | draft |
 | DP.SC.155 | Маршрут оснащения (Setup Journey) | Пилот R2 на T1 открывает /setup и получает актуальный дашборд прогресса по пути T1→T4: текущий тир, ступень мастерства, что подключено, следующий шаг с CTA. Дашборд читает свежие данные (tier_detector + cp_assessments + onboarding_state) через asyncio.gather. Guided flow проводит шаг за шагом без повторных нажатий (double-tap protection). Последнее CTA-действие пишет last_nudge_at — предотвращает дубль от onboarding_controller в течение 24h. | draft |
 | DP.SC.156 | Обнаружение возможностей уровня (Что ещё?) | Пользователь T1-T4 получает список доступных команд своего уровня одним нажатием из tier-экрана | draft |
-| DP.SC.157 | Оптимизированный вход в марафон | T1-пользователь получает первый урок марафона за 4 действия от /start, без ручного ввода команд | draft |
+| DP.SC.157 | Оптимизированный вход в марафон | T1-пользователь получает первое занятие марафона за 4 действия от /start, без ручного ввода команд | draft |
 | DP.SC.158 | Канон tier-сообщений бота | Пользователь T1-T4 видит единообразное сообщение об уровне по шаблону с номером тира и описанием доступного | draft |
 | DP.SC.159 | Маршрутизатор задач IWE | Пилот или агент получает: единственного исполнителя для любой входящей задачи — детерминированного (скрипт) или рассуждающего (LLM/скилл) — в соответствии с routing-тегом, проставленным WP Gate или Артефактором. | draft |
 | DP.SC.160 | Артефактор-Постановщик задач IWE | Пилот или Маршрутизатор получает: из сырого запроса — структурированный РП с routing-тегом (task_type, class, artifact, budget_estimate), готовый к lookup в executor-catalog. | draft |
@@ -982,7 +1605,6 @@ generated: true
 | DP.SC.170 | onboarder | — | draft |
 | DP.SC.171 | conveyor-development | — | draft |
 | DP.SC.172 | База инженерного стиля кода | Агент-разработчик выдаёт код craft-уровня (без перечисленных запахов) при написании кода в репозиториях IWE | active |
-| DP.SC.173 | Реестр языковых стилей | Реестр хранит языковые стили как данные (оси, голос, тон, регистры, жанры, пресеты) и компилирует фрагмент системного промпта по полному композитному ключу детерминированно | draft |
 | DP.SC.174 | Диспетчер контекста стилей | Диспетчер вычисляет полный композитный ключ из сырого контекста хода (детектор канала + роль читателя), запрашивает фрагмент у реестра и инъектирует его в промпт до первого токена | draft |
 | DP.SC.175 | Выбор стиля пользователем | Пользователь настраивает стиль по осям (модель Grammarly), пресетам или из текста-примера; выбор пишется как user_override_hash в каскад платформа→канал→пользователь и применяется со следующего хода | draft |
 | DP.SC.176 | Табло показателей пользователя | Авторитетная панель показателей пользователя за прошедший день (5 тайлов РП414) считается вне критического пути (после закрытия суток), публикуется как зафиксированный факт дня со статусом свежести; потребители (Day Open, личная страница, фоновые роли) только читают, не пересчитывают | draft |
@@ -996,6 +1618,19 @@ generated: true
 | DP.SC.184 | Bot Day Open | — | draft |
 | DP.SC.185 | Владелец тира (Tier Authority) | Единственный authoritative-источник уровня доступа (traits.tier T0-T4). Вычисляет, хранит и поддерживает актуальность тира персоны по lifecycle-событиям: подписка, AI-клиент, GitHub, admin. | draft |
 | DP.SC.186 | Bot Agent Session | — | active |
+| DP.SC.187 | local-gateway-render | — | draft |
+| DP.SC.188 | Синхронизация IWE-шаблона с англоязычной проекцией | Каждое изменение README/docs личного русскоязычного шаблона IWE автоматически появляется переведённым в публичном английском репозитории iwesys/iwe-template — без участия автора и без отдельной команды на публикацию. | draft |
+| DP.SC.189 | Зеркалирование методического контента aisystant в МИМ | Каждое изменение в одном из 11 методических репозиториев aisystant (docs, guides, main-docs и т.д.) автоматически публикуется как есть (без перевода) в парном репозитории организации МИМ, без штатного git-механизма fork/transfer и без публичного отображения родства между организациями. | draft |
+| DP.SC.190 | Подключение внешнего ИИ-клиента к персональным знаниям | Человек с оплаченной подпиской (T3/T4) подключает claude.ai Connector или расширение VS Code к своим знаниям платформы одним действием — без ручной возни с токенами и конфигами. | active |
+| DP.SC.191 | Capacity commitment must decompose by load type | — | — |
+| DP.SC.192 | Scheduled WP launch queue must run unattended with hard resource guards | — | — |
+| DP.SC.193 | Generated domain content must pass an ontological-vs-lexical specificity lens before acceptance | — | — |
+| DP.SC.194 | Конвейер личного бренда (Personal Brand Pipeline) | Пользователь ступени Мастер+ получает управляемый контур личного бренда: репо бренда из шаблона, setup-сессию самоописания, регулярный сбор кандидатов на темы из его платформенного и публичного следа — с разбором живым владельцем и без выдуманных фактов | active |
+| DP.SC.195 | Pack replenishment by topic must fix decisions as typed DR-records with maps_to before section text generation | — | — |
+| DP.SC.196 | Content-cleanup signal registry must never lose a registered signal | — | — |
+| DP.SC.197 | Наставник (Режим 2) — оперативная помощь в чате | Пилот в любой момент описывает своё текущее состояние своими словами в чате → Наставник (MIM.R.001, Режим 2 — связка Диагност⊗Навигатор⊗Преподаватель-предметник⊗Преподаватель-лидер) ставит диагноз и даёт рекомендацию, опираясь на известное о пилоте, или честно говорит, что знаний не хватает / даёт универсальный ответ | draft |
+| DP.SC.198 | agent-action-reversibility | Пилот может остановить, изменить или отменить любое необратимое/общевидимое действие агента до его совершения; формализует уже действующую практику CLAUDE.md «Executing actions with care» | draft |
+| DP.SC.199 | agent-autonomy-progression | Автономность агента на класс задач растёт по измеримому track record успешных закрытых циклов, не выдаётся одним актом; провал/откат сужает scope автоматически — механизм не спроектирован, только скелет обещания | draft |
 
 ### SYS
 
@@ -1007,11 +1642,48 @@ generated: true
 
 | ID | Name | Summary | Status |
 |----|------|---------|--------|
-| DP.VM.001 | P1 P9 Calibration Matrix | Девять промежуточных польз новичка: как система засекает достижение каждой (прокси/БД) и как Онбордер ведёт к ней (доставка/предусловие/характеристика Первокурсника/событие тира). | — |
+| DP.VM.001 | P1 P9 Calibration Matrix | Девять промежуточных польз новичка: как система засекает достижение каждой (прокси/БД) и как Онбордер ведёт к ней (доставка/предусловие/характеристика Стажёра/событие тира). | — |
 
 ## Warnings
 
 - Missing `summary`: DP.D.053 (DP.D.053-problem-task-workflow.md)
+- Missing `summary`: DP.ARCH.009-decisions (DP.ARCH.009-decisions.md)
+- Missing `summary`: DP.D.001 (DP.D.001-obekt-vs-model.md)
+- Missing `summary`: DP.D.002 (DP.D.002-model-vs-dannye.md)
+- Missing `summary`: DP.D.003 (DP.D.003-dannye-vs-predstavlenie-view.md)
+- Missing `summary`: DP.D.004 (DP.D.004-indikator-vs-fakt.md)
+- Missing `summary`: DP.D.005 (DP.D.005-vhodnoi-indikator-vs-proizvodnyi.md)
+- Missing `summary`: DP.D.006 (DP.D.006-generativnyi-tekst-vs-source.md)
+- Missing `summary`: DP.D.007 (DP.D.007-kachestvo-modeli-vs-kachestvo.md)
+- Missing `summary`: DP.D.008 (DP.D.008-sinhronizaciya-vs-kopirovanie.md)
+- Missing `summary`: DP.D.009 (DP.D.009-ii-agent-vs-ii.md)
+- Missing `summary`: DP.D.010 (DP.D.010-arhitekturnaya-harakteristika-vs-arhitekturnyi.md)
+- Missing `summary`: DP.D.011 (DP.D.011-platform-space-vs-user.md)
+- Missing `summary`: DP.D.012 (DP.D.012-znanie-vs-informaciya.md)
+- Missing `summary`: DP.D.013 (DP.D.013-navigaciya-vs-poisk.md)
+- Missing `summary`: DP.D.014 (DP.D.014-operativnaya-pamyat-vs-spravochnik.md)
+- Missing `summary`: DP.D.015 (DP.D.015-ii-sistema-vs-it.md)
+- Missing `summary`: DP.D.016 (DP.D.016-capture-to-pack-vs.md)
+- Missing `summary`: DP.D.017 (DP.D.017-strategicheskii-ddd-vs-takticheskii.md)
+- Missing `summary`: DP.D.018 (DP.D.018-model-vs-view-3.md)
+- Missing `summary`: DP.D.019 (DP.D.019-dsl-vs-dslm.md)
+- Missing `summary`: DP.D.020 (DP.D.020-capture-during-work-vs.md)
+- Missing `summary`: DP.D.021 (DP.D.021-vai-b-modelirovanie-vs.md)
+- Missing `summary`: DP.D.022 (DP.D.022-tri-urovnya-proveryaemosti-formalnaya.md)
+- Missing `summary`: DP.D.023 (DP.D.023-rol-vs-agent-agent.md)
+- Missing `summary`: DP.D.024 (DP.D.024-semantic-search-vs-keyword.md)
+- Missing `summary`: DP.D.026 (DP.D.026-hranimyi-sche-tchik-vs.md)
+- Missing `summary`: DP.D.038 (DP.D.038-obuchenie-pre-training-vs.md)
+- Missing `summary`: DP.D.039 (DP.D.039-obeschanie-scenarii-ispolzovaniya-vs.md)
+- Missing `summary`: DP.D.041 (DP.D.041-statisticheskoe-znanie-ai-vs.md)
+- Missing `summary`: DP.D.042 (DP.D.042-generaciya-patternov-ai-vs.md)
+- Missing `summary`: DP.D.043 (DP.D.043-rynok-znaniya-commodity-vs.md)
+- Missing `summary`: DP.D.044 (DP.D.044-smena-roli-dialoge-vs.md)
+- Missing `summary`: DP.D.045 (DP.D.045-cd-ceo-executive-vs.md)
+- Missing `summary`: DP.D.046 (DP.D.046-ekzoskelet-exoskeleton-vs-avtopilot.md)
+- Missing `summary`: DP.D.047 (DP.D.047-kvalifikaciya-stadiya-razvitiya-vs.md)
+- Missing `summary`: DP.D.048 (DP.D.048-skript-vs-agent.md)
+- Missing `summary`: DP.D.049 (DP.D.049-log-vs-incident-vs.md)
 - Missing `summary`: DP.D.054 (DP.D.054-dashboard-audience-projections.md)
 - Missing `summary`: DP.D.055 (DP.D.055-domain-vs-topic-test.md)
 - Missing `summary`: DP.D.056 (DP.D.056-iwe-layer-portability.md)
@@ -1025,18 +1697,6 @@ generated: true
 - Missing `summary`: DP.D.064 (DP.D.064-same-vs-different-promise-wp-branch.md)
 - Missing `summary`: DP.D.065 (DP.D.065-orthogonal-distinctions.md)
 - Missing `summary`: DP.D.066 (DP.D.066-blueprint-vs-build.md)
-- Missing `summary`: DP.D.099 (DP.D.099-read-metric-vs-downstream-effect.md)
-- Missing `summary`: DP.D.102 (DP.D.102-event-calendar-four-channels.md)
-- Missing `summary`: DP.D.104 (DP.D.104-progress-to-reward-vs-balance.md)
-- Missing `summary`: DP.D.108 (DP.D.108-behavioral-vs-technical-bottleneck.md)
-- Missing `summary`: DP.D.109 (DP.D.109-toc-bottleneck-vs-readiness-gap.md)
-- Missing `summary`: DP.D.110 (DP.D.110-pillar-text-vs-conversion-post.md)
-- Missing `summary`: DP.D.111 (DP.D.111-triaging-vs-execution.md)
-- Missing `summary`: DP.D.112 (DP.D.112-cutover-infra-vs-marketing-launch.md)
-- Missing `summary`: DP.D.121 (DP.D.121-toc-system-vs-portfolio.md)
-- Missing `summary`: DP.D.136 (DP.D.136-survival-predictor-vs-design-quality.md)
-- Missing `summary`: DP.D.137 (DP.D.137-exocortex-claude-slot-workspace-vs-governance.md)
-- Missing `summary`: DP.ARCH.009-decisions (DP.ARCH.009-decisions.md)
 - Missing `summary`: DP.D.067 (DP.D.067-card-vs-append-only-event.md)
 - Missing `summary`: DP.D.068 (DP.D.068-audit-discovered-owner.md)
 - Missing `summary`: DP.D.069 (DP.D.069-doc-wp-vs-impl-wp.md)
@@ -1048,6 +1708,11 @@ generated: true
 - Missing `summary`: DP.D.078 (DP.D.078-value-vs-technical-language.md)
 - Missing `summary`: DP.D.079 (DP.D.079-smoke-technical-vs-processing-signal.md)
 - Missing `summary`: DP.D.080 (DP.D.080-control-vs-operation.md)
+- Missing `summary`: DP.D.083 (DP.D.083-persistent-tasktracker-filesystem-vs.md)
+- Missing `summary`: DP.D.084 (DP.D.084-workspace-koordinaciya-peer-ov.md)
+- Missing `summary`: DP.D.086 (DP.D.086-distributiv-bundle-vs-distributiv.md)
+- Missing `summary`: DP.D.087 (DP.D.087-oauth-pending-state-in.md)
+- Missing `summary`: DP.D.088 (DP.D.088-environment-d-deklarativnyi-persistent.md)
 - Missing `summary`: DP.D.089 (DP.D.089-cascading-vs-independent-failure.md)
 - Missing `summary`: DP.D.090 (DP.D.090-structural-smoke-vs-e2e-smoke.md)
 - Missing `summary`: DP.D.091 (DP.D.091-aligned-boundary-vs-tandem-scales.md)
@@ -1058,13 +1723,26 @@ generated: true
 - Missing `summary`: DP.D.096 (DP.D.096-parliament-model-agent-memory.md)
 - Missing `summary`: DP.D.097 (DP.D.097-loop-control-at-caller-not-callee.md)
 - Missing `summary`: DP.D.098 (DP.D.098-ground-truth-vs-self-assessment.md)
+- Missing `summary`: DP.D.099 (DP.D.099-read-metric-vs-downstream-effect.md)
+- Missing `summary`: DP.D.100 (DP.D.100-iwe-kak-platforma-dokazatelstv.md)
 - Missing `summary`: DP.D.101 (DP.D.101-shared-module-sharing-symlink-submodule-vendor.md)
+- Missing `summary`: DP.D.102 (DP.D.102-event-calendar-four-channels.md)
+- Missing `summary`: DP.D.104 (DP.D.104-progress-to-reward-vs-balance.md)
+- Missing `summary`: DP.D.105 (DP.D.105-pack-internal-frontmatter-check.md)
+- Missing `summary`: DP.D.106 (DP.D.106-trigger-sostoyaniyu-vs-trigger.md)
+- Missing `summary`: DP.D.107 (DP.D.107-ui-ack-vs-side-effect.md)
+- Missing `summary`: DP.D.108 (DP.D.108-behavioral-vs-technical-bottleneck.md)
+- Missing `summary`: DP.D.109 (DP.D.109-toc-bottleneck-vs-readiness-gap.md)
+- Missing `summary`: DP.D.110 (DP.D.110-pillar-text-vs-conversion-post.md)
+- Missing `summary`: DP.D.111 (DP.D.111-triaging-vs-execution.md)
+- Missing `summary`: DP.D.112 (DP.D.112-cutover-infra-vs-marketing-launch.md)
 - Missing `summary`: DP.D.114 (DP.D.114-software-factory-vs-platform.md)
 - Missing `summary`: DP.D.115 (DP.D.115-distributed-vs-monolithic-orchestration.md)
 - Missing `summary`: DP.D.116 (DP.D.116-semantic-compiler-vs-ssg.md)
 - Missing `summary`: DP.D.117 (DP.D.117-render-pipelines-vs-products-vs-regions.md)
 - Missing `summary`: DP.D.118 (DP.D.118-roles-n-dimensional-orthogonality.md)
 - Missing `summary`: DP.D.119 (DP.D.119-domain-role-vs-turn-role.md)
+- Missing `summary`: DP.D.121 (DP.D.121-toc-system-vs-portfolio.md)
 - Missing `summary`: DP.D.122 (DP.D.122-continuous-trend-vs-point-in-time.md)
 - Missing `summary`: DP.D.123 (DP.D.123-state-dependency-test-for-skill-classification.md)
 - Missing `summary`: DP.D.124 (DP.D.124-agent-persona-vs-runtime.md)
@@ -1075,9 +1753,147 @@ generated: true
 - Missing `summary`: DP.D.129 (DP.D.129-historical-membership-vs-current-channel.md)
 - Missing `summary`: DP.D.130 (DP.D.130-two-axis-onboarding-model.md)
 - Missing `summary`: DP.D.131 (DP.D.131-costume-vs-equipment.md)
-- Missing `summary`: DP.D.132 (DP.D.132-firstokursnik-vs-member.md)
+- Missing `summary`: DP.D.132 (DP.D.132-stazher-vs-member.md)
+- Missing `summary`: DP.D.134 (DP.D.134-logout-kratos-login-sessiya.md)
+- Missing `summary`: DP.D.135 (DP.D.135-metod-vhoda-authentication-method.md)
+- Missing `summary`: DP.D.136 (DP.D.136-survival-predictor-vs-design-quality.md)
+- Missing `summary`: DP.D.137 (DP.D.137-exocortex-claude-slot-workspace-vs-governance.md)
+- Missing `summary`: DP.D.138 (DP.D.138-lokalizaciya-kak-derived-only.md)
+- Missing `summary`: DP.D.139 (DP.D.139-jit-provisioning-cherez-client.md)
+- Missing `summary`: DP.D.140 (DP.D.140-nablyudatel-storozh-observability-vs.md)
+- Missing `summary`: DP.D.141 (DP.D.141-istochnik-dostavki-vs-politika.md)
+- Missing `summary`: DP.D.142 (DP.D.142-telo-kontenta-render-mesto.md)
+- Missing `summary`: DP.D.143 (DP.D.143-integraciya-kak-arhitekturnaya-konvenciya.md)
+- Missing `summary`: DP.D.144 (DP.D.144-pustoi-output-kontrolnoi-roli.md)
+- Missing `summary`: DP.D.145 (DP.D.145-probe-kanal-pryamaya-proverka.md)
+- Missing `summary`: DP.D.146 (DP.D.146-biznes-alert-vs-tehnicheskii.md)
+- Missing `summary`: DP.D.147 (DP.D.147-minimalnyi-soderzhatelnyi-barer-green.md)
+- Missing `summary`: DP.D.148 (DP.D.148-razbor-bumage-walkthrough-vs.md)
+- Missing `summary`: DP.D.149 (DP.D.149-git-deklarativnyi-sloi-vs.md)
+- Missing `summary`: DP.D.150 (DP.D.150-determinirovannoe-post-uslovie-dvizhok.md)
+- Missing `summary`: DP.D.151 (DP.D.151-raspredele-nnaya-shina-zahvata.md)
+- Missing `summary`: DP.D.152 (DP.D.152-corpus-split-strochnyi-teg.md)
+- Missing `summary`: DP.D.153 (DP.D.153-ict-token-ict-vs.md)
 - Missing `summary`: DP.D.154 (DP.D.154-iwesys-product-org-topology.md)
 - Missing `summary`: DP.D.155 (DP.D.155-active-day-definition.md)
+- Missing `summary`: DP.D.156 (DP.D.156-operaciya-agenta-vosproizvodimaya-yadrom.md)
+- Missing `summary`: DP.D.157 (DP.D.157-proksi-puti-routing-rashody.md)
+- Missing `summary`: DP.D.158 (DP.D.158-osnovnoe-biznes-sobytie-vs.md)
+- Missing `summary`: DP.D.159 (DP.D.159-posledovatelnaya-vykatka-napravleniyu-zavisimost.md)
+- Missing `summary`: DP.D.160 (DP.D.160-tipizaciya-is-otnesenie-rodu.md)
+- Missing `summary`: DP.D.161 (DP.D.161-vyhod-fazy-dlya-mashiny.md)
+- Missing `summary`: DP.D.164 (DP.D.164-metrika-pokrytiya-n-neprimenima.md)
+- Missing `summary`: DP.D.165 (DP.D.165-spf-frei-mvork-vtoryh.md)
+- Missing `summary`: DP.D.166 (DP.D.166-os-proishozhdeniya-base-pack.md)
+- Missing `summary`: DP.D.174 (DP.D.174-lokalnyi-pre-push-huk.md)
+- Missing `summary`: DP.D.175 (DP.D.175-zona-suvereniteta-dannyh-mashina.md)
+- Missing `summary`: DP.D.176 (DP.D.176-uchebnyi-kontent-guide-vs.md)
+- Missing `summary`: DP.D.177 (DP.D.177-proxy-metric-vs-direct.md)
+- Missing `summary`: DP.D.178 (DP.D.178-lpf-skvoznaya-klassifikaciya-fragmentov.md)
+- Missing `summary`: DP.D.179 (DP.D.179-failure-policy-vs-monitoring-visibility.md)
+- Missing `summary`: DP.D.180 (DP.D.180-generated-vs-live-file-criterion.md)
+- Missing `summary`: DP.D.181 (DP.D.181-platform-vs-byok-wallet.md)
+- Missing `summary`: DP.D.182 (DP.D.182-iwe-work-environment-vs-educational-platform.md)
+- Missing `summary`: DP.D.183 (DP.D.183-machine-precision-zero-vs-measured-zero.md)
+- Missing `summary`: DP.D.184 (DP.D.184-empty-view-vs-no-source-data.md)
+- Missing `summary`: DP.D.185 (DP.D.185-razdelenie-prav-sderzhivanie-containment.md)
+- Missing `summary`: DP.D.186 (DP.D.186-doc-reduces-error-probability-invariant-eliminates-it.md)
+- Missing `summary`: DP.D.187 (DP.D.187-sync-core-vs-inject-hook.md)
+- Missing `summary`: DP.D.188 (DP.D.188-vozrast-processa-vs-zavisanie.md)
+- Missing `summary`: DP.D.189 (DP.D.189-vs-conditional-vs-defer.md)
+- Missing `summary`: DP.D.190 (DP.D.190-container-updated-at-vs-data-freshness.md)
+- Missing `summary`: DP.D.191 (DP.D.191-mitigation-vs-fix-defect-status.md)
+- Missing `summary`: DP.D.192 (DP.D.192-per-event-rule-engine-vs-stateful-accumulation.md)
+- Missing `summary`: DP.D.193 (DP.D.193-field-name-vs-operation-semantics.md)
+- Missing `summary`: DP.D.194 (DP.D.194-sanity-check-vs-scale-validation.md)
+- Missing `summary`: DP.D.195 (DP.D.195-method-holonic-role-nonholonic.md)
+- Missing `summary`: DP.D.196 (DP.D.196-org-role-assignment-vs-infra-readiness.md)
+- Missing `summary`: DP.D.198 (DP.D.198-vychislyaemyi-status-vs-harakteristika.md)
+- Missing `summary`: DP.D.199 (DP.D.199-rls-politika-vs-zaschita.md)
+- Missing `summary`: DP.D.200 (DP.D.200-force-row-level-security.md)
+- Missing `summary`: DP.D.201 (DP.D.201-zaschita-kode-flag-test.md)
+- Missing `summary`: DP.D.202 (DP.D.202-logicheskoe-gotovo-vs-operacionnoe.md)
+- Missing `summary`: DP.D.203 (DP.D.203-icloud-app-container-vs.md)
+- Missing `summary`: DP.D.206 (DP.D.206-git-notes-vs-audit-trail.md)
+- Missing `summary`: DP.D.207 (DP.D.207-self-documenting-migration-config-abandonment.md)
+- Missing `summary`: DP.D.208 (DP.D.208-tautological-pass-always-empty-field.md)
+- Missing `summary`: DP.D.209 (DP.D.209-derived-registry-drift-set-difference.md)
+- Missing `summary`: DP.D.210 (DP.D.210-thin-client-signal-vs-write-trusted-storage.md)
+- Missing `summary`: DP.D.211 (DP.D.211-generation-param-machine-readable-contract.md)
+- Missing `summary`: DP.D.212 (DP.D.212-gateway-bearer-vs-direct-backend-anonymous-l2.md)
+- Missing `summary`: DP.D.213 (DP.D.213-categorical-policy-fact-vs-domain-semantic-path.md)
+- Missing `summary`: DP.D.214 (DP.D.214-durable-opt-out-vs-time-boxed-policy-fact.md)
+- Missing `summary`: DP.D.215 (DP.D.215-async-policy-fact-vs-sync-governor.md)
+- Missing `summary`: DP.D.216 (DP.D.216-outcome-dod-vs-output-dod.md)
+- Missing `summary`: DP.D.217 (DP.D.217-dev-vs-prod-runtime-resource.md)
+- Missing `summary`: DP.D.218 (DP.D.218-regex-data-presence-vs-success-signal.md)
+- Missing `summary`: DP.D.219 (DP.D.219-compression-vs-lazy-razlicheniya.md)
+- Missing `summary`: DP.D.220 (DP.D.220-rezhim-otkaza-lazy-komponenta.md)
+- Missing `summary`: DP.D.221 (DP.D.221-kachestvennyi-porog-masterstva-vs.md)
+- Missing `summary`: DP.D.222 (DP.D.222-non-blocking-audit-rekomendatelnyi.md)
+- Missing `summary`: DP.D.223 (DP.D.223-vidimoe-uzkoe-mesto-naglyadnyi.md)
+- Missing `summary`: DP.D.224 (DP.D.224-suzhenie-obe-ma-scope.md)
+- Missing `summary`: DP.D.225 (DP.D.225-prosrochennyi-shlyuz-blokiruyuschee-preduslovie.md)
+- Missing `summary`: DP.D.226 (DP.D.226-uroven-principov-stepen-obschnosti.md)
+- Missing `summary`: DP.D.227 (DP.D.227-singular-resurs-0-1.md)
+- Missing `summary`: DP.D.228 (DP.D.228-sposob-ispolneniya-kak-pole.md)
+- Missing `summary`: DP.D.229 (DP.D.229-zhe-stkii-otkaz-pri.md)
+- Missing `summary`: DP.D.230 (DP.D.230-test-gard-validaciyu-obyazan.md)
+- Missing `summary`: DP.D.231 (DP.D.231-owned-uzkii-kontrakt-enqueue.md)
+- Missing `summary`: DP.D.232 (DP.D.232-edinyi-pisatel-append-only.md)
+- Missing `summary`: DP.D.233 (DP.D.233-tihoe-isklyuchenie-pri-deploe.md)
+- Missing `summary`: DP.D.234 (DP.D.234-metod-sborki-logika-kompilyacii.md)
+- Missing `summary`: DP.D.235 (DP.D.235-sozdanie-artefakta-rukovodstva-edinorazovaya.md)
+- Missing `summary`: DP.D.236 (DP.D.236-dostavka-obucheniya-rabochemu-kontekstu.md)
+- Missing `summary`: DP.D.237 (DP.D.237-unikalnyi-element-svyazki-vs.md)
+- Missing `summary`: DP.D.238 (DP.D.238-smesche-nnyi-proksi-vs.md)
+- Missing `summary`: DP.D.239 (DP.D.239-pack-tip-vs-db.md)
+- Missing `summary`: DP.D.240 (DP.D.240-domain-event-vs-interpretation-immutable-log.md)
+- Missing `summary`: DP.D.241 (DP.D.241-reestr-registry-vs-prodovoe.md)
+- Missing `summary`: DP.D.242 (DP.D.242-sobytie-perehoda-per-transition.md)
+- Missing `summary`: DP.D.243 (DP.D.243-kontur-iwe-vs-fizicheskoe.md)
+- Missing `summary`: DP.D.244 (DP.D.244-formalizuemoe-znanie-pack-fpf.md)
+- Missing `summary`: DP.D.245 (DP.D.245-vladenie-universalnoe-vs-personalnoe.md)
+- Missing `summary`: DP.D.246 (DP.D.246-indexable-knowledge-vs-pointer-record.md)
+- Missing `summary`: DP.D.247 (DP.D.247-local-user-compute-vs-our-zone-ai-work.md)
+- Missing `summary`: DP.D.248 (DP.D.248-last-verified-vs-actual-verification.md)
+- Missing `summary`: DP.D.249 (DP.D.249-sc-service-clause-vs.md)
+- Missing `summary`: DP.D.250 (DP.D.250-vladelec-domena-arhitekturnymi-polnomochiyami.md)
+- Missing `summary`: DP.D.251 (DP.D.251-service-layer-permission-vs-execution-obligation.md)
+- Missing `summary`: DP.D.252 (DP.D.252-stage-vs-qualification-degree.md)
+- Missing `summary`: DP.D.253 (DP.D.253-object-tiering-model.md)
+- Missing `summary`: DP.D.254 (DP.D.254-public-shelf-vs-workshop-lifecycle-split.md)
+- Missing `summary`: DP.D.255 (DP.D.255-one-mechanism-two-places-vs-defense-in-depth.md)
+- Missing `summary`: DP.D.256 (DP.D.256-enforcement-field-vs-convention.md)
+- Missing `summary`: DP.D.257 (DP.D.257-synchronized-file-invariant.md)
+- Missing `summary`: DP.D.258 (DP.D.258-paas-vs-saas.md)
+- Missing `summary`: DP.D.259 (DP.D.259-scaffold-iniciaciya-vs-point.md)
+- Missing `summary`: DP.D.260 (DP.D.260-obnaruzhenie-dei-stvie-kontur.md)
+- Missing `summary`: DP.D.261 (DP.D.261-parliament-model-platforma-vs.md)
+- Missing `summary`: DP.D.262 (DP.D.262-platform-l2-vs.md)
+- Missing `summary`: DP.D.263 (DP.D.263-kontury-l1-l4.md)
+- Missing `summary`: DP.D.264 (DP.D.264-method-uroven-roli.md)
+- Missing `summary`: DP.D.265 (DP.D.265-kastomizaciya-agenta-harness.md)
+- Missing `summary`: DP.D.266 (DP.D.266-bally-gei-mifikaciya.md)
+- Missing `summary`: DP.D.267 (DP.D.267-context-engineering-vs.md)
+- Missing `summary`: DP.D.268 (DP.D.268-in-memory-session.md)
+- Missing `summary`: DP.D.269 (DP.D.269-content-role-vs.md)
+- Missing `summary`: DP.D.270 (DP.D.270-kosmeticheskii-bag-vs.md)
+- Missing `summary`: DP.D.271 (DP.D.271-pool-acquire-timeout.md)
+- Missing `summary`: DP.D.272 (DP.D.272-iwe-brauzere-vs.md)
+- Missing `summary`: DP.D.273 (DP.D.273-strategicheskaya-domennaya-rol.md)
+- Missing `summary`: DP.D.274 (DP.D.274-negative-definition-vs.md)
+- Missing `summary`: DP.D.275 (DP.D.275-golos-voice-vs.md)
+- Missing `summary`: DP.D.276 (DP.D.276-doors-vs-lanes-audience-segmentation.md)
+- Missing `summary`: DP.D.277 (DP.D.277-p2w-problem-to-work-canonical-term.md)
+- Missing `summary`: DP.D.278 (DP.D.278-intermittent-failure-vs-continuous-degradation.md)
+- Missing `summary`: DP.D.279 (DP.D.279-severity-scale-vs-finding-id.md)
+- Missing `summary`: DP.D.280 (DP.D.280-two-assessments-need-matching-methodology.md)
+- Missing `summary`: DP.D.284 (DP.D.284-allowedtools-requires-full-namespaced-mcp-name.md)
+- Missing `summary`: DP.D.285 (DP.D.285-axis-separator-named-instance-not-relation-verb.md)
+- Missing `summary`: DP.D.286 (DP.D.286-no-data-honest-vs-false-unavailable-zero.md)
+- Missing `summary`: DP.D.287 (DP.D.287-applied-mastery-personal-not-platform.md)
+- Missing `summary`: DP.D.288 (DP.D.288-quick-close-vs-full-close.md)
 - Missing `summary`: DP.IWE.003 (DP.IWE.003-gateway-architecture.md)
 - Missing `summary`: DP.IWE.004 (DP.IWE.004-iwe-interfaces.md)
 - Missing `summary`: DP.IWE.005 (DP.IWE.005-local-gateway.md)
@@ -1088,11 +1904,13 @@ generated: true
 - Missing `summary`: DP.IWE.011-adapter-claude-code (claude-code-adapter.md)
 - Missing `summary`: DP.IWE.011-adapter-headless (headless-adapter.md)
 - Missing `summary`: DP.IWE.011 (DP.IWE.011-runtime-host-contract.md)
+- Missing `summary`: DP.IWE.012 (DP.IWE.012-talk-mode.md)
 - Missing `summary`: DP.ROLE.053 (DP.ROLE.053-decomposer.md)
 - Missing `summary`: DP.ROLE.065 (DP.ROLE.065-hermes-proxy-tool.md)
 - Missing `summary`: DP.ROLE.067 (DP.ROLE.067-onboarder.md)
 - Missing `summary`: DP.ROLE.073 (DP.ROLE.073-style-registry-keeper.md)
 - Missing `summary`: DP.ROLE.074 (DP.ROLE.074-style-dispatcher.md)
+- Missing `summary`: DP.ROLE.088 (DP.ROLE.088-router-material-classifier.md)
 - Missing `summary`: DP.M.012 (DP.M.012-machine-check-postcondition.md)
 - Missing `summary`: DP.M.014 (DP.M.014-evaluator-worker.md)
 - Missing `summary`: DP.M.015 (DP.M.015-four-layer-gamification-dependency.md)
@@ -1175,6 +1993,7 @@ generated: true
 - Missing `summary`: DP.M.140 (DP.M.140-forming-to-formalized-ontology-term-lifecycle.md)
 - Missing `summary`: DP.M.141 (DP.M.141-pack-refs-source-docs-ontology-anchor.md)
 - Missing `summary`: DP.M.142 (DP.M.142-ci-setup-flag-mode-separation.md)
+- Missing `summary`: DP.M.144 (DP.M.144-digital-twin-staleness-diagnostic.md)
 - Missing `summary`: DP.M.145 (DP.M.145-terminology-replace-multi-pass-verify.md)
 - Missing `summary`: DP.M.146 (DP.M.146-working-hypothesis-marker.md)
 - Missing `summary`: DP.M.147 (DP.M.147-semantic-first-performance-later.md)
@@ -1237,11 +2056,15 @@ generated: true
 - Missing `summary`: DP.M.213 (DP.M.213-upsert-xmax-insert-detect.md)
 - Missing `summary`: DP.M.214 (DP.M.214-silent-oauth-token-provisioning.md)
 - Missing `summary`: DP.M.215 (DP.M.215-sql-not-exists-guard-for-predicate-based-row-exclusion.md)
+- Missing `summary`: DP.M.216 (DP.M.216-dns-a-record-cutover.md)
 - Missing `summary`: DP.M.217 (DP.M.217-glue-requires-executor-pipeline-decomposition.md)
 - Missing `summary`: DP.M.218 (DP.M.218-close-check-open-autofix-defense-in-depth.md)
 - Missing `summary`: DP.M.219 (DP.M.219-by-script-marker-idempotent-injection.md)
 - Missing `summary`: DP.M.220 (DP.M.220-threshold-or-time-auto-commit.md)
+- Missing `summary`: DP.M.221 (DP.M.221-infrastructure-snapshot-living-artifact.md)
+- Missing `summary`: DP.M.222 (DP.M.222-event-type-three-component-atomic-deploy.md)
 - Missing `summary`: DP.M.223 (DP.M.223-marp-dark-theme-layout-classes.md)
+- Missing `summary`: DP.M.224 (DP.M.224-two-step-path-before-config-onboarding.md)
 - Missing `summary`: DP.M.225 (DP.M.225-identity-anchor-character-seminar.md)
 - Missing `summary`: DP.M.226 (DP.M.226-progressive-card-filling-seminar.md)
 - Missing `summary`: DP.M.230 (DP.M.230-dual-level-wait-for-infinite-retry-guard.md)
@@ -1324,11 +2147,132 @@ generated: true
 - Missing `summary`: DP.M.325 (DP.M.325-radar-analog-search-before-build.md)
 - Missing `summary`: DP.M.326 (DP.M.326-crystallization-threshold.md)
 - Missing `summary`: DP.M.327 (DP.M.327-multi-level-lookup-diagnostic-precision.md)
+- Missing `summary`: DP.M.328 (DP.M.328-yaml-preload-pure-bash-lookup.md)
+- Missing `summary`: DP.M.329 (DP.M.329-webhook-idempotency-db-constraint.md)
+- Missing `summary`: DP.M.341 (DP.M.341-verify-existing-security-pattern-before-implement.md)
+- Missing `summary`: DP.M.342 (DP.M.342-grant-execute-not-direct-table-access-via-security-definer.md)
+- Missing `summary`: DP.M.343 (DP.M.343-app-user-id-set-local-rls-bridge-shared-role.md)
+- Missing `summary`: DP.M.344 (DP.M.344-pre-apply-prod-state-discovery.md)
+- Missing `summary`: DP.M.345 (DP.M.345-render-checklist-separation-from-generator.md)
+- Missing `summary`: DP.M.348 (DP.M.348-content-first-audit-phase-order.md)
+- Missing `summary`: DP.M.349 (DP.M.349-commit-msg-guard-bypass-tags.md)
+- Missing `summary`: DP.M.351 (DP.M.351-neon-pgbouncer-advisory-lock-retry-reconnect.md)
+- Missing `summary`: DP.M.360 (DP.M.360-server-side-auth-context-enrichment.md)
+- Missing `summary`: DP.M.365 (DP.M.365-instruction-file-compression-peer-review.md)
+- Missing `summary`: DP.M.371 (DP.M.371-byte-div5-token-proxy.md)
+- Missing `summary`: DP.M.372 (DP.M.372-flock-single-pass-lock-granularity.md)
+- Missing `summary`: DP.M.373 (DP.M.373-live-reproduction-snapshot-diagnosis.md)
+- Missing `summary`: DP.M.374 (DP.M.374-webhook-jwt-identity-provider-auth.md)
+- Missing `summary`: DP.M.375 (DP.M.375-bidirectional-git-sync-split-timers.md)
+- Missing `summary`: DP.M.376 (DP.M.376-source-scoped-candidate-pool-retrieval.md)
+- Missing `summary`: DP.M.377 (DP.M.377-corpus-fanout-positioning-palette.md)
+- Missing `summary`: DP.M.378 (DP.M.378-triple-check-public-platform-text.md)
+- Missing `summary`: DP.M.379 (DP.M.379-conditional-expensive-agent-step.md)
+- Missing `summary`: DP.M.380 (DP.M.380-retry-directive-format-anchor.md)
+- Missing `summary`: DP.M.381 (DP.M.381-vdv-dead-output-gap-audit.md)
+- Missing `summary`: DP.M.382 (DP.M.382-cross-repo-publish-attributed-squash-commit.md)
+- Missing `summary`: DP.M.383 (DP.M.383-onboarding-work-not-learn-frame.md)
+- Missing `summary`: DP.M.384 (DP.M.384-close-known-gap-immediately.md)
+- Missing `summary`: DP.M.385 (DP.M.385-independent-agent-convergence-confidence.md)
+- Missing `summary`: DP.M.386 (DP.M.386-mentor-context-sufficiency-gate.md)
+- Missing `summary`: DP.M.387 (DP.M.387-row-digest-gdpr-stable-anchor.md)
+- Missing `summary`: DP.M.388 (DP.M.388-key-rename-backward-compat-fallback.md)
+- Missing `summary`: DP.M.389 (DP.M.389-oauth-hypothesis-exclusion-diagnostic.md)
+- Missing `summary`: DP.M.390 (DP.M.390-keyword-triage-batch-knowledge-extraction.md)
+- Missing `summary`: DP.M.391 (DP.M.391-mmem-antithesis-content-hook.md)
+- Missing `summary`: DP.M.392 (DP.M.392-pattern-in-action-without-code-name.md)
+- Missing `summary`: DP.M.393 (DP.M.393-t0-guard-service-clause-conditional-activation.md)
+- Missing `summary`: DP.M.394 (DP.M.394-routing-vocab-two-stage-matching-gate.md)
+- Missing `summary`: DP.M.395 (DP.M.395-docker-apple-silicon-build-host.md)
+- Missing `summary`: DP.M.396 (DP.M.396-audience-map-driven-communication.md)
+- Missing `summary`: DP.M.397 (DP.M.397-terminology-migration-work-not-learn.md)
+- Missing `summary`: DP.M.398 (DP.M.398-multiple-db-connection-paths-risk.md)
+- Missing `summary`: DP.M.399 (DP.M.399-batch-checkpoint-resume-external-api.md)
+- Missing `summary`: DP.M.400 (DP.M.400-bigserial-monotonic-tip-detector.md)
+- Missing `summary`: DP.M.401 (DP.M.401-closure-what-move-opened-question.md)
+- Missing `summary`: DP.M.402 (DP.M.402-world-research-phase-before-pipeline-design.md)
+- Missing `summary`: DP.M.403 (DP.M.403-observable-signal-for-state-transition-gate.md)
+- Missing `summary`: DP.M.404 (DP.M.404-explicit-subject-in-agreement-ritual.md)
+- Missing `summary`: DP.M.407 (DP.M.407-l4-personal-vs-l2-platform-infra-test.md)
+- Missing `summary`: DP.M.409 (DP.M.409-check-adjacent-wp-implementation-at-closure.md)
+- Missing `summary`: DP.M.410 (DP.M.410-pull-only-github-org-split.md)
+- Missing `summary`: DP.M.411 (DP.M.411-guard-override-env-var-reuse.md)
+- Missing `summary`: DP.M.412 (DP.M.412-idempotent-completion-state-before-notify.md)
 - Missing `summary`: DP.METHOD.051 (DP.METHOD.051-n8n-builtin-healthz.md)
 - Missing `summary`: DP.METHOD.059 (DP.METHOD.059-bash-32-portability-python3-heredoc.md)
 - Missing `summary`: DP.METHOD.060 (DP.METHOD.060-skill-promotion-l2-to-l1.md)
 - Missing `summary`: DP.METHOD.061 (DP.METHOD.061-incremental-architecture-seed-order.md)
 - Missing `summary`: DP.METHOD.062 (DP.METHOD.062-skill-description-scope-guard.md)
+- Missing `summary`: DP.METHOD.103 (DP.METHOD.103-language-parametric-onboarding-route.md)
+- Missing `summary`: DP.METHOD.104 (DP.METHOD.104-lpf-role-substitution-test.md)
+- Missing `summary`: DP.METHOD.105 (DP.METHOD.105-rule-by-function-not-location.md)
+- Missing `summary`: DP.METHOD.106 (DP.METHOD.106-mutation-test-honesty-check.md)
+- Missing `summary`: DP.METHOD.107 (DP.METHOD.107-rule-by-template-structure.md)
+- Missing `summary`: DP.METHOD.108 (DP.METHOD.108-error-counter-scale-diagnostic.md)
+- Missing `summary`: DP.METHOD.109 (DP.METHOD.109-measurement-layer-check-before-data-wait.md)
+- Missing `summary`: DP.METHOD.110 (DP.METHOD.110-alert-repeat-ack-gate.md)
+- Missing `summary`: DP.METHOD.111 (DP.METHOD.111-date-failure-from-first-launch-log-boundary.md)
+- Missing `summary`: DP.METHOD.112 (DP.METHOD.112-silent-component-triage-necessity-first.md)
+- Missing `summary`: DP.METHOD.113 (DP.METHOD.113-acl-companion-artifact-schema-pipeline.md)
+- Missing `summary`: DP.METHOD.114 (DP.METHOD.114-diagnostics-on-transient-failure.md)
+- Missing `summary`: DP.METHOD.115 (DP.METHOD.115-storage-writer-diagnosis-via-grants.md)
+- Missing `summary`: DP.METHOD.118 (DP.METHOD.118-peer-dispute-first-source-verification.md)
+- Missing `summary`: DP.METHOD.119 (DP.METHOD.119-watchdog-check-guard-order.md)
+- Missing `summary`: DP.METHOD.120 (DP.METHOD.120-multi-session-reconcile-gate.md)
+- Missing `summary`: DP.METHOD.122 (DP.METHOD.122-month-close-rebuild-strategic-context.md)
+- Missing `summary`: DP.METHOD.123 (DP.METHOD.123-migration-number-collision-as-coordination-signal.md)
+- Missing `summary`: DP.METHOD.124 (DP.METHOD.124-stateless-windowed-recompute.md)
+- Missing `summary`: DP.METHOD.125 (DP.METHOD.125-guard-normalized-ratio-not-raw-numerator.md)
+- Missing `summary`: DP.METHOD.126 (DP.METHOD.126-context-freshness-flag.md)
+- Missing `summary`: DP.METHOD.127 (DP.METHOD.127-wp-next-step-guide-block.md)
+- Missing `summary`: DP.METHOD.128 (DP.METHOD.128-detector-selftest-synthetic-regression.md)
+- Missing `summary`: DP.METHOD.129 (DP.METHOD.129-quarterly-cadence-month-close-mod3.md)
+- Missing `summary`: DP.METHOD.130 (DP.METHOD.130-atomic-upsert-on-conflict-race-prevention.md)
+- Missing `summary`: DP.METHOD.134 (DP.METHOD.134-authored-file-deferred-conflict-delivery.md)
+- Missing `summary`: DP.METHOD.135 (DP.METHOD.135-render-checklist-separate-artifact.md)
+- Missing `summary`: DP.METHOD.136 (DP.METHOD.136-archive-integrity-listing-baseline.md)
+- Missing `summary`: DP.METHOD.137 (DP.METHOD.137-staged-migration-read-path-deferred-delete.md)
+- Missing `summary`: DP.METHOD.138 (DP.METHOD.138-knowledge-atom-normal-form-multi-consumer.md)
+- Missing `summary`: DP.METHOD.139 (DP.METHOD.139-methodology-pilot-one-document-before-corpus.md)
+- Missing `summary`: DP.METHOD.140 (DP.METHOD.140-e2e-pipeline-shakedown.md)
+- Missing `summary`: DP.METHOD.141 (DP.METHOD.141-sota-sheet-lite-before-pack-name.md)
+- Missing `summary`: DP.METHOD.142 (DP.METHOD.142-single-registry-entity-type.md)
+- Missing `summary`: DP.METHOD.143 (DP.METHOD.143-non-fatal-exit-code-explicit-tolerate.md)
+- Missing `summary`: DP.METHOD.144 (DP.METHOD.144-feature-flag-dual-write-cutover.md)
+- Missing `summary`: DP.METHOD.159 (DP.METHOD.159-auto-detect-one-question-ambiguity.md)
+- Missing `summary`: DP.METHOD.160 (DP.METHOD.160-additive-router-new-axis-no-regression.md)
+- Missing `summary`: DP.METHOD.161 (DP.METHOD.161-close-writes-tomorrow-inputs.md)
+- Missing `summary`: DP.METHOD.167 (DP.METHOD.167-memory-index-hub-collapse.md)
+- Missing `summary`: DP.METHOD.168 (DP.METHOD.168-residency-gate-data-consent.md)
+- Missing `summary`: DP.METHOD.169 (DP.METHOD.169-corpus-dedup-prefilter-enumerate-passes.md)
+- Missing `summary`: DP.METHOD.170 (DP.METHOD.170-three-layer-data-residency.md)
+- Missing `summary`: DP.METHOD.172 (DP.METHOD.172-en-distribution-self-contained-verification.md)
+- Missing `summary`: DP.METHOD.173 (DP.METHOD.173-context-isolated-verifier.md)
+- Missing `summary`: DP.METHOD.174 (DP.METHOD.174-fail-closed-escape-hatch-explicit-phrase.md)
+- Missing `summary`: DP.METHOD.175 (DP.METHOD.175-coupled-db-changes-observable-gap.md)
+- Missing `summary`: DP.METHOD.176 (DP.METHOD.176-n-parallel-adversarial-verifiers-quality-gate.md)
+- Missing `summary`: DP.METHOD.177 (DP.METHOD.177-sequential-verification-rounds.md)
+- Missing `summary`: DP.METHOD.178 (DP.METHOD.178-user-facing-tool-closure-criterion.md)
+- Missing `summary`: DP.METHOD.179 (DP.METHOD.179-pack-creation-sota-check-step-1-5.md)
+- Missing `summary`: DP.METHOD.180 (DP.METHOD.180-pre-promotion-peer-gate.md)
+- Missing `summary`: DP.METHOD.181 (DP.METHOD.181-three-state-consistency-verdict.md)
+- Missing `summary`: DP.METHOD.182 (DP.METHOD.182-commit-time-hook-shift-left.md)
+- Missing `summary`: DP.METHOD.183 (DP.METHOD.183-cache-miss-rate-llm-observability.md)
+- Missing `summary`: DP.METHOD.184 (DP.METHOD.184-optional-executable-hook-l1-l3.md)
+- Missing `summary`: DP.METHOD.185 (DP.METHOD.185-subsection-over-standalone-command.md)
+- Missing `summary`: DP.METHOD.186 (DP.METHOD.186-fsm-read-model-permission-alternative.md)
+- Missing `summary`: DP.METHOD.188 (DP.METHOD.188-registry-current-vs-target-tier-three-fields.md)
+- Missing `summary`: DP.METHOD.189 (DP.METHOD.189-operator-first-rollout-deployment-safety.md)
+- Missing `summary`: DP.METHOD.190 (DP.METHOD.190-retry-once-then-alert-quality-regression.md)
+- Missing `summary`: DP.METHOD.191 (DP.METHOD.191-cherry-pick-recovery-parallel-agent-branch-switch.md)
+- Missing `summary`: DP.METHOD.194 (DP.METHOD.194-r30-assembly-distinctions-source.md)
+- Missing `summary`: DP.METHOD.195 (DP.METHOD.195-apply-captures-pack-registration-trigger.md)
+- Missing `summary`: DP.METHOD.196 (DP.METHOD.196-archgate-incident-history-over-general-rule.md)
+- Missing `summary`: DP.METHOD.197 (DP.METHOD.197-archgate-operator-regression-over-purity.md)
+- Missing `summary`: DP.METHOD.198 (DP.METHOD.198-dual-writer-disjoint-id-ranges.md)
+- Missing `summary`: DP.METHOD.199 (DP.METHOD.199-migration-smoke-under-real-role.md)
+- Missing `summary`: DP.METHOD.205 (DP.METHOD.205-acceptance-sampling-llm-batch.md)
+- Missing `summary`: DP.METHOD.206 (DP.METHOD.206-nullable-draft-path-intent-vs-artifact.md)
 - Missing `summary`: DP.FM.004 (DP.FM.004-narrow-pregeneration-scope.md)
 - Missing `summary`: DP.FM.015 (DP.FM.015-false-positive-capture-detection.md)
 - Missing `summary`: DP.FM.016 (DP.FM.016-routing-config-path-decay.md)
@@ -1414,10 +2358,12 @@ generated: true
 - Missing `summary`: DP.FM.128 (DP.FM.128-pytest-collection-error-missing-attribute.md)
 - Missing `summary`: DP.FM.129 (DP.FM.129-broken-symlink-silent-config-empty.md)
 - Missing `summary`: DP.FM.130 (DP.FM.130-os-expanduser-no-shell-vars.md)
+- Missing `summary`: DP.FM.131 (DP.FM.131-incomplete-lifecycle-tooling-registry-rot.md)
 - Missing `summary`: DP.FM.132 (DP.FM.132-microservice-tier-sot-mismatch.md)
 - Missing `summary`: DP.FM.133 (DP.FM.133-backup-restore-no-3way-merge.md)
 - Missing `summary`: DP.FM.134 (DP.FM.134-vocabulary-split-aux-subsections.md)
 - Missing `summary`: DP.FM.135 (DP.FM.135-projection-rule-no-backfill-fallback-mask.md)
+- Missing `summary`: DP.FM.136 (DP.FM.136-unanchored-grep-frontmatter-false-positive.md)
 - Missing `summary`: DP.FM.137 (DP.FM.137-asymmetric-alert-suppression-paths.md)
 - Missing `summary`: DP.FM.138 (DP.FM.138-shared-db-without-env-discriminator.md)
 - Missing `summary`: DP.FM.139 (DP.FM.139-llm-proxy-default-timeout-too-short.md)
@@ -1440,9 +2386,161 @@ generated: true
 - Missing `summary`: DP.FM.166 (DP.FM.166-schema-consumer-contract-breach.md)
 - Missing `summary`: DP.FM.167 (DP.FM.167-silent-false-disables-except-fallback.md)
 - Missing `summary`: DP.FM.168 (DP.FM.168-metric-zero-active-user-identity-first.md)
+- Missing `summary`: DP.FM.169 (DP.FM.169-silent-fallback-content-pipeline.md)
+- Missing `summary`: DP.FM.171 (DP.FM.171-ui-visibility-vs-code-access.md)
+- Missing `summary`: DP.FM.186 (DP.FM.186-append-only-phantom-early-writer.md)
+- Missing `summary`: DP.FM.187 (DP.FM.187-raw-template-execution-silent-artifacts.md)
+- Missing `summary`: DP.FM.188 (DP.FM.188-shared-db-owner-nonattribution.md)
+- Missing `summary`: DP.FM.189 (DP.FM.189-hash-without-prev-chain-false-immutability.md)
+- Missing `summary`: DP.FM.190 (DP.FM.190-validator-no-enforcement-point.md)
+- Missing `summary`: DP.FM.192 (DP.FM.192-subshell-redirect-silences-exit-code.md)
+- Missing `summary`: DP.FM.193 (DP.FM.193-git-dead-hook-core-hookspath.md)
+- Missing `summary`: DP.FM.194 (DP.FM.194-launchd-stale-pid-port-occupation.md)
+- Missing `summary`: DP.FM.195 (DP.FM.195-retroactive-history-cleanup-data-falsification.md)
+- Missing `summary`: DP.FM.196 (DP.FM.196-deferred-sql-in-auto-executed-migration-file.md)
+- Missing `summary`: DP.FM.197 (DP.FM.197-replay-tool-misidentified-as-incoming-buffer.md)
+- Missing `summary`: DP.FM.198 (DP.FM.198-crypto-shredding-not-gdpr-erasure.md)
+- Missing `summary`: DP.FM.199 (DP.FM.199-role-revoke-schema-owner-bypass.md)
+- Missing `summary`: DP.FM.200 (DP.FM.200-audit-log-missing-source-service.md)
+- Missing `summary`: DP.FM.201 (DP.FM.201-bsd-gnu-sed-ampersand-escaping.md)
+- Missing `summary`: DP.FM.202 (DP.FM.202-multiple-registries-one-entity-drift.md)
+- Missing `summary`: DP.FM.203 (DP.FM.203-deployed-consensus-not-final-verification.md)
+- Missing `summary`: DP.FM.204 (DP.FM.204-multi-row-insert-forks-trigger-chain.md)
+- Missing `summary`: DP.FM.205 (DP.FM.205-fsm-intermediate-state-without-exit-path.md)
+- Missing `summary`: DP.FM.206 (DP.FM.206-ddl-in-ensure-schema-locks-every-run.md)
+- Missing `summary`: DP.FM.207 (DP.FM.207-grep-keyword-not-anchored-to-header-false-green.md)
+- Missing `summary`: DP.FM.208 (DP.FM.208-bash32-ifs-tab-nosplit.md)
+- Missing `summary`: DP.FM.209 (DP.FM.209-sql-injection-fstring-parameter.md)
+- Missing `summary`: DP.FM.210 (DP.FM.210-zsh-bsd-grep-multiline-false-green.md)
+- Missing `summary`: DP.FM.211 (DP.FM.211-gitignore-env-pattern-incomplete.md)
+- Missing `summary`: DP.FM.212 (DP.FM.212-filter-branch-all-destroys-stash.md)
+- Missing `summary`: DP.FM.213 (DP.FM.213-filter-branch-worktree-sync.md)
+- Missing `summary`: DP.FM.214 (DP.FM.214-zsh-word-split-bsd-grep-multiline-false-green.md)
+- Missing `summary`: DP.FM.215 (DP.FM.215-semaphore-agent-id-race-parallel-sessions.md)
+- Missing `summary`: DP.FM.216 (DP.FM.216-multi-owner-aggregate-policy-granularity.md)
+- Missing `summary`: DP.FM.217 (DP.FM.217-shell-pid-not-agent-session-pid.md)
+- Missing `summary`: DP.FM.218 (DP.FM.218-wrong-diagnosis-hides-real-bug.md)
+- Missing `summary`: DP.FM.219 (DP.FM.219-type-cast-in-where-breaks-index.md)
+- Missing `summary`: DP.FM.220 (DP.FM.220-health-check-ddl-side-effect-false-fail.md)
+- Missing `summary`: DP.FM.221 (DP.FM.221-timezone-msk-utc-date-comparison-false-nudge.md)
+- Missing `summary`: DP.FM.222 (DP.FM.222-verbal-permission-not-process-env.md)
+- Missing `summary`: DP.FM.223 (DP.FM.223-verifier-hallucinated-verdict-zero-tool-calls.md)
+- Missing `summary`: DP.FM.224 (DP.FM.224-smart-sync-stub-exists-not-local.md)
+- Missing `summary`: DP.FM.225 (DP.FM.225-rsync-delete-empty-delta-wipe.md)
+- Missing `summary`: DP.FM.226 (DP.FM.226-git-worktree-detached-head-push-fail.md)
+- Missing `summary`: DP.FM.227 (DP.FM.227-bash-set-e-function-wrapper-exit-status.md)
+- Missing `summary`: DP.FM.228 (DP.FM.228-railway-liveness-probe-auth-blocks.md)
+- Missing `summary`: DP.FM.229 (DP.FM.229-llm-aggregator-single-key-spof.md)
+- Missing `summary`: DP.FM.230 (DP.FM.230-return-instead-of-raise-masks-exit-zero.md)
+- Missing `summary`: DP.FM.231 (DP.FM.231-ambiguous-param-name-dual-axis-silent-shift.md)
+- Missing `summary`: DP.FM.232 (DP.FM.232-phantom-field-prototype-seam.md)
+- Missing `summary`: DP.FM.233 (DP.FM.233-append-log-schema-version-not-bumped.md)
+- Missing `summary`: DP.FM.235 (DP.FM.235-eager-framework-context-bloat.md)
+- Missing `summary`: DP.FM.236 (DP.FM.236-premature-cache-invalidation.md)
+- Missing `summary`: DP.FM.237 (DP.FM.237-provenance-state-outside-repo.md)
+- Missing `summary`: DP.FM.238 (DP.FM.238-self-referential-exemption.md)
+- Missing `summary`: DP.FM.239 (DP.FM.239-arch-decision-unversioned.md)
+- Missing `summary`: DP.FM.240 (DP.FM.240-rollback-single-param-leak.md)
+- Missing `summary`: DP.FM.241 (DP.FM.241-polysemous-term-satellite-bug.md)
+- Missing `summary`: DP.FM.242 (DP.FM.242-false-analogy-forced-constraint.md)
+- Missing `summary`: DP.FM.243 (DP.FM.243-deterministic-calc-delegated-to-llm.md)
+- Missing `summary`: DP.FM.244 (DP.FM.244-staged-delete-cross-agent-commit.md)
+- Missing `summary`: DP.FM.245 (DP.FM.245-inline-comment-not-literal-validator-bypass.md)
+- Missing `summary`: DP.FM.247 (DP.FM.247-payment-api-ambiguous-terminal-status.md)
+- Missing `summary`: DP.FM.248 (DP.FM.248-metric-threshold-unit-rename.md)
+- Missing `summary`: DP.FM.249 (DP.FM.249-stale-env-var-default-renamed-repo.md)
+- Missing `summary`: DP.FM.250 (DP.FM.250-fetch-head-parallel-git-pull-race.md)
+- Missing `summary`: DP.FM.251 (DP.FM.251-onbootsec-timer-gap-collapse.md)
+- Missing `summary`: DP.FM.252 (DP.FM.252-global-pull-rebase-overrides-ff-only.md)
+- Missing `summary`: DP.FM.253 (DP.FM.253-legacy-read-after-catalog-merge.md)
+- Missing `summary`: DP.FM.254 (DP.FM.254-llm-silent-truncation-finish-reason.md)
+- Missing `summary`: DP.FM.255 (DP.FM.255-transitive-shim-dependency-ci-fail.md)
+- Missing `summary`: DP.FM.256 (DP.FM.256-conditional-llm-cleanup-markup-leak.md)
+- Missing `summary`: DP.FM.257 (DP.FM.257-railway-project-token-wrong-auth-header.md)
+- Missing `summary`: DP.FM.258 (DP.FM.258-parallel-agent-branch-switch-shared-checkout.md)
+- Missing `summary`: DP.FM.259 (DP.FM.259-measurement-gaming-form-without-substance.md)
+- Missing `summary`: DP.FM.260 (DP.FM.260-check-infrastructure-path-resolution-masked-as-logic-error.md)
+- Missing `summary`: DP.FM.262 (DP.FM.262-shared-error-db-env-leak.md)
+- Missing `summary`: DP.FM.263 (DP.FM.263-git-copy-instead-of-move-cross-repo.md)
+- Missing `summary`: DP.FM.264 (DP.FM.264-housekeeping-semaphore-missing-slug.md)
+- Missing `summary`: DP.FM.265 (DP.FM.265-catch-all-exception-masks-real-errors.md)
+- Missing `summary`: DP.FM.266 (DP.FM.266-exit-code-not-structural-correctness.md)
+- Missing `summary`: DP.FM.267 (DP.FM.267-publish-job-in-mirror-not-source.md)
+- Missing `summary`: DP.FM.268 (DP.FM.268-checkout-persist-credentials-overrides-app-token.md)
+- Missing `summary`: DP.FM.269 (DP.FM.269-time-window-scope-gate-parallel-agents.md)
+- Missing `summary`: DP.FM.270 (DP.FM.270-bootstrap-migration-drift-multi-version.md)
+- Missing `summary`: DP.FM.271 (DP.FM.271-stale-repair-overwrites-user-owned-files.md)
+- Missing `summary`: DP.FM.272 (DP.FM.272-mtime-scope-gate-fails-for-headless-ops.md)
+- Missing `summary`: DP.FM.273 (DP.FM.273-github-list-api-silent-truncation.md)
+- Missing `summary`: DP.FM.274 (DP.FM.274-psql-heredoc-silent-sql-error.md)
+- Missing `summary`: DP.FM.275 (DP.FM.275-serverless-db-first-request-transient-fail.md)
+- Missing `summary`: DP.FM.276 (DP.FM.276-llm-output-regex-punctuation-variance.md)
+- Missing `summary`: DP.FM.277 (DP.FM.277-dispatch-key-structural-tag-vs-content.md)
+- Missing `summary`: DP.FM.278 (DP.FM.278-cloudflare-ai-workers-http500-transient.md)
+- Missing `summary`: DP.FM.279 (DP.FM.279-day-open-hook-transitive-call.md)
+- Missing `summary`: DP.FM.280 (DP.FM.280-cross-db-staging-tables-must-exist-on-both-ends.md)
+- Missing `summary`: DP.FM.287 (DP.FM.287-parallel-agent-pack-authoring-drift.md)
+- Missing `summary`: DP.FM.288 (DP.FM.288-shell-gate-zero-iteration-silent-pass.md)
+- Missing `summary`: DP.FM.289 (DP.FM.289-sqlite-date-null-nonstandard-tz-offset.md)
+- Missing `summary`: DP.FM.290 (DP.FM.290-apple-health-multiple-rows-per-date.md)
+- Missing `summary`: DP.FM.291 (DP.FM.291-prompt-not-migrated-to-service-repo.md)
+- Missing `summary`: DP.FM.292 (DP.FM.292-jwt-single-flag-n-products-breakdown.md)
+- Missing `summary`: DP.FM.296 (DP.FM.296-routing-vocab-stale-path-ke-silent-defer.md)
+- Missing `summary`: DP.FM.297 (DP.FM.297-denormalized-header-drifts-from-body.md)
+- Missing `summary`: DP.FM.298 (DP.FM.298-lifecycle-script-stale-glob-pattern-silent-noop.md)
+- Missing `summary`: DP.FM.299 (DP.FM.299-verifier-criterion-missing-addressed-path.md)
+- Missing `summary`: DP.FM.300 (DP.FM.300-retry-handler-exception-swallowed.md)
+- Missing `summary`: DP.FM.334 (DP.FM.334-network-hang-in-loop.md)
+- Missing `summary`: DP.FM.335 (DP.FM.335-install-script-unconditional-config-overwrite.md)
+- Missing `summary`: DP.FM.336 (DP.FM.336-resource-picker-recency-without-active-status.md)
+- Missing `summary`: DP.FM.337 (DP.FM.337-archgate-new-feature-regression-blind-spot.md)
+- Missing `summary`: DP.FM.339 (DP.FM.339-diff-aware-guard-indirect-bypass-blind.md)
+- Missing `summary`: DP.FM.340 (DP.FM.340-cross-repo-import-missing-checkout-guard.md)
+- Missing `summary`: DP.FM.341 (DP.FM.341-consent-gate-return-value-discarded.md)
+- Missing `summary`: DP.FM.342 (DP.FM.342-exact-token-replace-H1-only.md)
+- Missing `summary`: DP.FM.346 (DP.FM.346-registry-strikethrough-parsed-as-pending.md)
+- Missing `summary`: DP.FM.347 (DP.FM.347-partial-fix-same-bug-class-leaves-gaps.md)
+- Missing `summary`: DP.FM.348 (DP.FM.348-re-sub-unescaped-replacement-crash.md)
+- Missing `summary`: DP.FM.349 (DP.FM.349-duplicate-field-value-silent-ambiguous-selection.md)
+- Missing `summary`: DP.FM.350 (DP.FM.350-non-transactional-delete-insert-data-loss.md)
+- Missing `summary`: DP.FM.351 (DP.FM.351-on-conflict-nothing-breaks-parent-chain.md)
+- Missing `summary`: DP.FM.352 (DP.FM.352-live-session-races-headless-for-oauth-token.md)
+- Missing `summary`: DP.FM.353 (DP.FM.353-wrong-env-var-path-masked-by-local-copy.md)
+- Missing `summary`: DP.FM.354 (DP.FM.354-hash-comparison-fails-3way-merge-without-base.md)
+- Missing `summary`: DP.FM.355 (DP.FM.355-moonshot-direct-key-dead-oauth-fallback.md)
+- Missing `summary`: DP.FM.356 (DP.FM.356-cron-silent-skip-strategy-day.md)
+- Missing `summary`: DP.FM.357 (DP.FM.357-archival-deletes-active-runtime-cache.md)
+- Missing `summary`: DP.FM.358 (DP.FM.358-git-worktree-cannot-open-branch-twice.md)
+- Missing `summary`: DP.FM.359 (DP.FM.359-headless-scaffold-ignores-pending-instructions.md)
+- Missing `summary`: DP.FM.360 (DP.FM.360-prod-service-bypasses-llm-proxy.md)
+- Missing `summary`: DP.FM.361 (DP.FM.361-promise-code-collision-max-plus-one.md)
+- Missing `summary`: DP.FM.362 (DP.FM.362-structure-check-false-positive-content-pattern.md)
+- Missing `summary`: DP.FM.363 (DP.FM.363-intra-document-section-drift.md)
+- Missing `summary`: DP.FM.364 (DP.FM.364-duplicate-emoji-in-entity-name-render.md)
+- Missing `summary`: DP.FM.365 (DP.FM.365-session-guard-silent-on-renamed-semaphore.md)
+- Missing `summary`: DP.FM.366 (DP.FM.366-trace-satisfaction-vacuous-ok-zero-gates.md)
+- Missing `summary`: DP.FM.367 (DP.FM.367-same-code-sweep-leaves-stale-cross-refs.md)
+- Missing `summary`: DP.FM.368 (DP.FM.368-hook-nonexistent-flag-blocks-all-commits.md)
+- Missing `summary`: DP.FM.369 (DP.FM.369-oneway-template-sync-reverts-receiver-fixes.md)
+- Missing `summary`: DP.FM.370 (DP.FM.370-derived-view-silently-drops-lines-format-mismatch.md)
+- Missing `summary`: DP.FM.371 (DP.FM.371-watchdog-same-failure-domain-blind-to-own-death.md)
+- Missing `summary`: DP.FM.372 (DP.FM.372-autocommit-can-leak-secrets-to-public-fork.md)
+- Missing `summary`: DP.FM.373 (DP.FM.373-routing-map-answers-type-not-domain-proximity.md)
+- Missing `summary`: DP.FM.374 (DP.FM.374-deployed-artifact-not-wired-into-checklist.md)
+- Missing `summary`: DP.FM.375 (DP.FM.375-two-catalogs-shared-id-space-stale-consumers.md)
+- Missing `summary`: DP.FM.376 (DP.FM.376-lazy-demotion-changes-paths-linkcheck-required.md)
+- Missing `summary`: DP.FM.378 (DP.FM.378-duplicate-dependency-channel-latent-build-break.md)
+- Missing `summary`: DP.FM.379 (DP.FM.379-self-exempting-secret-marker.md)
+- Missing `summary`: DP.FM.380 (DP.FM.380-utc-logger-vs-local-time-race-at-midnight.md)
+- Missing `summary`: DP.FM.381 (DP.FM.381-day-close-race-guard-local-log-only-misses-remote.md)
+- Missing `summary`: DP.FM.382 (DP.FM.382-ci-check-must-target-own-commit-not-diff-size.md)
+- Missing `summary`: DP.FM.383 (DP.FM.383-reminder-script-races-wake-system.md)
 - Missing `summary`: DP.SOTA.029 (DP.SOTA.029-ai-era-two-crisis-groups.md)
 - Missing `summary`: DP.SOTA.030 (DP.SOTA.030-eam-agent-manifest-standard.md)
 - Missing `summary`: DP.SOTA.031 (DP.SOTA.031-async-factory-deterministic-pipeline.md)
+- Missing `summary`: DP.SOTA.032 (DP.SOTA.032-semantic-chunking-rag.md)
+- Missing `summary`: DP.SOTA.033 (DP.SOTA.033-ai-learning-platform-commoditization-2026.md)
+- Missing `summary`: DP.SOTA.034 (DP.SOTA.034-bigtech-context-commoditization.md)
 - Missing `summary`: DP.MAP.001 (DP.MAP.001.md)
 - Missing `summary`: DP.SC.021 (DP.SC.021-mcp-knowledge-access.md)
 - Missing `summary`: DP.SC.022 (DP.SC.022-personal-knowledge-indexing.md)
@@ -1457,6 +2555,7 @@ generated: true
 - Missing `summary`: DP.SC.038 (DP.SC.038-agent-replay.md)
 - Missing `summary`: DP.SC.039 (DP.SC.039-multipath.md)
 - Missing `summary`: DP.SC.040 (DP.SC.040-pattern-miner.md)
+- Missing `summary`: DP.SC.054 (DP.SC.054-process-runner.md)
 - Missing `summary`: DP.SC.131 (DP.SC.131-backup-process.md)
 - Missing `summary`: DP.SC.140 (DP.SC.140-club-action-catalog.md)
 - Missing `summary`: DP.SC.145 (DP.SC.145-llm-router.md)
@@ -1470,13 +2569,23 @@ generated: true
 - Missing `summary`: DP.SC.183 (DP.SC.183-bot-llm-dialog.md)
 - Missing `summary`: DP.SC.184 (DP.SC.184-bot-day-open.md)
 - Missing `summary`: DP.SC.186 (DP.SC.186-bot-agent-session.md)
+- Missing `summary`: DP.SC.187 (DP.SC.187-local-gateway-render.md)
+- Missing `summary`: DP.SC.191 (DP.SC.191-capacity-commitment-decompose-load-type.md)
+- Missing `summary`: DP.SC.192 (DP.SC.192-scheduled-wp-launch.md)
+- Missing `summary`: DP.SC.193 (DP.SC.193-ontological-specificity-lens.md)
+- Missing `summary`: DP.SC.195 (DP.SC.195-drr-pack-replenishment-gate.md)
+- Missing `summary`: DP.SC.196 (DP.SC.196-content-cleanup-signal-registry.md)
 
 ## Staleness Warnings (>90 days since update)
 
 | ID | Days Since Update |
 |----|-------------------|
-| DP.FM.008 | 95 |
+| DP.FM.008 | 141 |
+| DP.FM.009 | 121 |
+| DP.FM.011 | 120 |
+| DP.FM.012 | 119 |
+| DP.FM.010 | 114 |
 
 ---
 
-*Generated by `scripts/generate-map.py` on 2026-06-24*
+*Generated by `scripts/generate-map.py` on 2026-08-09*
