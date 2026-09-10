@@ -1,3 +1,5 @@
+<!-- index-health: skip -->
+<!-- Причина: методологический документ, не каталог данных. Маркер в первых 512 симв. — скрипт читает head. -->
 ---
 id: DP.M.353
 name: "Event dedup window in routing catalog"
@@ -17,9 +19,6 @@ tags: [dedup, event-routing, routing-catalog, config-sot, event-driven, dedup-wi
 source: "WP-427 Ф5, peer-session 2026-06-19, Учётчик следов dedup design"
 schema_version: 1
 ---
-
-<!-- index-health: skip -->
-<!-- Причина: методологический документ, не каталог данных. -->
 
 # DP.M.353 — Параметр окна дедупликации в каталоге маршрутов
 
