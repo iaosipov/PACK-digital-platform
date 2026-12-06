@@ -47,6 +47,7 @@ _Какие конкурирующие давления удерживает м�
 - Триггер: `push`, `pull_request` (любой ветки)
 - Проверяет те же инварианты: R1 (frontmatter), R2 (ID формат), R3 (dir routing), R4 (уникальность ID)
 - Покрывает ВСЕ пути коммита, включая агентские
+- Статус реализации (06.12.2026, WP-114): R1–R3 восстановлены — `.github/scripts/check-pack-cards.sh` + джобы R1–R3 в `pack-lint.yml` обоих паков (обещание DP.SC.206, роль DP.ROLE.105, baseline долга заморожен в `pack-cards-allowlist.txt`); R4 — `check-pack-collisions.sh`
 
 ## Тест применимости
 
